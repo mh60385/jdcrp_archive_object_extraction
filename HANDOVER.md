@@ -77,3 +77,32 @@ Porting to another archive = new config folder (a miner can draft it) + a
 
 `experiments/` (rag search prototype, old model harnesses, old outputs) is kept
 for the record and used by nothing. See `experiments/README.md`.
+
+## Progress log
+
+2026-12-02 (rules 2026-12-02.a, committed 36023a1 + ec85ce0):
+
+- New harness runs end to end: extract 834 pages (~25 s), audit 834/834
+  clean, check ALL PASS (archive untouched, rerun byte-identical).
+  220 pages with an object ID, 345 with a movement word, 623 events,
+  184 with a destination, 254 object records grouped by Akte.
+- LLM slot: 62 trigger pages (object ID + movement, no regex destination).
+  Benchmarked against the 50-page recon reference (50 pages, 40 destination
+  labels) with four small local models, all answers gated:
+  regex only named 60% / country 56% / string F1 0.44;
+  +qwen0.8b 0.44 (0/62 accepted), +gemma2b 0.43 (3 accepted),
+  +granite3b 0.43 (3), +ministral3b 0.44 (1).
+  Gate held throughout: no unverified destination accepted; the 0.8B model
+  was fully filtered (12 of its 62 quotes did not exist on the page).
+  Accepted examples: B_323_511_0082 -> Holland (correct per reference);
+  B_323_510_0194 -> Landvolkbank, B_323_509_0043 -> collecting point
+  (real movements the reference does not label).
+- Conclusion so far: on this reference the gated small models do not beat
+  regex alone on F1; they add at most a couple of correct destinations and
+  never a wrong one. The open gap is recall on indirectly written
+  destinations, and the reference itself is unverified (10 of 40 labels not
+  verbatim on their page, 24 of 40 with a destination preposition).
+- NOT DONE: the 50-page human sheet (derived/sheet_b323_2026-12-02.tsv) is
+  still blank. That is the only externally defensible score; fill it, then
+  `python3 -m harness score --archive b323 --run 2026-12-02`.
+- Sidecars per model: derived/claims_b323_2026-12-02_llm_<model>.jsonl.
