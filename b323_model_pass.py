@@ -32,7 +32,10 @@ ENDPOINT = os.environ.get("LLAMA_SERVER_URL", "http://localhost:8080") \
 AGENT = os.path.join(ROOT, "derived", f"recon_agent_{RUN_DATE}.jsonl")
 PREP = os.path.join(ROOT, "derived", f"recon_input_{RUN_DATE}.jsonl")
 OUT = os.path.join(ROOT, "derived", f"model_pass_{MODEL}_{RUN_DATE}.jsonl")
+FALLBACK = os.path.join(ROOT, "derived",
+                        f"model_pass_fallback_{MODEL}_{RUN_DATE}.jsonl")
 THRESHOLD = 0.85
+TEXT_CAP = 4000      # page text cap for the fallback pass
 
 SYSTEM = """You are an art historian investigating archival text about looted art \
 and its restitution (1945-1955). You read each passage and report the \
@@ -109,29 +112,165 @@ def events_on_sample():
     return out
 
 
+def page_by_id():
+    return {r["doc_id"]: r["page_text"] for r in tu.load_jsonl(PREP)}
+
+
+def run_fallback():
+    """Second pass with ample context: for every event the passage-level run
+    left without a destination, re-ask with the full page as context."""
+    pages = page_by_id()
+    rows = [r for r in tu.load_jsonl(OUT) if not r.get("error")]
+    todo = [r for r in rows if not (r["answer"] or {}).get("destination")]
+    done = {(r["doc_id"], r["event_index"]) for r in tu.load_jsonl(FALLBACK)}
+    todo = [r for r in todo if (r["doc_id"], r["event_index"]) not in done]
+    print(f"fallback: {len(rows)} passage results, "
+          f"{len(todo)} without destination to re-ask on full page", flush=True)
+    t0 = time.time()
+    with open(FALLBACK, "a", encoding="utf-8") as out:
+        for i, r in enumerate(todo):
+            page = pages.get(r["doc_id"], "")
+            rec = {"doc_id": r["doc_id"], "group": r["group"],
+                   "event_index": r["event_index"], "model": MODEL,
+                   "answer": None, "error": None,
+                   "evidence_score": None, "evidence_verified": False}
+            try:
+                answer, usage = ask_model_page(page)
+                rec["answer"] = coerce_page(answer)
+                rec["usage"] = usage
+                quote = rec["answer"].get("evidence") or ""
+                rec["evidence_score"] = round(
+                    tu.partial_ratio(quote, tu.norm(page)), 3)
+                rec["evidence_verified"] = rec["evidence_score"] >= THRESHOLD
+            except Exception as exc:
+                rec["error"] = str(exc)[:300]
+            out.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            out.flush()
+            if (i + 1) % 10 == 0 or i + 1 == len(todo):
+                print(f"  {i + 1}/{len(todo)}  "
+                      f"({(time.time() - t0) / (i + 1):.1f}s/page)", flush=True)
+    print(f"wrote {FALLBACK}")
+
+
+FALLBACK_SYSTEM = SYSTEM + " The whole page is given, so an owner or a \
+destination named in a different sentence than the movement word still counts."
+
+FALLBACK_USER = """A passage on this page mentions a movement of objects, but \
+the destination or owner may be named elsewhere on the page. Read the whole \
+page and report as JSON:
+{{"destination": "<place or receiver the objects went to, or null if the \
+page names none>", "owner": "<owner, claimant, seller or buyer named, or \
+null>", "evidence": "<verbatim quote, max 200 chars>", "cannot_tell": \
+true|false}}
+
+A destination follows nach / an / zum / zur / to / into. A place after von / \
+aus / from is the origin — skip it. Ignore historical movements (Napoleonic \
+wars) and movements of letters or people.
+
+Page:
+---
+{page}
+---
+
+JSON only:"""
+
+
+def ask_model_page(page_text):
+    body = json.dumps({
+        "model": MODEL,
+        "messages": [
+            {"role": "system", "content": FALLBACK_SYSTEM},
+            {"role": "user", "content": FALLBACK_USER.format(page=page_text[:TEXT_CAP])},
+        ],
+        "temperature": TEMP,
+        "max_tokens": 300,
+        "stream": False,
+        "chat_template_kwargs": {"enable_thinking": False},
+    }).encode("utf-8")
+    req = urllib.request.Request(ENDPOINT, data=body,
+                                 headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=600) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    raw = data["choices"][0]["message"]["content"]
+    if "```" in raw:
+        raw = raw.split("```")[1]
+        if raw.startswith("json"):
+            raw = raw[4:]
+    return json.loads(raw), data.get("usage", {})
+
+
+def coerce_page(answer):
+    out = coerce(answer)
+    dests = out.get("destination")
+    if isinstance(dests, list):
+        out["destination"] = dests[0] if dests else None
+    return out
+
+
+def _compare():
+    agent = {r["doc_id"]: r for r in tu.load_jsonl(AGENT)}
+    rows = tu.load_jsonl(OUT)
+    n = d_ok = o_ok = ev_ok = 0
+    for r in rows:
+        if r["doc_id"] not in agent or r.get("error"):
+            continue
+        n += 1
+        a = r["answer"]
+        ref = agent[r["doc_id"]]["judgment"]
+        d_ok += (a.get("destination") is None) == (not ref.get("destinations"))
+        o_ok += (a.get("owner") is not None) == bool(ref.get("owner_mentioned"))
+        ev_ok += r.get("evidence_verified", False)
+    print(f"passage-level model vs agent recon on {n} events:")
+    print(f"  destination stated/not   agree {d_ok}/{n}  ({d_ok / n:.0%})")
+    print(f"  owner stated/not         agree {o_ok}/{n}  ({o_ok / n:.0%})")
+    print(f"  evidence quotes verified {ev_ok}/{n}  (threshold {THRESHOLD})")
+
+
+def compare_combined():
+    """Final: passage answer, else fallback answer; both evidence-checked."""
+    agent = {r["doc_id"]: r for r in tu.load_jsonl(AGENT)}
+    rows = [r for r in tu.load_jsonl(OUT) if not r.get("error")]
+    fb = {(r["doc_id"], r["event_index"]): r
+          for r in tu.load_jsonl(FALLBACK) if not r.get("error")}
+    n = d_ok = o_ok = ev_ok = filled = 0
+    for r in rows:
+        if r["doc_id"] not in agent:
+            continue
+        n += 1
+        a = r["answer"]
+        src = r
+        if not a.get("destination") and (r["doc_id"], r["event_index"]) in fb:
+            src = fb[(r["doc_id"], r["event_index"])]
+            a = src["answer"]
+            filled += 1
+        ref = agent[r["doc_id"]]["judgment"]
+        d_ok += (a.get("destination") is None) == (not ref.get("destinations"))
+        o_ok += (a.get("owner") is not None) == bool(ref.get("owner_mentioned"))
+        ev_ok += src.get("evidence_verified", False)
+    print(f"combined (passage + fallback) on {n} events, "
+          f"{filled} filled by fallback:")
+    print(f"  destination stated/not   agree {d_ok}/{n}  ({d_ok / n:.0%})")
+    print(f"  owner stated/not         agree {o_ok}/{n}  ({o_ok / n:.0%})")
+    print(f"  evidence quotes verified {ev_ok}/{n}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--compare", action="store_true")
+    ap.add_argument("--fallback", action="store_true",
+                    help="second pass with full page for events without destination")
+    ap.add_argument("--compare-combined", action="store_true")
     args = ap.parse_args()
 
     if args.compare:
-        agent = {r["doc_id"]: r for r in tu.load_jsonl(AGENT)}
-        rows = tu.load_jsonl(OUT)
-        n = d_ok = o_ok = ev_ok = 0
-        for r in rows:
-            if r["doc_id"] not in agent or r.get("error"):
-                continue
-            n += 1
-            a = r["answer"]
-            ref = agent[r["doc_id"]]["judgment"]
-            d_ok += (a.get("destination") is None) == (not ref.get("destinations"))
-            o_ok += (a.get("owner") is not None) == bool(ref.get("owner_mentioned"))
-            ev_ok += r.get("evidence_verified", False)
-        print(f"passage-level model vs agent recon on {n} events:")
-        print(f"  destination stated/not   agree {d_ok}/{n}  ({d_ok / n:.0%})")
-        print(f"  owner stated/not         agree {o_ok}/{n}  ({o_ok / n:.0%})")
-        print(f"  evidence quotes verified {ev_ok}/{n}  (threshold {THRESHOLD})")
+        _compare()
+        return
+    if args.fallback:
+        run_fallback()
+        return
+    if args.compare_combined:
+        compare_combined()
         return
 
     events = events_on_sample()
