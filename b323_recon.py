@@ -40,8 +40,8 @@ def sample_ids():
 
 def rules_claims(shipments_by_id, doc_id):
     rec = shipments_by_id[doc_id]
-    dests = sorted({e["destination_place"] for e in rec["events"]
-                    if e["destination_place"]})
+    dests = sorted({(e["destination_place"] or e["destination_entity"])
+                    for e in rec["events"] if e["destination_found"]})
     owners = sorted({o["name"] for o in rec["owners"]})
     return {
         "movement_mentioned": rec["movement_mentioned"],
@@ -72,7 +72,9 @@ def prep():
 def compare():
     shipments = {r["doc_id"]: r for r in tu.load_jsonl(SHIPMENTS)}
     agent = {r["doc_id"]: r for r in tu.load_jsonl(AGENT)}
-    ids = [d for d, _, _ in sample_ids()]
+    # the recon set is frozen in the prep file; the sheet may have been
+    # rebuilt with newer rules and would drop pages
+    ids = [r["doc_id"] for r in tu.load_jsonl(PREP)]
     missing = [d for d in ids if d not in agent]
     if missing:
         print(f"agent judgments missing for {len(missing)} pages: {missing[:5]}...")

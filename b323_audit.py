@@ -77,8 +77,15 @@ class Audit:
         self.check(failures, "span in bounds", in_bounds, None, rec["doc_id"])
         if not in_bounds:
             return
-        self.snippet_in_text(failures, "movement word matches source",
-                             ev["movement_text"], text[s:e], rec["doc_id"])
+        if ev.get("destination_position") == "dated":
+            # dated handover: the span covers "5.8.1948 an Holland", the
+            # destination place must be inside it
+            self.snippet_in_text(failures, "dated handover place in span",
+                                 ev["destination_place"], text[s:e],
+                                 rec["doc_id"])
+        else:
+            self.snippet_in_text(failures, "movement word matches source",
+                                 ev["movement_text"], text[s:e], rec["doc_id"])
         # the recorded sentence must exist in the page text to the threshold
         window = text[max(0, s - 320):min(len(text), e + 320)]
         self.snippet_in_text(failures, "sentence exists in page",
@@ -100,7 +107,8 @@ class Audit:
                    not (ev["movement_family"] == "disposal"
                         and ev["signal_kind"] != "ownership_change"),
                    None, rec["doc_id"])
-        if ev.get("destination_position") not in (None, "after_verb", "before_verb"):
+        if ev.get("destination_position") not in (None, "after_verb", "before_verb",
+                                                  "dated"):
             self.check(failures, "destination position valid", False, None,
                        rec["doc_id"])
 

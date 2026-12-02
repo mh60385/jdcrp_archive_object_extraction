@@ -24,7 +24,7 @@ import b323_objectid as base
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 RUN_DATE = "2026-12-01"
-RULES_VERSION = "2026-12-01.d"
+RULES_VERSION = "2026-12-01.e"
 SCHEMA_VERSION = 2
 
 # --- movement words ------------------------------------------------------------
@@ -32,16 +32,18 @@ MOVEMENTS = [
     # noun forms need a following preposition; bare "Restitution" is a topic
     ("restitution", re.compile(
         r"(?:restitutiert|restituted|zurückgef(?:ü|ue)hrt|zurück(?:ge)?erstattet"
-        r"|zurückgegeben|returned\s+to"
-        r"|R(?:ü|ue)ckgabe\s+(?:des|der|an|nach)"
+        r"|zurückgegeben|zurückgeben|returned\s+to"
+        r"|R(?:ü|ue)ckgabe\s+(?:des|der|an|nach|kultureller)"
         r"|R(?:ü|ue)ckf(?:ü|ue)hrung\s+(?:von|des|nach))", re.I)),
     ("transfer", re.compile(
         r"(?:übergeben|überstellt|übersandt|abgegeben|abgeliefert|ausgeliefert"
         r"|weiterg(?:e|ä)ben|weitergeleitet|transferiert|transferred|forwarded"
-        r"|delivered\s+to|sent\s+to|shipped\s+to)", re.I)),
+        r"|delivered\s+to|sent\s+to|shipped\s+to|received\s+from|erhalten\s+von"
+        r"|taken\s+over|taken\s+into\s+custody|übernommen"
+        r"|in\s+Verwahrung\s+genommen|evakuiert)", re.I)),
     ("transport", re.compile(
         r"(?:transportiert|abtransportiert|verbracht|verlagert|verladen"
-        r"|abgeholt|überf(?:ü|ue)hrt|versandt|verschickt|abgegangen)", re.I)),
+        r"|abgeholt|überf(?:ü|ue)hrt|versandt|gesandt|verschickt|abgegangen)", re.I)),
     ("disposal", re.compile(
         r"(?:verkauft|ver(?:ä|ae)u(?:ß|ss)ert|versteigert|sold|sale\s+to)", re.I)),
 ]
@@ -73,6 +75,14 @@ PLACES = {
     "Frankfurt": "Deutschland", "Berlin": "Deutschland",
     "Offenbach": "Deutschland", "Karlsruhe": "Deutschland",
     "Stuttgart": "Deutschland", "Bonn": "Deutschland",
+    # German cities that turn up in the archive (recon sample findings)
+    "Köln": "Deutschland", "Bremen": "Deutschland", "Düsseldorf": "Deutschland",
+    "Essen": "Deutschland", "Wuppertal": "Deutschland", "Würzburg": "Deutschland",
+    "Krefeld": "Deutschland", "Remagen": "Deutschland", "Heidelberg": "Deutschland",
+    "Starnberg": "Deutschland", "Oberstdorf": "Deutschland",
+    "Freising": "Deutschland", "Dachau": "Deutschland",
+    "Bad Godesberg": "Deutschland", "Bad Tölz": "Deutschland",
+    "Linz": "Österreich", "Hilversum": "Niederlande",
 }
 PLACE_RX = re.compile(r"\b(" + "|".join(sorted(map(re.escape, PLACES), key=len, reverse=True)) + r")\b")
 
@@ -82,6 +92,14 @@ ENTITIES = [
     "Belgian Mission", "Restitutionsamt", "Landesverband", "Landvolkbank",
     "Bundesarchiv", "Ministerium", "Kunsthandlung", "Auktionshaus",
 ]
+# receiving-party nouns: a destination can be a role, not a place
+# ("zum Handler", "an die Bank", "an den Auktionator")
+RECEIVER_RX = re.compile(
+    r"\b((?:Handler|Händler|Kunsthändler|Antiquitätenhändler|Auktionator"
+    r"|Auktionshaus|Kunsthandlung|Bank|Bankhaus|Museum|Landesmuseum"
+    r"|Staatsmuseum|Kunstsammlung|Behörde|Dienststelle|Amt|Collecting Point"
+    r"|Verwaltung|Kommission|Ausschuss|Erbe|Erben|Käufer|Verkäufer|Besitzer"
+    r"|Eigentümer|Treuhänder|Konsulat|Botschaft|Militärregierung))\b", re.I)
 ENTITY_RX = re.compile(r"\b(" + "|".join(re.escape(e) for e in sorted(ENTITIES, key=len, reverse=True)) + r")", re.I)
 
 BATCH_RX = re.compile(
@@ -92,7 +110,10 @@ BATCH_RX = re.compile(
     r"|Kiste\s*Nr\.?\s*\d+)", re.I)
 
 # a preposition leading into a destination, so we do not grab any country mention
-PREP = r"(?:nach|an|to|into|in|über|via)"
+PREP = r"(?:nach|an|to|into|in|über|via|zum|zur)"
+# a name or address may sit between the preposition and the place:
+# "sent to Hans W. Lange, BERLIN" -> allow up to 3 capitalised tokens + comma
+NAME_BRIDGE = r"(?:[A-ZÄÖÜ][\wäöüß.-]*(?:\s+|,\s*)){0,3}?"
 
 DATE_RX = re.compile(
     r"(?:\b\d{1,2}\.\s?\d{1,2}\.\s?(?:19)?\d{2}\b"
@@ -263,6 +284,38 @@ def sentence_window(text, pos, limit=260):
 
 def find_events(text):
     events = []
+    # dated handover without a movement verb: "5.8.1948 an Holland"
+    dated_rx = re.compile(
+        r"\b\d{1,2}\.\s?\d{1,2}\.\s?(?:19)?\d{2}\s+(?:an|nach|to)\s+"
+        r"(?:der\s+|den\s+|die\s+|das\s+)?(" + "|".join(
+            sorted(map(re.escape, PLACES), key=len, reverse=True)) + r")\b", re.I)
+    for dm in dated_rx.finditer(text):
+        s, e = dm.span()
+        w_start, w_end = sentence_window(text, s)
+        place = dm.group(1)
+        wide = text[max(0, s - 600):e + 600]
+        objects = base.find_object_types(wide)
+        events.append({
+            "movement_family": "transfer",
+            "movement_text": "dated handover -> " + base.norm(place),
+            "span": [s, e],
+            "destination_found": True,
+            "destination_position": "dated",
+            "destination_place": place,
+            "destination_country": PLACES.get(place, "?"),
+            "destination_entity": None,
+            "shipment_ref": None,
+            "objects": [{"family": o["family"], "term": o["term"], "scope": "page"}
+                        for o in objects],
+            "object_count": None,
+            "date_raw": re.match(r"\d{1,2}\.\s?\d{1,2}\.\s?(?:19)?\d{2}",
+                                 text[s:]).group(0),
+            "confidence": "medium" if objects else "weak",
+            "signal_kind": "physical_movement",
+            "excluded": None,
+            "occurrences": 1,
+            "sentence": base.norm(text[w_start:w_end]),
+        })
     for fam, rx in MOVEMENTS:
         for m in rx.finditer(text):
             s, e = m.span()
@@ -270,14 +323,17 @@ def find_events(text):
             window = text[w_start:w_end]
             # destination must FOLLOW the verb (within 100 chars). A place
             # mentioned before it is usually the origin, not the destination.
-            after = text[e:e + 45]
+            after = text[e:e + 120]
             place = country = entity = batch = None
             best = None
-            for pm in re.finditer(PREP + r"\s+(?:der\s+|den\s+|die\s+|das\s+|the\s+)?", after, re.I):
+            for pm in re.finditer(PREP + r"\s+" + NAME_BRIDGE + r"(?:der\s+|den\s+|die\s+|das\s+|the\s+)?", after, re.I):
                 rest = after[pm.end():]
                 mp = PLACE_RX.match(rest)
                 if mp and (best is None or pm.start() < best[0]):
                     best = (pm.start(), "place", mp.group(1))
+                mr = RECEIVER_RX.match(rest)
+                if mr and (best is None or pm.start() < best[0]):
+                    best = (pm.start(), "receiver", mr.group(1))
                 me = ENTITY_RX.search(rest[:40])
                 if me and (best is None or pm.start() < best[0]):
                     best = (pm.start(), "entity", me.group(1))
@@ -286,6 +342,8 @@ def find_events(text):
                 if best[1] == "place":
                     place = best[2]
                     country = PLACES.get(place, "?")
+                elif best[1] == "receiver":
+                    entity = base.norm(best[2])
                 else:
                     entity = best[2]
             else:
@@ -294,7 +352,7 @@ def find_events(text):
                 # inside the clause; "von/vom X" is an origin, so skip those.
                 before = text[w_start:s]
                 cand = None
-                for pm in re.finditer(PREP + r"\s+(?:der\s+|den\s+|die\s+|das\s+|the\s+)?", before, re.I):
+                for pm in re.finditer(PREP + r"\s+" + NAME_BRIDGE + r"(?:der\s+|den\s+|die\s+|das\s+|the\s+)?", before, re.I):
                     lead = before[max(0, pm.start() - 8):pm.start()]
                     if re.search(r"(?:von|vom|from)\s*$", lead, re.I):
                         continue
@@ -310,15 +368,18 @@ def find_events(text):
             if mb:
                 batch = base.norm(mb.group(0))
 
-            # things that look like movement but are not a movement of objects
+            # things that look like movement but are not a movement of objects;
+            # only count as exclusion when the document/person wording sits
+            # right at the movement word, not anywhere in the window
             excluded = None
+            near = text[max(0, s - 40):e + 40]
             if TIME_RX.search(window):
                 excluded = "time-spent"
-            elif PERSON_RX.search(window):
+            elif PERSON_RX.search(near):
                 excluded = "person"
-            elif DOCUMENT_RX.search(window):
+            elif DOCUMENT_RX.search(near):
                 excluded = "documents"
-            elif HISTORICAL_RX.search(window):
+            elif HISTORICAL_RX.search(near):
                 excluded = "historical"
 
             # objects may sit in the same sentence or elsewhere on the page
