@@ -107,6 +107,29 @@ for the record and used by nothing. See `experiments/README.md`.
   `python3 -m harness score --archive b323 --run 2026-12-02`.
 - Sidecars per model: derived/claims_b323_2026-12-02_llm_<model>.jsonl.
 
+## Phase-2 reader (evening 2026-12-02, committed c19372d)
+
+First step of the agent-in-the-harness design, list-free, sidecar only:
+
+- `harness/segment.py` — cuts multi-document pages structurally (834 pages
+  -> 872 segments, median 772 chars, 150 multi-doc pages). No archive words.
+- `harness/reader.py` + `python3 -m harness read` — pass A names objects,
+  parties (role from a closed schema list) and places, each with a numbered
+  mention and a quote; pass B states what changed for each object using
+  reference numbers only (kind: ownership|custody|location|claim).
+  NO config lists in any prompt. Gate: quote on page, refs resolve,
+  from != to, referenced names must appear in the quote; the rest is parked
+  with a reason, never dropped.
+- Hard page `B_323_510_0363` (missed by rules and all 4 model sidecars):
+  thinking OFF misreads the direction (Kaefertal->Paris) and, after the
+  name-in-quote gate, accepts nothing; thinking ON accepts the correct
+  change (pictures Mohnen -> Hans W. Lange, sent to Berlin to be auctioned),
+  quote verified. Cost: ~17 s/pass off vs 55-112 s on.
+- Outputs: derived/phase2_b323_2026-12-02_hard_{off,on}.jsonl (raw answers
+  kept). Open: 10-page A/B both modes; temp sweep (0.0 only so far);
+  chain builder (object -> ordered events) and its scoring; pass C
+  (thinking resolver on parked segments) only if the A/B says so.
+
 ## Note for next session (2026-12-02, end of day)
 
 Conclusion of the day: at this level of abstraction a pure rule set hits a
