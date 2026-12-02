@@ -28,7 +28,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from harness.config import Config          # noqa: E402
-from harness import engine, audit, eval, llm_slot  # noqa: E402
+from harness import engine, audit, eval, llm_slot, benchmark  # noqa: E402
 
 
 def derived_dir():
@@ -92,6 +92,13 @@ def cmd_llm(args):
                          + (["--limit", str(args.limit)] if args.limit else []))
 
 
+def cmd_benchmark(args):
+    argv = ["--archive", args.archive, "--run", args.run, "--reference", args.reference]
+    if getattr(args, "llm", None):
+        argv += ["--llm", args.llm]
+    return benchmark.main(argv)
+
+
 def cmd_check(args):
     cfg = Config(ROOT, args.archive)
     derived = derived_dir()
@@ -145,6 +152,8 @@ def main():
             ("audit", cmd_audit, []),
             ("sample", cmd_sample, []),
             ("score", cmd_score, []),
+            ("benchmark", cmd_benchmark, [("--reference", {"required": True}),
+                                         ("--llm", {"default": None})]),
             ("check", cmd_check, []),
             ("llm", cmd_llm, [("--dry-run", {"action": "store_true"}),
                              ("--limit", {"type": int, "default": 0})])):
