@@ -24,8 +24,8 @@ import b323_objectid as base
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 RUN_DATE = "2026-12-01"
-RULES_VERSION = "2026-12-01.c"
-SCHEMA_VERSION = 1
+RULES_VERSION = "2026-12-01.d"
+SCHEMA_VERSION = 2
 
 # --- movement words ------------------------------------------------------------
 MOVEMENTS = [
@@ -59,6 +59,9 @@ PLACES = {
     "Schweiz": "Schweiz", "Zürich": "Schweiz", "Basel": "Schweiz",
     "Österreich": "Österreich", "Austria": "Österreich", "Wien": "Österreich",
     "Israel": "Israel", "Palästina": "Israel", "Polen": "Polen",
+    "Jugoslawien": "Jugoslawien", "Yugoslavia": "Jugoslawien",
+    "Kroatien": "Jugoslawien", "Slowenien": "Jugoslawien",
+    "Zagreb": "Jugoslawien", "Belgrad": "Jugoslawien",
     "Tschechoslowakei": "Tschechoslowakei", "Ungarn": "Ungarn",
     "Spanien": "Spanien", "Portugal": "Portugal", "Schweden": "Schweden",
     "Dänemark": "Dänemark", "Norwegen": "Norwegen",
@@ -110,6 +113,127 @@ OWNERSHIP_RX = re.compile(
     r"|übereignet|erworben von|purchased by|bought by", re.I)
 CLAIM_HOLDER_RX = re.compile(r"Bank|Volksbank|Landvolkbank|Landesverband|Verband|Kasse|Gesellschaft", re.I)
 
+# owner mentions: same triggers plus owner-role nouns on their own
+OWNER_EXTRA_RX = re.compile(
+    r"Eigent(?:ü|ue)mer|Besitzer|Vorbesitzer|Voreigent(?:ü|ue)mer"
+    r"|Verk(?:ä|ae)ufer|K(?:ä|ae)ufer|im Besitz", re.I)
+
+# name-like runs: 1-4 capitalised tokens with optional particles, so
+# "Max Mustermann", "van der Berg", "Kunsthandlung Weber". Beta: filtered by
+# stop-words and by the place/entity lists; every hit keeps its snippet so a
+# human can check it in seconds.
+NAME_PART = r"(?:von|van|de|der|den|zu|zum|zur|la|le|du|an|am)"
+NAME_RX = re.compile(
+    r"\b(?:" + NAME_PART + r"\s+)?[A-ZÄÖÜ][A-Za-zÄÖÜäöüß\-']{1,}"
+    r"(?:(?:\s+" + NAME_PART + r")?\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß\-']{1,}){0,3}\b")
+ORG_RX = re.compile(
+    r"\b[A-ZÄÖÜ][\wäöüß.&-]*(?:\s+[A-ZÄÖÜ][\wäöüß.&-]*)*\s+"
+    r"(?:GmbH|AG|KG|OHG|Bankverein|Bankhaus|Bank|Gesellschaft|Verband|Kasse"
+    r"|Aktiengesellschaft|Kommanditgesellschaft)\b", re.I)
+NAME_STOP = {
+    "Betreff", "Betr", "Anlage", "Anlagen", "Blatt", "Blattzahl", "Aktenzeichen",
+    "Sehr", "Werte", "Mit", "Freundlichen", "Grüßen", "Gruss", "Gruß",
+    "Herr", "Frau", "Der", "Die", "Das", "Im", "In", "Bei", "Nach", "Es", "Sie",
+    "Wir", "Hiermit", "Folgende", "Obige", "Nr", "Bd", "Soweit", "Hier",
+    "January", "February", "March", "April", "May", "June", "July", "August",
+    "September", "October", "November", "December",
+    "Januar", "Februar", "März", "Juni", "Juli", "Oktober", "Dezember",
+    # form/header words and common nouns that turn up near ownership wording
+    "Allg", "Allgemeine", "Inland", "Ausland", "Standpunkt", "Antrag",
+    "Anspruch", "Ansprüche", "Durchschlag", "Durchschläge", "Korrespondenz",
+    "Rechtsanwalt", "Dr", "Prof", "Bremen", "Köln", "Düsseldorf", "Bonn",
+    "Hamburg", "Berlin", "München", "Wien", "Paris", "London", "Frankfurt",
+}
+# longer stems: a candidate whose token starts with one of these is a common
+# noun or an adjective, not a name (beta filter, snippet keeps it checkable)
+NAME_STOP_STEMS = (
+    "Restitutionsgeschädigt", "Restitutionsforder", "Durchschlag",
+    "Korrespondenz", "Münchener", "Münchner", "Kasernenstrass", "Kasernenstraß",
+    "Strass", "Straß", "Kunsthandel", "Forderung", "Ansicht", "Bezeichnung",
+    "Geschäftsstell", "Postscheck", "Telefon", "Objekt",
+)
+
+
+def find_place_refs(text):
+    """Every place and receiving-body mention on the page, with spans."""
+    refs = []
+    for m in PLACE_RX.finditer(text):
+        p = m.group(1)
+        refs.append({"kind": "place", "value": p, "country": PLACES[p],
+                     "span": [m.start(), m.end()]})
+    for m in ENTITY_RX.finditer(text):
+        refs.append({"kind": "entity", "value": base.norm(m.group(0)),
+                     "span": [m.start(), m.end()]})
+    refs.sort(key=lambda r: r["span"][0])
+    return refs
+
+
+def _name_ok(name):
+    toks = name.split()
+    if len(name) < 4 or len(toks) > 5:
+        return False
+    if any(t in NAME_STOP for t in toks):
+        return False
+    if any(t.lower().startswith(stem.lower()) for t in toks
+           for stem in NAME_STOP_STEMS):
+        return False
+    if any(len(t) == 1 for t in toks):
+        return False
+    if name in PLACES or name in ENTITIES:
+        return False
+    return True
+
+
+def find_owners(text):
+    """Owner mentions near ownership wording, with snippet; beta chain list."""
+    owners, mentioned = [], False
+    for rx in (OWNERSHIP_RX, CLAIM_HOLDER_RX, OWNER_EXTRA_RX):
+        for m in rx.finditer(text):
+            mentioned = True
+            win_start = max(0, m.start() - 140)
+            win = text[win_start:m.end() + 140]
+            for nm in NAME_RX.finditer(win):
+                name = base.norm(nm.group(0))
+                if not _name_ok(name):
+                    continue
+                s = win_start + nm.start()
+                e_ = win_start + nm.end()
+                snip_start, snip_end = sentence_window(text, s)
+                owners.append({
+                    "name": name,
+                    "trigger": base.norm(m.group(0)),
+                    "span": [s, e_],
+                    "snippet": base.norm(text[snip_start:snip_end]),
+                })
+            for om in ORG_RX.finditer(win):
+                name = base.norm(om.group(0))
+                if not _name_ok(name):
+                    continue
+                s = win_start + om.start()
+                e_ = win_start + om.end()
+                snip_start, snip_end = sentence_window(text, s)
+                owners.append({
+                    "name": name,
+                    "trigger": base.norm(m.group(0)),
+                    "span": [s, e_],
+                    "snippet": base.norm(text[snip_start:snip_end]),
+                })
+    # dedupe, keep first occurrence order
+    seen = set()
+    unique = []
+    for o in owners:
+        key = (o["name"], tuple(o["span"]))
+        if key not in seen:
+            seen.add(key)
+            unique.append(o)
+    distinct = list(dict.fromkeys(o["name"] for o in unique))
+    return {
+        "mentioned": mentioned,
+        "owners": unique,
+        # beta: more than one distinct name near ownership wording on a page
+        "chain": distinct if len(distinct) > 1 else [],
+    }
+
 # movement words that describe people or paperwork rather than objects
 PERSON_RX = re.compile(r"\bSoldat\w*|als Zivilist\w*|\bcivilian|as a civilian", re.I)
 TIME_RX = re.compile(r"verbrachte\s+(?:die\s+)?(?:letzten\s+)?(?:Tage|Zeit|Wochen|Monate|Jahre)", re.I)
@@ -157,12 +281,31 @@ def find_events(text):
                 me = ENTITY_RX.search(rest[:40])
                 if me and (best is None or pm.start() < best[0]):
                     best = (pm.start(), "entity", me.group(1))
+            dest_pos = "after_verb" if best else None
             if best:
                 if best[1] == "place":
                     place = best[2]
                     country = PLACES.get(place, "?")
                 else:
                     entity = best[2]
+            else:
+                # German puts the destination first: "nach Jugoslawien versandt",
+                # "zur Restitution nach Belgien übergeben". Look before the verb
+                # inside the clause; "von/vom X" is an origin, so skip those.
+                before = text[w_start:s]
+                cand = None
+                for pm in re.finditer(PREP + r"\s+(?:der\s+|den\s+|die\s+|das\s+|the\s+)?", before, re.I):
+                    lead = before[max(0, pm.start() - 8):pm.start()]
+                    if re.search(r"(?:von|vom|from)\s*$", lead, re.I):
+                        continue
+                    rest = before[pm.end():]
+                    mp = PLACE_RX.match(rest)
+                    if mp:
+                        cand = (mp.group(1), pm.start())
+                if cand:
+                    place = cand[0]
+                    country = PLACES.get(place, "?")
+                    dest_pos = "before_verb"
             mb = BATCH_RX.search(window)
             if mb:
                 batch = base.norm(mb.group(0))
@@ -196,6 +339,7 @@ def find_events(text):
 
             if excluded:
                 place = country = entity = batch = None
+                dest_pos = None
             destination_found = bool(place or entity or batch)
 
             # a change of hands is a signal too, even when nothing physically moved
@@ -217,6 +361,7 @@ def find_events(text):
                                         base.norm(m.group(0))),
                 "span": [s, e],
                 "destination_found": destination_found,
+                "destination_position": dest_pos,
                 "destination_place": place,
                 "destination_country": country,
                 "destination_entity": entity,
@@ -238,8 +383,9 @@ def find_events(text):
             merged[key]["occurrences"] += 1
             if not merged[key]["destination_found"] and ev["destination_found"]:
                 merged[key].update({k: ev[k] for k in (
-                    "destination_found", "destination_place", "destination_country",
-                    "destination_entity", "shipment_ref", "confidence")})
+                    "destination_found", "destination_position", "destination_place",
+                    "destination_country", "destination_entity", "shipment_ref",
+                    "confidence")})
             continue
         ev["occurrences"] = 1
         merged[key] = ev
@@ -263,12 +409,18 @@ def main():
     pages_with = 0
     pages_movement_no_dest = 0
     dest_places = Counter()
+    dest_pos = Counter()
     kinds = Counter()
+    pages_places = 0
+    pages_owners = 0
+    chain_pages = 0
     with open(out_path, "w", encoding="utf-8") as out:
         for path in files:
             rec = json.load(open(path, encoding="utf-8"))
             text = rec.get("transcriptie") or ""
             events = find_events(text)
+            place_refs = find_place_refs(text)
+            owner_info = find_owners(text)
             if events:
                 pages_with += 1
             if events and not any(e["destination_found"] for e in events):
@@ -279,13 +431,27 @@ def main():
                 kinds[e["signal_kind"]] += 1
                 if e["destination_place"]:
                     dest_places[e["destination_place"]] += 1
+                if e.get("destination_position"):
+                    dest_pos[e["destination_position"]] += 1
+            if any(p["kind"] == "place" for p in place_refs):
+                pages_places += 1
+            if owner_info["mentioned"]:
+                pages_owners += 1
+            if owner_info["chain"]:
+                chain_pages += 1
 
             out.write(json.dumps({
                 "doc_id": os.path.basename(path)[:-5],
                 "file": os.path.relpath(path, ROOT),
                 "page_class": base.page_class(text),
+                "movement_mentioned": bool(events),
                 "shipments_found": any(e["destination_found"] for e in events),
                 "events": events,
+                "place_mentioned": any(p["kind"] == "place" for p in place_refs),
+                "place_references": place_refs,
+                "owner_mentioned": owner_info["mentioned"],
+                "owners": owner_info["owners"],
+                "ownership_chain_beta": owner_info["chain"],
                 "source": {"bestandsnaam": rec.get("bestandsnaam"),
                            "volledig_pad": rec.get("volledig_pad")},
                 "schema_version": SCHEMA_VERSION,
@@ -299,7 +465,11 @@ def main():
         print("events by confidence:", dict(conf))
         print("events by movement type:", dict(fam))
         print("events by signal kind:", dict(kinds))
+        print("destination capture position:", dict(dest_pos))
         print("destinations:", dest_places.most_common(12))
+        print(f"pages with a place mention: {pages_places}   "
+              f"with an owner mention: {pages_owners}   "
+              f"with a beta ownership chain: {chain_pages}")
     print(f"wrote {out_path} (rules {RULES_VERSION})")
 
 

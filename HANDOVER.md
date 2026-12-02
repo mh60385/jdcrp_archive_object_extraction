@@ -1,6 +1,6 @@
 # Handover — state of the B 323 object-reference work
 
-Last updated: 2026-12-01. Rules version in the output files: `2026-12-01.c`.
+Last updated: 2026-12-01. Rules version in the output files: `2026-12-01.d`.
 
 ## Where things stand
 
@@ -10,13 +10,15 @@ archive in `B323/` is read-only for every script; nothing has been written into 
 | File | What it is |
 |---|---|
 | `b323_objectid.py` | page class, object reference numbers, object-type keywords |
-| `b323_shipments.py` | movement signals: physical movement and change of hands |
+| `b323_shipments.py` | movement signals, place mentions, owner mentions, beta ownership chain |
 | `b323_validate.py` | builds and scores the 50-page hand-check sheet |
 | `b323_check.py` | 25 end-to-end integrity checks; changes nothing |
+| `b323_audit.py` | independent audit pass; verifies every snippet against the archive text with a fuzzy threshold, flags failures |
 | `derived/object_refs_2026-12-01.jsonl` | 834 records, one per document |
-| `derived/shipments_2026-12-01.jsonl` | 834 records, signals nested per page |
+| `derived/shipments_2026-12-01.jsonl` | 834 records, signals + places + owners nested per page |
+| `derived/audit_2026-12-01.jsonl` | one audit verdict per document; failures carry check name and score |
 | `derived/validation_sample_2026-12-01.tsv` | 50 pages, blank columns for a human read |
-| `derived/validation_sample_2026-12-01_draft-read.tsv` | same 50 pages, my draft read — not a human check |
+| `derived/validation_sample_2026-12-01_draft-read.tsv` | 50 pages against rules .c — stale for the new destination fields |
 
 ## Numbers
 
@@ -33,6 +35,34 @@ Page classes: content 591, stub 192, empty 45, front_page 6.
 | Total | 834 | 238 | 393 | 311 | 82 | 33 |
 
 Object layer: reference numbers on 221 pages, object-type words on 326 pages.
+
+Shipment layer, rules `2026-12-01.d`: movement on 238 pages (393 events);
+destination captured on 59 pages (74 events: 34 after the verb, 40 before it);
+place mention on 500 pages; owner mention on 262 pages; beta ownership chain
+(more than one distinct name) on 260 pages. Destination capture is deliberately
+conservative; owner names are a beta field — noisy by design, every hit keeps
+its snippet for a seconds-long human check. The audit pass
+(`b323_audit.py --threshold 0.85`) currently passes all 834 documents and was
+negative-tested: corrupted and invented snippets fail at scores near 0.23.
+
+## What changed in rules .d
+
+1. **Pre-verbal destinations captured.** German puts the destination before the
+   verb ("zur Restitution nach Belgien übergeben"); the rules now also look
+   before the verb inside the clause, skipping "von/vom X" origins. Each event
+   records `destination_position` (`after_verb` / `before_verb`).
+2. **`place_mentioned` + `place_references`** per page, every place and
+   receiving-body mention with span and country mapping.
+3. **`owner_mentioned` + `owners` + `ownership_chain_beta`.** Names near
+   ownership wording, filtered by stop-lists; the chain lists the distinct
+   names when more than one shares a page. Beta: expect noise, that is what
+   the snippets and the human check are for.
+4. **Yugoslavia** added to the place list (a known gap).
+5. **The audit pass exists** and is independent: it imports nothing from the
+   extraction scripts, re-reads the archive, and scores every snippet against
+   the page text with a similarity threshold instead of exact substring match.
+   Failures are flagged in `derived/audit_<date>.jsonl` for the extraction to
+   drop; nothing is silently deleted.
 
 ## Decisions taken
 
@@ -51,19 +81,16 @@ Object layer: reference numbers on 221 pages, object-type words on 326 pages.
 
 ## Open items, in order of importance
 
-1. **German word order breaks destination capture.** The destination must currently
-   follow the verb, but German puts the phrase first: "nach Jugoslawien versandt",
-   "zur Restitution nach Belgien übergeben". Six of fifteen sampled pages name a
-   destination the rules miss. Fix: also look before the verb within the clause.
-2. **Place list gaps.** Yugoslavia, and English spellings generally. Munich was
-   added and fixed a real error ("Art Collecting Point, Munich" resolved to France).
-3. **Destination precision is about 70%**, measured on the draft read of 50 pages.
-   Do not report the destination field as fact until item 1 is fixed and a human
-   has checked the sheet.
-4. **The hand check has not been done.** The numbers above come from my own read of
-   the 50 pages, which is a smoke test, not the defensible measurement. Fill
-   `validation_sample_2026-12-01.tsv` and run `python3 b323_validate.py --score`.
-5. **Say plainly that the patterns were AI-drafted** if jdcrp asks about method, and
+1. **Destination precision is measured only on the .c rules.** The draft read
+   found about 70% precision; .d adds pre-verbal capture, which is unmeasured
+   until a human checks the sheet. The 50-page sheet was rebuilt for .d; the
+   old draft-read no longer matches it.
+2. **The hand check has not been done** (out of scope for this POC, agreed).
+   Fill `validation_sample_2026-12-01.tsv` and run `python3 b323_validate.py --score`.
+3. **Owner names are beta.** The stop-lists catch header words, addresses and
+   common nouns, but form words and OCR fragments still slip through. The
+   snippet on every hit is the check.
+4. **Say plainly that the patterns were AI-drafted** if jdcrp asks about method, and
    that the delivered tool is offline, deterministic and hand-corrected. Sample page
    text did pass through a hosted assistant during development.
 
@@ -71,10 +98,12 @@ Object layer: reference numbers on 221 pages, object-type words on 326 pages.
 
 ```
 python3 b323_objectid.py      # object layer
-python3 b323_shipments.py     # movement layer
+python3 b323_shipments.py     # movement + place + owner layer
 python3 b323_validate.py      # rebuild the 50-page sheet
 python3 b323_check.py         # 25 integrity checks, expect all PASS
+python3 b323_audit.py         # independent audit, expect all 834 PASS
 ```
 
 Reruns are byte-identical: same archive in, same file out. Deleting `derived/` is
-safe; the next run recreates it.
+safe; the next run recreates it. The work is under git since the .c baseline;
+rules changes are one commit each, so every rules version stays diffable.
