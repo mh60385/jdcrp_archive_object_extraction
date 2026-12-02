@@ -79,3 +79,25 @@ llama 0.92, qwen 0.93, gemma 0.60, granite 0.40.
 - Evidence-quote verification (0.85 fuzzy) is a low bar for models that copy
   the passage; it catches invented or paraphrased quotes, not wrong judgments
   with real quotes.
+
+## Three-stage harness (rules -> judge -> reader), gemma, temp 0.3 (added 2026-12-02)
+
+Stages measured separately against the agent recon:
+
+| stage | result |
+|---|---|
+| 1 RULES pool | 784 candidates (384 destination, 400 owner); reference destinations found in pool: 29/40 (recall 72%) |
+| 2 JUDGE alone | yes-bias: 267 yes verdicts, only 25% matched reference |
+| 2 JUDGE + mechanical gate | 200 accepted (26%); destinations: P 53% (40/75) — pilot pages 100%, full sample lower |
+| 3 READER ungated | stated destinations on 39/42 residue events, mostly not matching reference — F1 sink |
+| combined (deduped, reader gated) | P 0.42, R 0.53, **F1 0.47** |
+
+Verdict: the mechanical gate (quote must contain destination-prep + candidate,
+no origin-prep) is what makes the judge usable — it took precision from 25%
+to 53% on the full sample. But the full loop as wired does not yet beat the
+old two-stage gemma pass (F1 0.61) or even rules alone (0.51): the judge
+quotes sentences containing the candidate without checking the candidate's
+role, and the reader over-reports. Next steps if continued: per-event (not
+per-page) candidate judging, judge prompt retrained on the gate's own
+rejections, and dedupe/direction checks moved before the judge so the model
+only sees pre-filtered candidates.

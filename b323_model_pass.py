@@ -99,6 +99,19 @@ def coerce(answer):
     return out
 
 
+def dest_match(mdest, refdests):
+    """A model destination counts when it fuzzy-matches a reference one."""
+    t = tu.norm(mdest or "").lower()
+    if not t:
+        return False
+    for d in refdests:
+        dl = tu.norm(d).lower()
+        if tu.partial_ratio(t, dl) >= 0.85 or (len(t) >= 4 and t in dl) \
+                or (len(dl) >= 4 and dl in t):
+            return True
+    return False
+
+
 def events_on_sample():
     """(doc_id, group, event) for every event on the 50-page sample."""
     sample = {r["doc_id"]: r["group"] for r in tu.load_jsonl(PREP)}
@@ -153,19 +166,35 @@ def run_fallback():
 
 
 FALLBACK_SYSTEM = SYSTEM + " The whole page is given, so an owner or a \
-destination named in a different sentence than the movement word still counts."
+destination named in a different sentence than the movement word still counts. \
+You are precise: name only destinations you are sure of, and prefer omitting \
+one to guessing one."
 
-FALLBACK_USER = """A passage on this page mentions a movement of objects, but \
-the destination or owner may be named elsewhere on the page. Read the whole \
-page and report as JSON:
-{{"destination": "<place or receiver the objects went to, or null if the \
-page names none>", "owner": "<owner, claimant, seller or buyer named, or \
-null>", "evidence": "<verbatim quote, max 200 chars>", "cannot_tell": \
-true|false}}
+FALLBACK_USER = """On this page, objects are moved, restituted, sold or handed \
+over. Report as JSON:
+{{"destinations": ["<place or receiver the objects went TO>", ...], \
+"owner": "<owner, claimant, seller or buyer named, or null>", \
+"evidence": "<verbatim quote, max 200 chars>", "cannot_tell": true|false}}
 
-A destination follows nach / an / zum / zur / to / into. A place after von / \
-aus / from is the origin — skip it. Ignore historical movements (Napoleonic \
-wars) and movements of letters or people.
+Count as destination only:
+- a place after nach / an / zum / zur / to / into — "nach Frankreich", \
+"an Holland", "zum Handler";
+- a receiving body so transferred to — "the Art Collecting Point, Munich".
+Do NOT count:
+- origins — "von Holland", "aus Frankreich", "from Paris" is where they \
+came FROM;
+- letter or document routing — "an den Herrn Minister", "weitergeleitet";
+- where a sale or auction took place — "in Paris verkauft", "im Dorotheum \
+veräussert";
+- historical movements — anything under Napoleon or before 1933.
+Examples: "die Bilder nach Frankreich restitutiert" -> ["Frankreich"]; \
+"5.8.1948 an Holland" -> ["Holland"]; "sent to Hans W. Lange, BERLIN" -> \
+["Berlin"]; "Rückgabe nach Deutschland an den Käufer" -> ["Deutschland"]; \
+"ob sie ... nach Frankreich verbracht worden waren (napoleonische Kriege)" \
+-> [].
+
+If the page names no destination, return an empty list — that is a valid and \
+common answer.
 
 Page:
 ---
@@ -200,10 +229,14 @@ def ask_model_page(page_text):
 
 
 def coerce_page(answer):
+    """Fallback answers carry a destinations LIST; keep them all."""
     out = coerce(answer)
     dests = out.get("destination")
     if isinstance(dests, list):
-        out["destination"] = dests[0] if dests else None
+        out["destinations"] = [str(d).strip() for d in dests if str(d).strip()]
+        out["destination"] = out["destinations"][0] if out["destinations"] else None
+    elif out.get("destination"):
+        out["destinations"] = [out["destination"]]
     return out
 
 
@@ -227,12 +260,14 @@ def _compare():
 
 
 def compare_combined():
-    """Final: passage answer, else fallback answer; both evidence-checked."""
+    """Final: passage answer, else fallback; destinations scored as sets,
+    string-level (a stated destination counts only if it matches)."""
     agent = {r["doc_id"]: r for r in tu.load_jsonl(AGENT)}
     rows = [r for r in tu.load_jsonl(OUT) if not r.get("error")]
     fb = {(r["doc_id"], r["event_index"]): r
           for r in tu.load_jsonl(FALLBACK) if not r.get("error")}
-    n = d_ok = o_ok = ev_ok = filled = 0
+    n = filled = ev_ok = 0
+    tp = fp = fn = 0
     for r in rows:
         if r["doc_id"] not in agent:
             continue
@@ -243,14 +278,31 @@ def compare_combined():
             src = fb[(r["doc_id"], r["event_index"])]
             a = src["answer"]
             filled += 1
-        ref = agent[r["doc_id"]]["judgment"]
-        d_ok += (a.get("destination") is None) == (not ref.get("destinations"))
-        o_ok += (a.get("owner") is not None) == bool(ref.get("owner_mentioned"))
+        ref = agent[r["doc_id"]]["judgment"].get("destinations") or []
+        mdests = a.get("destinations") or ([a["destination"]] if a.get("destination") else [])
+        mdests = [d for d in mdests if d]
         ev_ok += src.get("evidence_verified", False)
+        matched_ref = set()
+        for md in mdests:
+            hit = None
+            for rd in ref:
+                if rd in matched_ref:
+                    continue
+                if dest_match(md, [rd]):
+                    hit = rd
+                    break
+            if hit:
+                matched_ref.add(hit)
+            else:
+                fp += 1
+        tp += len(matched_ref)
+        fn += len([d for d in ref if d not in matched_ref])
+    p = tp / (tp + fp) if tp + fp else 0
+    r = tp / (tp + fn) if tp + fn else 0
     print(f"combined (passage + fallback) on {n} events, "
           f"{filled} filled by fallback:")
-    print(f"  destination stated/not   agree {d_ok}/{n}  ({d_ok / n:.0%})")
-    print(f"  owner stated/not         agree {o_ok}/{n}  ({o_ok / n:.0%})")
+    print(f"  destination string-level: P={p:.2f} R={r:.2f} "
+          f"F1={2 * p * r / (p + r) if p + r else 0:.2f}  (TP {tp}, wrong {fp}, missed {fn})")
     print(f"  evidence quotes verified {ev_ok}/{n}")
 
 
