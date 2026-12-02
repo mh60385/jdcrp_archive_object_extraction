@@ -106,3 +106,25 @@ for the record and used by nothing. See `experiments/README.md`.
   still blank. That is the only externally defensible score; fill it, then
   `python3 -m harness score --archive b323 --run 2026-12-02`.
 - Sidecars per model: derived/claims_b323_2026-12-02_llm_<model>.jsonl.
+
+## Note for next session (2026-12-02, end of day)
+
+Conclusion of the day: at this level of abstraction a pure rule set hits a
+ceiling — every fix on the /50 benchmark was another hand-written pattern
+(entities as destinations, missing verbs, verb-final prepositions, phrase-gap
+rules, "in" handling, alias canonicalisation), and each new archive would need
+its own set. So the next step is an agent inside the harness, not more rules:
+the model becomes a first-class component (per-page reading with constrained
+output, or mining the config from the archive), while the regex gate, the
+span+sentence evidence and the independent audit stay as the safety rails —
+they are what made the small models safe today (0 unverified accepts).
+
+Open, in order:
+1. Apply the six deterministic fixes already diagnosed (see progress log):
+   entity aliases as destinations, verbs `restituted/ausgehändigt/handed over`,
+   verb-final prep opens the phrase, article/comma gap rule, "in" only with a
+   receiver in the phrase, canonical-alias scoring in benchmark.
+2. Re-run extract/audit/check/benchmark on the /50 after those fixes.
+3. Then design the agent-in-the-harness step (gated, sidecar, audit-checked).
+4. The 50-page sheet (derived/sheet_b323_2026-12-02.tsv) is still blank — the
+   only externally defensible score when a human fills it.
