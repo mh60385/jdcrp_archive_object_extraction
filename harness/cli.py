@@ -28,7 +28,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from harness.config import Config          # noqa: E402
-from harness import engine, audit, eval, llm_slot, benchmark  # noqa: E402
+from harness import engine, audit, eval, llm_slot, benchmark, reader  # noqa: E402
 
 
 def derived_dir():
@@ -99,6 +99,24 @@ def cmd_benchmark(args):
     return benchmark.main(argv)
 
 
+def cmd_read(args):
+    argv = ["--archive", args.archive, "--run", args.run,
+            "--temp", str(args.temp), "--tag", args.tag]
+    if args.sample:
+        argv += ["--sample", str(args.sample)]
+    if args.limit:
+        argv += ["--limit", str(args.limit)]
+    if args.docs:
+        argv += ["--docs", args.docs]
+    if args.model:
+        argv += ["--model", args.model]
+    if args.think:
+        argv += ["--think"]
+    if getattr(args, "save_raw", False):
+        argv += ["--save-raw"]
+    return reader.main(argv)
+
+
 def cmd_check(args):
     cfg = Config(ROOT, args.archive)
     derived = derived_dir()
@@ -156,7 +174,16 @@ def main():
                                          ("--llm", {"default": None})]),
             ("check", cmd_check, []),
             ("llm", cmd_llm, [("--dry-run", {"action": "store_true"}),
-                             ("--limit", {"type": int, "default": 0})])):
+                             ("--limit", {"type": int, "default": 0})]),
+            ("read", cmd_read, [("--sample", {"type": int, "default": 0}),
+                                ("--limit", {"type": int, "default": 0}),
+                                ("--docs", {"default": ""}),
+                                ("--temp", {"type": float, "default": 0.2}),
+                                ("--model", {"default": "gemma4-e2b-instruct"}),
+                                ("--tag", {"default": "t0.2"}),
+                                ("--think", {"action": "store_true"}),
+                                ("--save-raw", {"action": "store_true",
+                                                "dest": "save_raw"})])):
         p = sub.add_parser(name)
         p.add_argument("--archive", required=True)
         p.add_argument("--run", default=datetime.date.today().isoformat())
