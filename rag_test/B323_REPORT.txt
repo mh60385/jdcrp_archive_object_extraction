@@ -1,0 +1,105 @@
+
+Finding Records in the B 323 Archive: A Report on the Multilingual Search
+Work done November 2026 — plain-language summary for researchers
+
+What problem were we solving?
+
+The archive transcripts (B 323 files 509, 510, 511) are OCR scans of WWII
+art-restitution records. They switch languages constantly: a single file may hold a
+German letter, a French cover sheet, and an English Monuments, Fine Arts and
+Archives receipt.
+
+We built a computer search so you can ask questions in one language and still find
+records written in the others. The problem we started with: when the search
+received a question in, say, English, it found mostly English records — even when
+the best answer was a German document. Ask the identical question in German or
+French, and you got a noticeably different set of files. The language you typed in
+was steering what you saw. We tested this by asking the same question in three
+languages: only about a quarter to two-thirds of the top results matched across
+languages.
+
+What is the search doing now?
+
+Every question goes through five steps:
+
+1. Translation. A language model rephrases your question into German, English
+   and French — using the wording the archive itself uses (for example, "painting"
+   becomes Gemälde, "restituted" becomes restituiert / restitué).
+2. Keywords. The important names, years and catalogue numbers you typed (for
+   example "Mü. 32323", "APO 751", "Kahn Nr. 72") are pulled out automatically.
+3. Three searches. The translated question is searched semantically (by
+   meaning, so "given back" also finds restituiert), and the keywords are
+   searched word-by-word, which catches exact matches like file numbers — done
+   once per language.
+4. Fusion. The three result sets are merged by rank voting (results that appear
+   in several languages win), so a record relevant in any language rises.
+5. Quality pass. A comparison model re-reads the best candidates and sorts
+   them by how well each actually answers your question.
+
+Result: ask the same question in English, German, or French — you now get the
+same records. In our tests, at least the first four results were identical no
+matter which language was used; only the fifth slot occasionally swapped between
+two nearly identical documents. Before this work, the results differed
+substantially by input language.
+
+How do we know it works?
+
+We keep a set of 30 realistic research questions (about Goudstikker, the Brings
+family, the Wiesbaden Collecting Point, specific paintings, and so on) and checked
+every design change against them by hand. The full report with all numbers is in
+B323_MTRACK.md; the recorded search outputs are in eval_logs/.
+
+Highlights a researcher cares about:
+
+- Same question, three languages → same files. The old input-language bias is
+  gone from the search results.
+- The quality pass is doing real work. Without it, in 3 out of 4 test
+  questions a strong record was ranked deep and was not shown in the first
+  results. With it, those records surface in the top five.
+- Exact identifiers still work. Questions containing catalogue numbers (Mü.
+  32323) or filer identifiers (Bremen APO 751) return the exact documents without
+  needing special syntax.
+
+How to use it
+
+- Open the search page in a browser (port 8010 on the machine running the
+  server — any language in the box works).
+- Type your question as a natural sentence: Which paintings were restituted to
+  France in 1946 and 1947? — in English, German or French, as you prefer.
+- Use "Summarize" afterwards: it quotes the retrieved records, with file numbers,
+  rather than answering from outside knowledge.
+- Clicking a result's file name takes you to the scanned document (.json next to
+  the scanned page images in the archive folders).
+
+Known limits
+
+- The archive text is OCR. Scanned, sometimes broken words means the search
+  can miss a record whose text was badly transcribed. The exact-word passage
+  mentions above helps with these.
+- Very short queries (two words, or one identifier) work best when they also
+  say what the item is: "Mü. 32323 Burkmair portrait" beats "32323".
+- The word "restituted" family: the search knows the archive's synonyms
+  (restituiert, Rückgabe, zurückgegeben, restitué, returned, handed over), but
+  unusual phrasings ("got the paintings back") are handled by the semantic search,
+  with somewhat less precision.
+- Two near-identical documents can fill two result slots (the archive file
+  contains duplicates). This is normal, not an error.
+- Machine may not know what counts as "best". The final ranking is machine
+  judgment; the measured score of the full search on our hand-checked question set
+  was 96 of a possible 150 relevant records in the top 5.
+
+What changed behind the scenes (one paragraph, no jargon)
+
+Over several test rounds we tried and kept or discarded: machine-generated keyword
+lists (dropped — no measurable improvement, occasionally wrong terms), a dedicated
+translation-only neural translator (dropped — it mistranslated key archive terms
+like Rückerstattung to "refund"), a lighter cross-language comparison model
+(nearly adopted — but tests showed it would hide the strongest records in 3 of 4
+searches), and smaller/faster models (kept for translation tests only). The final choice for translation is Granite, a small reliable model; in tests Gemma
+translated slightly more faithfully and can be switched in when needed. Everything
+is re-runnable from the scripts referenced in the technical documentation.
+
+
+Technical companion: B323_MTRACK.md (all measurements), B323_SEARCH_SETUP.md
+(build log), eval_logs/ (recorded outputs), DATA_TREATMENT.md (how the files
+were tagged and indexed). 

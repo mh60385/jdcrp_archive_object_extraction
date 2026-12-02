@@ -1,0 +1,2458 @@
+{
+ "t1k1r1": {
+  "bank": [
+   {
+    "query": "Which paintings were restituted to France in 1946 and 1947?",
+    "top5": [
+     "B_323_510_0188.json",
+     "B_323_510_0191.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0223.json"
+    ]
+   },
+   {
+    "query": "restituierte Gemälde nach Frankreich 1946 Liste",
+    "top5": [
+     "B_323_510_0216.json",
+     "B_323_510_0218.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0223.json"
+    ]
+   },
+   {
+    "query": "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?",
+    "top5": [
+     "B_323_511_0047.json",
+     "B_323_511_0044.json",
+     "B_323_511_0030.json",
+     "B_323_510_0140.json",
+     "B_323_511_0031.json"
+    ]
+   },
+   {
+    "query": "Tagebuch Haberstock Central Collecting Point München",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_510_0220.json",
+     "B_323_511_0105.json",
+     "B_323_511_0412.json",
+     "B_323_511_0411.json"
+    ]
+   },
+   {
+    "query": "Memling Madonna Säulenhalle Amsterdam provenance",
+    "top5": [
+     "B_323_510_0214.json",
+     "B_323_511_0168.json",
+     "B_323_510_0011.json",
+     "B_323_510_0275.json",
+     "B_323_511_0190.json"
+    ]
+   },
+   {
+    "query": "tableaux restitués à la France Mieris Wouvermans liste",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_510_0216.json",
+     "B_323_510_0218.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json"
+    ]
+   },
+   {
+    "query": "Central Collecting Point Wiesbaden looted art records",
+    "top5": [
+     "B_323_510_0055.json",
+     "B_323_511_0125.json",
+     "B_323_510_0224.json",
+     "B_323_509_0078.json",
+     "B_323_510_0086.json"
+    ]
+   },
+   {
+    "query": "Rückerstattung von Kunstwerken nach Holland",
+    "top5": [
+     "B_323_511_0105.json",
+     "B_323_510_0220.json",
+     "B_323_511_0170.json",
+     "B_323_511_0092.json",
+     "B_323_510_0275.json"
+    ]
+   },
+   {
+    "query": "Haberstock paintings Brekelenkamp Teniers interiors",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_510_0212.json",
+     "B_323_510_0216.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json"
+    ]
+   },
+   {
+    "query": "Eigentum von Rechtsanwalt Dr. Gerhard Mannheimer",
+    "top5": [
+     "B_323_510_0333.json",
+     "B_323_510_0119.json",
+     "B_323_510_0090.json",
+     "B_323_510_0345.json",
+     "B_323_511_0178.json"
+    ]
+   },
+   {
+    "query": "Goudstikker collection tapestries sold to Roloff Arnstorf",
+    "top5": [
+     "B_323_511_0195.json",
+     "B_323_511_0084.json",
+     "B_323_511_0082.json",
+     "B_323_510_0194.json",
+     "B_323_511_0121.json"
+    ]
+   },
+   {
+    "query": "Stichting Nederlandsch Kunstbezit Amsterdam claim Neuerburg",
+    "top5": [
+     "B_323_511_0176.json",
+     "B_323_511_0174.json",
+     "B_323_511_0280.json",
+     "B_323_510_0144.json",
+     "B_323_511_0275.json"
+    ]
+   },
+   {
+    "query": "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage",
+    "top5": [
+     "B_323_511_0324.json",
+     "B_323_509_0031.json",
+     "B_323_510_0033.json",
+     "B_323_511_0506.json",
+     "B_323_511_0105.json"
+    ]
+   },
+   {
+    "query": "Julius Boehler gallery Munich Marieschi Venetian scene painting",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0054.json",
+     "B_323_511_0064.json",
+     "B_323_511_0072.json",
+     "B_323_511_0056.json"
+    ]
+   },
+   {
+    "query": "Versteigerung Dorotheum Wien September 1951 Gemälde",
+    "top5": [
+     "B_323_510_0037.json",
+     "B_323_510_0032.json",
+     "B_323_510_0049.json",
+     "B_323_510_0043.json",
+     "B_323_510_0035.json"
+    ]
+   },
+   {
+    "query": "paintings handed over to Office of Military Government Bremen APO 751",
+    "top5": [
+     "B_323_510_0070.json",
+     "B_323_510_0064.json",
+     "B_323_510_0062.json",
+     "B_323_510_0071.json",
+     "B_323_510_0066.json"
+    ]
+   },
+   {
+    "query": "Galerie Ernst Arnold Dresden Ella Ludwig Gutbier",
+    "top5": [
+     "B_323_510_0204.json",
+     "B_323_510_0205.json",
+     "B_323_510_0301.json",
+     "B_323_509_0043.json",
+     "B_323_511_0009.json"
+    ]
+   },
+   {
+    "query": "Norddeutsche Kreditbank Bremen Kunstübertragungen 1951",
+    "top5": [
+     "B_323_510_0049.json",
+     "B_323_510_0066.json",
+     "B_323_510_0058.json",
+     "B_323_510_0060.json",
+     "B_323_510_0027.json"
+    ]
+   },
+   {
+    "query": "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim",
+    "top5": [
+     "B_323_511_0423.json",
+     "B_323_511_0424.json",
+     "B_323_511_0417.json",
+     "B_323_511_0419.json",
+     "B_323_511_0427.json"
+    ]
+   },
+   {
+    "query": "Rückgabe von Kunst an die Stadt Köln 1950",
+    "top5": [
+     "B_323_510_0259.json",
+     "B_323_510_0249.json",
+     "B_323_510_0283.json",
+     "B_323_510_0275.json",
+     "B_323_510_0247.json"
+    ]
+   },
+   {
+    "query": "Fa. Kahn sale March 1941 Goudstikker list painting",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_511_0082.json",
+     "B_323_511_0088.json",
+     "B_323_510_0194.json",
+     "B_323_511_0144.json"
+    ]
+   },
+   {
+    "query": "Heinrich Zimmermann Devisenberater München transfer 1951",
+    "top5": [
+     "B_323_511_0304.json",
+     "B_323_511_0300.json",
+     "B_323_511_0307.json",
+     "B_323_511_0306.json",
+     "B_323_511_0310.json"
+    ]
+   },
+   {
+    "query": "Dr. Rimmelin Rechtsanwalt Bad Godesberg Kunstgegenstände 1954",
+    "top5": [
+     "B_323_510_0090.json",
+     "B_323_510_0098.json",
+     "B_323_510_0078.json",
+     "B_323_510_0096.json",
+     "B_323_510_0072.json"
+    ]
+   },
+   {
+    "query": "Mannheimer Sammlung holländische Meister Ölgemälde Briefmarken",
+    "top5": [
+     "B_323_510_0345.json",
+     "B_323_511_0168.json",
+     "B_323_511_0311.json",
+     "B_323_511_0174.json",
+     "B_323_509_0036.json"
+    ]
+   },
+   {
+    "query": "Bremen APO 751 looted paintings transfer 27.2.1948",
+    "top5": [
+     "B_323_510_0064.json",
+     "B_323_510_0070.json",
+     "B_323_510_0071.json",
+     "B_323_510_0062.json",
+     "B_323_510_0068.json"
+    ]
+   },
+   {
+    "query": "Kahn Nr. 72 Kat. sale 1941 ordnungsgemäß verkauft",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_511_0088.json",
+     "B_323_511_0082.json",
+     "B_323_509_0078.json",
+     "B_323_509_0079.json"
+    ]
+   },
+   {
+    "query": "Schenkung an Treuhandverwaltung Kulturgut München 1953",
+    "top5": [
+     "B_323_509_0055.json",
+     "B_323_511_0064.json",
+     "B_323_509_0033.json",
+     "B_323_511_0075.json",
+     "B_323_510_0089.json"
+    ]
+   },
+   {
+    "query": "Betreuungsstelle für Rasse und Erbgut painting Boehler",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0010.json",
+     "B_323_509_0041.json",
+     "B_323_510_0137.json",
+     "B_323_511_0009.json"
+    ]
+   },
+   {
+    "query": "Mü. 32323 Burkmair Herrenportrait",
+    "top5": [
+     "B_323_510_0218.json",
+     "B_323_510_0216.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0208.json"
+    ]
+   },
+   {
+    "query": "Gemälde an Händler in Frankfurt Ettle zurückgegeben",
+    "top5": [
+     "B_323_511_0199.json",
+     "B_323_509_0051.json",
+     "B_323_509_0059.json",
+     "B_323_509_0078.json",
+     "B_323_511_0079.json"
+    ]
+   }
+  ],
+  "evidence": "139/145",
+  "mean_evidence": 4.79,
+  "xling_stability": 0.42
+ },
+ "t1k1r0": {
+  "bank": [
+   {
+    "query": "Which paintings were restituted to France in 1946 and 1947?",
+    "top5": [
+     "B_323_511_0107.json",
+     "B_323_510_0222.json",
+     "B_323_510_0191.json",
+     "B_323_510_0336.json",
+     "B_323_510_0066.json"
+    ]
+   },
+   {
+    "query": "restituierte Gemälde nach Frankreich 1946 Liste",
+    "top5": [
+     "B_323_511_0107.json",
+     "B_323_510_0191.json",
+     "B_323_510_0154.json",
+     "B_323_510_0224.json",
+     "B_323_510_0223.json"
+    ]
+   },
+   {
+    "query": "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?",
+    "top5": [
+     "B_323_510_0129.json",
+     "B_323_510_0230.json",
+     "B_323_510_0131.json",
+     "B_323_510_0125.json",
+     "B_323_510_0127.json"
+    ]
+   },
+   {
+    "query": "Tagebuch Haberstock Central Collecting Point München",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_511_0105.json",
+     "B_323_510_0220.json",
+     "B_323_510_0214.json",
+     "B_323_511_0412.json"
+    ]
+   },
+   {
+    "query": "Memling Madonna Säulenhalle Amsterdam provenance",
+    "top5": [
+     "B_323_510_0214.json",
+     "B_323_511_0311.json",
+     "B_323_510_0084.json",
+     "B_323_510_0354.json",
+     "B_323_510_0339.json"
+    ]
+   },
+   {
+    "query": "tableaux restitués à la France Mieris Wouvermans liste",
+    "top5": [
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0218.json",
+     "B_323_510_0208.json",
+     "B_323_510_0345.json"
+    ]
+   },
+   {
+    "query": "Central Collecting Point Wiesbaden looted art records",
+    "top5": [
+     "B_323_511_0036.json",
+     "B_323_510_0305.json",
+     "B_323_510_0327.json",
+     "B_323_509_0037.json",
+     "B_323_509_0064.json"
+    ]
+   },
+   {
+    "query": "Rückerstattung von Kunstwerken nach Holland",
+    "top5": [
+     "B_323_511_0188.json",
+     "B_323_510_0208.json",
+     "B_323_511_0170.json",
+     "B_323_509_0043.json",
+     "B_323_510_0300.json"
+    ]
+   },
+   {
+    "query": "Haberstock paintings Brekelenkamp Teniers interiors",
+    "top5": [
+     "B_323_510_0206.json",
+     "B_323_510_0212.json",
+     "B_323_510_0222.json",
+     "B_323_510_0210.json",
+     "B_323_510_0208.json"
+    ]
+   },
+   {
+    "query": "Eigentum von Rechtsanwalt Dr. Gerhard Mannheimer",
+    "top5": [
+     "B_323_510_0345.json",
+     "B_323_510_0336.json",
+     "B_323_511_0174.json",
+     "B_323_510_0369.json",
+     "B_323_511_0170.json"
+    ]
+   },
+   {
+    "query": "Goudstikker collection tapestries sold to Roloff Arnstorf",
+    "top5": [
+     "B_323_511_0195.json",
+     "B_323_510_0205.json",
+     "B_323_510_0230.json",
+     "B_323_510_0224.json",
+     "B_323_511_0084.json"
+    ]
+   },
+   {
+    "query": "Stichting Nederlandsch Kunstbezit Amsterdam claim Neuerburg",
+    "top5": [
+     "B_323_511_0190.json",
+     "B_323_511_0188.json",
+     "B_323_510_0048.json",
+     "B_323_511_0174.json",
+     "B_323_511_0280.json"
+    ]
+   },
+   {
+    "query": "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage",
+    "top5": [
+     "B_323_511_0324.json",
+     "B_323_510_0048.json",
+     "B_323_510_0224.json",
+     "B_323_511_0506.json",
+     "B_323_511_0280.json"
+    ]
+   },
+   {
+    "query": "Julius Boehler gallery Munich Marieschi Venetian scene painting",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0056.json",
+     "B_323_510_0348.json",
+     "B_323_509_0043.json",
+     "B_323_510_0172.json"
+    ]
+   },
+   {
+    "query": "Versteigerung Dorotheum Wien September 1951 Gemälde",
+    "top5": [
+     "B_323_510_0037.json",
+     "B_323_510_0032.json",
+     "B_323_510_0049.json",
+     "B_323_510_0030.json",
+     "B_323_510_0055.json"
+    ]
+   },
+   {
+    "query": "paintings handed over to Office of Military Government Bremen APO 751",
+    "top5": [
+     "B_323_510_0070.json",
+     "B_323_510_0064.json",
+     "B_323_510_0066.json",
+     "B_323_510_0071.json",
+     "B_323_510_0062.json"
+    ]
+   },
+   {
+    "query": "Galerie Ernst Arnold Dresden Ella Ludwig Gutbier",
+    "top5": [
+     "B_323_509_0043.json",
+     "B_323_510_0204.json",
+     "B_323_510_0205.json",
+     "B_323_511_0079.json",
+     "B_323_510_0339.json"
+    ]
+   },
+   {
+    "query": "Norddeutsche Kreditbank Bremen Kunstübertragungen 1951",
+    "top5": [
+     "B_323_510_0025.json",
+     "B_323_510_0058.json",
+     "B_323_510_0049.json",
+     "B_323_510_0060.json",
+     "B_323_510_0070.json"
+    ]
+   },
+   {
+    "query": "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim",
+    "top5": [
+     "B_323_511_0427.json",
+     "B_323_510_0154.json",
+     "B_323_510_0357.json",
+     "B_323_510_0188.json",
+     "B_323_510_0224.json"
+    ]
+   },
+   {
+    "query": "Rückgabe von Kunst an die Stadt Köln 1950",
+    "top5": [
+     "B_323_510_0249.json",
+     "B_323_510_0275.json",
+     "B_323_510_0279.json",
+     "B_323_510_0259.json",
+     "B_323_510_0283.json"
+    ]
+   },
+   {
+    "query": "Fa. Kahn sale March 1941 Goudstikker list painting",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_511_0144.json",
+     "B_323_510_0194.json",
+     "B_323_511_0088.json",
+     "B_323_509_0041.json"
+    ]
+   },
+   {
+    "query": "Heinrich Zimmermann Devisenberater München transfer 1951",
+    "top5": [
+     "B_323_511_0306.json",
+     "B_323_511_0310.json",
+     "B_323_511_0294.json",
+     "B_323_511_0304.json",
+     "B_323_511_0298.json"
+    ]
+   },
+   {
+    "query": "Dr. Rimmelin Rechtsanwalt Bad Godesberg Kunstgegenstände 1954",
+    "top5": [
+     "B_323_510_0090.json",
+     "B_323_510_0098.json",
+     "B_323_511_0311.json",
+     "B_323_510_0072.json",
+     "B_323_510_0096.json"
+    ]
+   },
+   {
+    "query": "Mannheimer Sammlung holländische Meister Ölgemälde Briefmarken",
+    "top5": [
+     "B_323_511_0311.json",
+     "B_323_511_0188.json",
+     "B_323_511_0168.json",
+     "B_323_511_0174.json",
+     "B_323_510_0345.json"
+    ]
+   },
+   {
+    "query": "Bremen APO 751 looted paintings transfer 27.2.1948",
+    "top5": [
+     "B_323_510_0070.json",
+     "B_323_510_0064.json",
+     "B_323_510_0071.json",
+     "B_323_510_0062.json",
+     "B_323_510_0025.json"
+    ]
+   },
+   {
+    "query": "Kahn Nr. 72 Kat. sale 1941 ordnungsgemäß verkauft",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_510_0224.json",
+     "B_323_511_0088.json",
+     "B_323_510_0398.json",
+     "B_323_510_0339.json"
+    ]
+   },
+   {
+    "query": "Schenkung an Treuhandverwaltung Kulturgut München 1953",
+    "top5": [
+     "B_323_509_0033.json",
+     "B_323_511_0064.json",
+     "B_323_511_0171.json",
+     "B_323_511_0010.json",
+     "B_323_510_0339.json"
+    ]
+   },
+   {
+    "query": "Betreuungsstelle für Rasse und Erbgut painting Boehler",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0146.json",
+     "B_323_511_0144.json",
+     "B_323_509_0043.json",
+     "B_323_510_0339.json"
+    ]
+   },
+   {
+    "query": "Mü. 32323 Burkmair Herrenportrait",
+    "top5": [
+     "B_323_510_0216.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_511_0188.json",
+     "B_323_510_0218.json"
+    ]
+   },
+   {
+    "query": "Gemälde an Händler in Frankfurt Ettle zurückgegeben",
+    "top5": [
+     "B_323_510_0336.json",
+     "B_323_510_0125.json",
+     "B_323_510_0129.json",
+     "B_323_511_0199.json",
+     "B_323_511_0079.json"
+    ]
+   }
+  ],
+  "evidence": "115/145",
+  "mean_evidence": 3.97,
+  "xling_stability": 0.5
+ },
+ "t1k0r1": {
+  "bank": [
+   {
+    "query": "Which paintings were restituted to France in 1946 and 1947?",
+    "top5": [
+     "B_323_510_0216.json",
+     "B_323_510_0188.json",
+     "B_323_510_0191.json",
+     "B_323_510_0222.json",
+     "B_323_510_0218.json"
+    ]
+   },
+   {
+    "query": "restituierte Gemälde nach Frankreich 1946 Liste",
+    "top5": [
+     "B_323_510_0216.json",
+     "B_323_510_0218.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0223.json"
+    ]
+   },
+   {
+    "query": "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?",
+    "top5": [
+     "B_323_511_0016.json",
+     "B_323_511_0038.json",
+     "B_323_511_0047.json",
+     "B_323_511_0044.json",
+     "B_323_511_0030.json"
+    ]
+   },
+   {
+    "query": "Tagebuch Haberstock Central Collecting Point München",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_510_0220.json",
+     "B_323_511_0105.json",
+     "B_323_511_0412.json",
+     "B_323_510_0214.json"
+    ]
+   },
+   {
+    "query": "Memling Madonna Säulenhalle Amsterdam provenance",
+    "top5": [
+     "B_323_510_0214.json",
+     "B_323_511_0166.json",
+     "B_323_511_0168.json",
+     "B_323_510_0011.json",
+     "B_323_511_0174.json"
+    ]
+   },
+   {
+    "query": "tableaux restitués à la France Mieris Wouvermans liste",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_510_0216.json",
+     "B_323_510_0218.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json"
+    ]
+   },
+   {
+    "query": "Central Collecting Point Wiesbaden looted art records",
+    "top5": [
+     "B_323_511_0125.json",
+     "B_323_510_0224.json",
+     "B_323_509_0078.json",
+     "B_323_510_0086.json",
+     "B_323_510_0107.json"
+    ]
+   },
+   {
+    "query": "Rückerstattung von Kunstwerken nach Holland",
+    "top5": [
+     "B_323_511_0105.json",
+     "B_323_511_0170.json",
+     "B_323_509_0066.json",
+     "B_323_511_0311.json",
+     "B_323_511_0314.json"
+    ]
+   },
+   {
+    "query": "Haberstock paintings Brekelenkamp Teniers interiors",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_510_0212.json",
+     "B_323_510_0216.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json"
+    ]
+   },
+   {
+    "query": "Eigentum von Rechtsanwalt Dr. Gerhard Mannheimer",
+    "top5": [
+     "B_323_510_0119.json",
+     "B_323_510_0080.json",
+     "B_323_510_0090.json",
+     "B_323_510_0345.json",
+     "B_323_511_0311.json"
+    ]
+   },
+   {
+    "query": "Goudstikker collection tapestries sold to Roloff Arnstorf",
+    "top5": [
+     "B_323_511_0195.json",
+     "B_323_511_0084.json",
+     "B_323_511_0082.json",
+     "B_323_510_0194.json",
+     "B_323_511_0121.json"
+    ]
+   },
+   {
+    "query": "Stichting Nederlandsch Kunstbezit Amsterdam claim Neuerburg",
+    "top5": [
+     "B_323_511_0079.json",
+     "B_323_511_0174.json",
+     "B_323_511_0170.json",
+     "B_323_510_0027.json",
+     "B_323_510_0099.json"
+    ]
+   },
+   {
+    "query": "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage",
+    "top5": [
+     "B_323_511_0324.json",
+     "B_323_511_0300.json",
+     "B_323_509_0031.json",
+     "B_323_510_0033.json",
+     "B_323_511_0506.json"
+    ]
+   },
+   {
+    "query": "Julius Boehler gallery Munich Marieschi Venetian scene painting",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0054.json",
+     "B_323_511_0064.json",
+     "B_323_509_0033.json",
+     "B_323_511_0544.json"
+    ]
+   },
+   {
+    "query": "Versteigerung Dorotheum Wien September 1951 Gemälde",
+    "top5": [
+     "B_323_510_0037.json",
+     "B_323_510_0032.json",
+     "B_323_510_0049.json",
+     "B_323_510_0043.json",
+     "B_323_510_0035.json"
+    ]
+   },
+   {
+    "query": "paintings handed over to Office of Military Government Bremen APO 751",
+    "top5": [
+     "B_323_510_0070.json",
+     "B_323_510_0064.json",
+     "B_323_510_0062.json",
+     "B_323_510_0071.json",
+     "B_323_510_0066.json"
+    ]
+   },
+   {
+    "query": "Galerie Ernst Arnold Dresden Ella Ludwig Gutbier",
+    "top5": [
+     "B_323_510_0204.json",
+     "B_323_510_0205.json",
+     "B_323_510_0140.json",
+     "B_323_510_0048.json",
+     "B_323_510_0033.json"
+    ]
+   },
+   {
+    "query": "Norddeutsche Kreditbank Bremen Kunstübertragungen 1951",
+    "top5": [
+     "B_323_510_0049.json",
+     "B_323_510_0066.json",
+     "B_323_510_0060.json",
+     "B_323_510_0058.json",
+     "B_323_510_0027.json"
+    ]
+   },
+   {
+    "query": "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim",
+    "top5": [
+     "B_323_511_0427.json",
+     "B_323_511_0009.json",
+     "B_323_510_0154.json",
+     "B_323_510_0188.json",
+     "B_323_511_0310.json"
+    ]
+   },
+   {
+    "query": "Rückgabe von Kunst an die Stadt Köln 1950",
+    "top5": [
+     "B_323_510_0249.json",
+     "B_323_510_0259.json",
+     "B_323_510_0283.json",
+     "B_323_510_0275.json",
+     "B_323_510_0247.json"
+    ]
+   },
+   {
+    "query": "Fa. Kahn sale March 1941 Goudstikker list painting",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_511_0082.json",
+     "B_323_511_0088.json",
+     "B_323_510_0194.json",
+     "B_323_511_0144.json"
+    ]
+   },
+   {
+    "query": "Heinrich Zimmermann Devisenberater München transfer 1951",
+    "top5": [
+     "B_323_511_0304.json",
+     "B_323_511_0300.json",
+     "B_323_511_0307.json",
+     "B_323_511_0306.json",
+     "B_323_511_0310.json"
+    ]
+   },
+   {
+    "query": "Dr. Rimmelin Rechtsanwalt Bad Godesberg Kunstgegenstände 1954",
+    "top5": [
+     "B_323_510_0090.json",
+     "B_323_510_0098.json",
+     "B_323_510_0074.json",
+     "B_323_511_0311.json",
+     "B_323_511_0300.json"
+    ]
+   },
+   {
+    "query": "Mannheimer Sammlung holländische Meister Ölgemälde Briefmarken",
+    "top5": [
+     "B_323_510_0345.json",
+     "B_323_511_0168.json",
+     "B_323_511_0311.json",
+     "B_323_511_0174.json",
+     "B_323_511_0170.json"
+    ]
+   },
+   {
+    "query": "Bremen APO 751 looted paintings transfer 27.2.1948",
+    "top5": [
+     "B_323_510_0064.json",
+     "B_323_510_0070.json",
+     "B_323_510_0071.json",
+     "B_323_510_0062.json",
+     "B_323_510_0068.json"
+    ]
+   },
+   {
+    "query": "Kahn Nr. 72 Kat. sale 1941 ordnungsgemäß verkauft",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_511_0088.json",
+     "B_323_510_0406.json",
+     "B_323_511_0010.json",
+     "B_323_511_0292.json"
+    ]
+   },
+   {
+    "query": "Schenkung an Treuhandverwaltung Kulturgut München 1953",
+    "top5": [
+     "B_323_511_0064.json",
+     "B_323_509_0033.json",
+     "B_323_511_0075.json",
+     "B_323_510_0095.json",
+     "B_323_510_0089.json"
+    ]
+   },
+   {
+    "query": "Betreuungsstelle für Rasse und Erbgut painting Boehler",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0010.json",
+     "B_323_511_0064.json",
+     "B_323_509_0033.json",
+     "B_323_510_0119.json"
+    ]
+   },
+   {
+    "query": "Mü. 32323 Burkmair Herrenportrait",
+    "top5": [
+     "B_323_510_0218.json",
+     "B_323_510_0216.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0208.json"
+    ]
+   },
+   {
+    "query": "Gemälde an Händler in Frankfurt Ettle zurückgegeben",
+    "top5": [
+     "B_323_511_0199.json",
+     "B_323_511_0079.json",
+     "B_323_510_0049.json",
+     "B_323_511_0311.json",
+     "B_323_510_0216.json"
+    ]
+   }
+  ],
+  "evidence": "n/a",
+  "mean_evidence": null,
+  "xling_stability": 0.5
+ },
+ "t1k0r0": {
+  "bank": [
+   {
+    "query": "Which paintings were restituted to France in 1946 and 1947?",
+    "top5": [
+     "B_323_511_0107.json",
+     "B_323_510_0191.json",
+     "B_323_510_0222.json",
+     "B_323_510_0223.json",
+     "B_323_510_0218.json"
+    ]
+   },
+   {
+    "query": "restituierte Gemälde nach Frankreich 1946 Liste",
+    "top5": [
+     "B_323_511_0107.json",
+     "B_323_510_0223.json",
+     "B_323_510_0222.json",
+     "B_323_510_0191.json",
+     "B_323_510_0217.json"
+    ]
+   },
+   {
+    "query": "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?",
+    "top5": [
+     "B_323_510_0230.json",
+     "B_323_510_0131.json",
+     "B_323_511_0047.json",
+     "B_323_511_0031.json",
+     "B_323_511_0030.json"
+    ]
+   },
+   {
+    "query": "Tagebuch Haberstock Central Collecting Point München",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_510_0214.json",
+     "B_323_511_0105.json",
+     "B_323_510_0220.json",
+     "B_323_510_0224.json"
+    ]
+   },
+   {
+    "query": "Memling Madonna Säulenhalle Amsterdam provenance",
+    "top5": [
+     "B_323_510_0214.json",
+     "B_323_511_0311.json",
+     "B_323_510_0084.json",
+     "B_323_511_0168.json",
+     "B_323_510_0011.json"
+    ]
+   },
+   {
+    "query": "tableaux restitués à la France Mieris Wouvermans liste",
+    "top5": [
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0216.json",
+     "B_323_510_0218.json",
+     "B_323_510_0223.json"
+    ]
+   },
+   {
+    "query": "Central Collecting Point Wiesbaden looted art records",
+    "top5": [
+     "B_323_511_0036.json",
+     "B_323_510_0305.json",
+     "B_323_509_0070.json",
+     "B_323_510_0107.json",
+     "B_323_511_0064.json"
+    ]
+   },
+   {
+    "query": "Rückerstattung von Kunstwerken nach Holland",
+    "top5": [
+     "B_323_510_0048.json",
+     "B_323_511_0280.json",
+     "B_323_511_0188.json",
+     "B_323_510_0035.json",
+     "B_323_511_0144.json"
+    ]
+   },
+   {
+    "query": "Haberstock paintings Brekelenkamp Teniers interiors",
+    "top5": [
+     "B_323_510_0206.json",
+     "B_323_510_0210.json",
+     "B_323_510_0222.json",
+     "B_323_511_0142.json",
+     "B_323_510_0216.json"
+    ]
+   },
+   {
+    "query": "Eigentum von Rechtsanwalt Dr. Gerhard Mannheimer",
+    "top5": [
+     "B_323_510_0345.json",
+     "B_323_511_0311.json",
+     "B_323_510_0336.json",
+     "B_323_511_0174.json",
+     "B_323_510_0009.json"
+    ]
+   },
+   {
+    "query": "Goudstikker collection tapestries sold to Roloff Arnstorf",
+    "top5": [
+     "B_323_510_0205.json",
+     "B_323_511_0144.json",
+     "B_323_511_0195.json",
+     "B_323_510_0194.json",
+     "B_323_510_0224.json"
+    ]
+   },
+   {
+    "query": "Stichting Nederlandsch Kunstbezit Amsterdam claim Neuerburg",
+    "top5": [
+     "B_323_511_0190.json",
+     "B_323_511_0188.json",
+     "B_323_510_0048.json",
+     "B_323_511_0174.json",
+     "B_323_511_0170.json"
+    ]
+   },
+   {
+    "query": "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage",
+    "top5": [
+     "B_323_511_0324.json",
+     "B_323_510_0048.json",
+     "B_323_510_0033.json",
+     "B_323_511_0016.json",
+     "B_323_511_0506.json"
+    ]
+   },
+   {
+    "query": "Julius Boehler gallery Munich Marieschi Venetian scene painting",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0054.json",
+     "B_323_511_0064.json",
+     "B_323_511_0058.json",
+     "B_323_509_0033.json"
+    ]
+   },
+   {
+    "query": "Versteigerung Dorotheum Wien September 1951 Gemälde",
+    "top5": [
+     "B_323_510_0037.json",
+     "B_323_510_0049.json",
+     "B_323_510_0032.json",
+     "B_323_510_0030.json",
+     "B_323_510_0035.json"
+    ]
+   },
+   {
+    "query": "paintings handed over to Office of Military Government Bremen APO 751",
+    "top5": [
+     "B_323_510_0070.json",
+     "B_323_510_0071.json",
+     "B_323_511_0311.json",
+     "B_323_510_0062.json",
+     "B_323_510_0064.json"
+    ]
+   },
+   {
+    "query": "Galerie Ernst Arnold Dresden Ella Ludwig Gutbier",
+    "top5": [
+     "B_323_509_0043.json",
+     "B_323_510_0204.json",
+     "B_323_510_0205.json",
+     "B_323_510_0224.json",
+     "B_323_511_0079.json"
+    ]
+   },
+   {
+    "query": "Norddeutsche Kreditbank Bremen Kunstübertragungen 1951",
+    "top5": [
+     "B_323_510_0048.json",
+     "B_323_510_0060.json",
+     "B_323_510_0027.json",
+     "B_323_510_0066.json",
+     "B_323_510_0025.json"
+    ]
+   },
+   {
+    "query": "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim",
+    "top5": [
+     "B_323_510_0154.json",
+     "B_323_511_0311.json",
+     "B_323_511_0531.json",
+     "B_323_511_0427.json",
+     "B_323_510_0224.json"
+    ]
+   },
+   {
+    "query": "Rückgabe von Kunst an die Stadt Köln 1950",
+    "top5": [
+     "B_323_510_0249.json",
+     "B_323_510_0259.json",
+     "B_323_510_0283.json",
+     "B_323_510_0247.json",
+     "B_323_510_0275.json"
+    ]
+   },
+   {
+    "query": "Fa. Kahn sale March 1941 Goudstikker list painting",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_511_0144.json",
+     "B_323_510_0194.json",
+     "B_323_511_0088.json",
+     "B_323_511_0190.json"
+    ]
+   },
+   {
+    "query": "Heinrich Zimmermann Devisenberater München transfer 1951",
+    "top5": [
+     "B_323_511_0294.json",
+     "B_323_511_0310.json",
+     "B_323_511_0306.json",
+     "B_323_511_0298.json",
+     "B_323_511_0304.json"
+    ]
+   },
+   {
+    "query": "Dr. Rimmelin Rechtsanwalt Bad Godesberg Kunstgegenstände 1954",
+    "top5": [
+     "B_323_511_0311.json",
+     "B_323_510_0090.json",
+     "B_323_510_0098.json",
+     "B_323_511_0123.json",
+     "B_323_511_0531.json"
+    ]
+   },
+   {
+    "query": "Mannheimer Sammlung holländische Meister Ölgemälde Briefmarken",
+    "top5": [
+     "B_323_511_0311.json",
+     "B_323_511_0174.json",
+     "B_323_511_0188.json",
+     "B_323_511_0168.json",
+     "B_323_511_0170.json"
+    ]
+   },
+   {
+    "query": "Bremen APO 751 looted paintings transfer 27.2.1948",
+    "top5": [
+     "B_323_510_0070.json",
+     "B_323_510_0191.json",
+     "B_323_511_0311.json",
+     "B_323_510_0062.json",
+     "B_323_510_0071.json"
+    ]
+   },
+   {
+    "query": "Kahn Nr. 72 Kat. sale 1941 ordnungsgemäß verkauft",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_510_0224.json",
+     "B_323_511_0088.json",
+     "B_323_510_0400.json",
+     "B_323_511_0010.json"
+    ]
+   },
+   {
+    "query": "Schenkung an Treuhandverwaltung Kulturgut München 1953",
+    "top5": [
+     "B_323_511_0171.json",
+     "B_323_511_0064.json",
+     "B_323_509_0033.json",
+     "B_323_510_0009.json",
+     "B_323_511_0166.json"
+    ]
+   },
+   {
+    "query": "Betreuungsstelle für Rasse und Erbgut painting Boehler",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0146.json",
+     "B_323_511_0144.json",
+     "B_323_511_0203.json",
+     "B_323_511_0546.json"
+    ]
+   },
+   {
+    "query": "Mü. 32323 Burkmair Herrenportrait",
+    "top5": [
+     "B_323_511_0188.json",
+     "B_323_510_0216.json",
+     "B_323_510_0218.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json"
+    ]
+   },
+   {
+    "query": "Gemälde an Händler in Frankfurt Ettle zurückgegeben",
+    "top5": [
+     "B_323_510_0217.json",
+     "B_323_510_0125.json",
+     "B_323_510_0129.json",
+     "B_323_510_0049.json",
+     "B_323_510_0204.json"
+    ]
+   }
+  ],
+  "evidence": "n/a",
+  "mean_evidence": null,
+  "xling_stability": 0.61
+ },
+ "t0k1r1": {
+  "bank": [
+   {
+    "query": "Which paintings were restituted to France in 1946 and 1947?",
+    "top5": [
+     "B_323_510_0188.json",
+     "B_323_510_0191.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0223.json"
+    ]
+   },
+   {
+    "query": "restituierte Gemälde nach Frankreich 1946 Liste",
+    "top5": [
+     "B_323_510_0216.json",
+     "B_323_510_0218.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0223.json"
+    ]
+   },
+   {
+    "query": "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?",
+    "top5": [
+     "B_323_511_0047.json",
+     "B_323_511_0030.json",
+     "B_323_510_0140.json",
+     "B_323_511_0031.json",
+     "B_323_510_0129.json"
+    ]
+   },
+   {
+    "query": "Tagebuch Haberstock Central Collecting Point München",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_509_0076.json",
+     "B_323_510_0220.json",
+     "B_323_511_0105.json",
+     "B_323_510_0214.json"
+    ]
+   },
+   {
+    "query": "Memling Madonna Säulenhalle Amsterdam provenance",
+    "top5": [
+     "B_323_510_0214.json",
+     "B_323_511_0166.json",
+     "B_323_510_0009.json",
+     "B_323_511_0168.json",
+     "B_323_510_0011.json"
+    ]
+   },
+   {
+    "query": "tableaux restitués à la France Mieris Wouvermans liste",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_510_0218.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0301.json"
+    ]
+   },
+   {
+    "query": "Central Collecting Point Wiesbaden looted art records",
+    "top5": [
+     "B_323_510_0055.json",
+     "B_323_511_0125.json",
+     "B_323_510_0224.json",
+     "B_323_509_0062.json",
+     "B_323_511_0079.json"
+    ]
+   },
+   {
+    "query": "Rückerstattung von Kunstwerken nach Holland",
+    "top5": [
+     "B_323_511_0105.json",
+     "B_323_510_0220.json",
+     "B_323_510_0265.json",
+     "B_323_510_0289.json",
+     "B_323_510_0255.json"
+    ]
+   },
+   {
+    "query": "Haberstock paintings Brekelenkamp Teniers interiors",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_510_0212.json",
+     "B_323_510_0216.json",
+     "B_323_510_0222.json",
+     "B_323_510_0206.json"
+    ]
+   },
+   {
+    "query": "Eigentum von Rechtsanwalt Dr. Gerhard Mannheimer",
+    "top5": [
+     "B_323_510_0333.json",
+     "B_323_510_0124.json",
+     "B_323_510_0118.json",
+     "B_323_510_0090.json",
+     "B_323_510_0100.json"
+    ]
+   },
+   {
+    "query": "Goudstikker collection tapestries sold to Roloff Arnstorf",
+    "top5": [
+     "B_323_511_0195.json",
+     "B_323_510_0192.json",
+     "B_323_510_0194.json",
+     "B_323_511_0121.json",
+     "B_323_510_0170.json"
+    ]
+   },
+   {
+    "query": "Stichting Nederlandsch Kunstbezit Amsterdam claim Neuerburg",
+    "top5": [
+     "B_323_511_0184.json",
+     "B_323_511_0180.json",
+     "B_323_511_0174.json",
+     "B_323_511_0280.json",
+     "B_323_511_0158.json"
+    ]
+   },
+   {
+    "query": "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage",
+    "top5": [
+     "B_323_511_0324.json",
+     "B_323_511_0300.json",
+     "B_323_509_0031.json",
+     "B_323_510_0033.json",
+     "B_323_511_0506.json"
+    ]
+   },
+   {
+    "query": "Julius Boehler gallery Munich Marieschi Venetian scene painting",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0054.json",
+     "B_323_511_0064.json",
+     "B_323_511_0072.json",
+     "B_323_511_0056.json"
+    ]
+   },
+   {
+    "query": "Versteigerung Dorotheum Wien September 1951 Gemälde",
+    "top5": [
+     "B_323_510_0037.json",
+     "B_323_510_0032.json",
+     "B_323_510_0049.json",
+     "B_323_510_0043.json",
+     "B_323_510_0035.json"
+    ]
+   },
+   {
+    "query": "paintings handed over to Office of Military Government Bremen APO 751",
+    "top5": [
+     "B_323_510_0070.json",
+     "B_323_510_0064.json",
+     "B_323_510_0062.json",
+     "B_323_510_0071.json",
+     "B_323_510_0066.json"
+    ]
+   },
+   {
+    "query": "Galerie Ernst Arnold Dresden Ella Ludwig Gutbier",
+    "top5": [
+     "B_323_510_0204.json",
+     "B_323_510_0205.json",
+     "B_323_510_0177.json",
+     "B_323_510_0279.json",
+     "B_323_510_0275.json"
+    ]
+   },
+   {
+    "query": "Norddeutsche Kreditbank Bremen Kunstübertragungen 1951",
+    "top5": [
+     "B_323_510_0049.json",
+     "B_323_510_0060.json",
+     "B_323_510_0058.json",
+     "B_323_510_0027.json",
+     "B_323_510_0025.json"
+    ]
+   },
+   {
+    "query": "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim",
+    "top5": [
+     "B_323_511_0429.json",
+     "B_323_511_0457.json",
+     "B_323_511_0443.json",
+     "B_323_511_0421.json",
+     "B_323_511_0415.json"
+    ]
+   },
+   {
+    "query": "Rückgabe von Kunst an die Stadt Köln 1950",
+    "top5": [
+     "B_323_510_0259.json",
+     "B_323_510_0283.json",
+     "B_323_510_0249.json",
+     "B_323_510_0247.json",
+     "B_323_510_0257.json"
+    ]
+   },
+   {
+    "query": "Fa. Kahn sale March 1941 Goudstikker list painting",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_511_0082.json",
+     "B_323_511_0088.json",
+     "B_323_510_0194.json",
+     "B_323_511_0144.json"
+    ]
+   },
+   {
+    "query": "Heinrich Zimmermann Devisenberater München transfer 1951",
+    "top5": [
+     "B_323_511_0304.json",
+     "B_323_511_0300.json",
+     "B_323_511_0307.json",
+     "B_323_511_0306.json",
+     "B_323_511_0310.json"
+    ]
+   },
+   {
+    "query": "Dr. Rimmelin Rechtsanwalt Bad Godesberg Kunstgegenstände 1954",
+    "top5": [
+     "B_323_510_0090.json",
+     "B_323_510_0098.json",
+     "B_323_510_0078.json",
+     "B_323_510_0096.json",
+     "B_323_510_0072.json"
+    ]
+   },
+   {
+    "query": "Mannheimer Sammlung holländische Meister Ölgemälde Briefmarken",
+    "top5": [
+     "B_323_510_0345.json",
+     "B_323_511_0311.json",
+     "B_323_510_0383.json",
+     "B_323_510_0382.json",
+     "B_323_510_0381.json"
+    ]
+   },
+   {
+    "query": "Bremen APO 751 looted paintings transfer 27.2.1948",
+    "top5": [
+     "B_323_510_0064.json",
+     "B_323_510_0070.json",
+     "B_323_510_0071.json",
+     "B_323_510_0062.json",
+     "B_323_510_0066.json"
+    ]
+   },
+   {
+    "query": "Kahn Nr. 72 Kat. sale 1941 ordnungsgemäß verkauft",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_511_0088.json",
+     "B_323_511_0082.json",
+     "B_323_511_0211.json",
+     "B_323_511_0084.json"
+    ]
+   },
+   {
+    "query": "Schenkung an Treuhandverwaltung Kulturgut München 1953",
+    "top5": [
+     "B_323_509_0055.json",
+     "B_323_511_0473.json",
+     "B_323_509_0033.json",
+     "B_323_511_0075.json",
+     "B_323_510_0089.json"
+    ]
+   },
+   {
+    "query": "Betreuungsstelle für Rasse und Erbgut painting Boehler",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_509_0041.json",
+     "B_323_510_0021.json",
+     "B_323_510_0156.json",
+     "B_323_511_0142.json"
+    ]
+   },
+   {
+    "query": "Mü. 32323 Burkmair Herrenportrait",
+    "top5": [
+     "B_323_510_0218.json",
+     "B_323_510_0216.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0223.json"
+    ]
+   },
+   {
+    "query": "Gemälde an Händler in Frankfurt Ettle zurückgegeben",
+    "top5": [
+     "B_323_509_0059.json",
+     "B_323_509_0078.json",
+     "B_323_511_0079.json",
+     "B_323_509_0047.json",
+     "B_323_510_0021.json"
+    ]
+   }
+  ],
+  "evidence": "128/145",
+  "mean_evidence": 4.41,
+  "xling_stability": 0.4
+ },
+ "t0k1r0": {
+  "bank": [
+   {
+    "query": "Which paintings were restituted to France in 1946 and 1947?",
+    "top5": [
+     "B_323_510_0191.json",
+     "B_323_510_0188.json",
+     "B_323_510_0154.json",
+     "B_323_510_0224.json",
+     "B_323_510_0021.json"
+    ]
+   },
+   {
+    "query": "restituierte Gemälde nach Frankreich 1946 Liste",
+    "top5": [
+     "B_323_510_0217.json",
+     "B_323_511_0107.json",
+     "B_323_510_0216.json",
+     "B_323_510_0222.json",
+     "B_323_510_0223.json"
+    ]
+   },
+   {
+    "query": "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?",
+    "top5": [
+     "B_323_510_0129.json",
+     "B_323_510_0230.json",
+     "B_323_510_0131.json",
+     "B_323_510_0125.json",
+     "B_323_510_0127.json"
+    ]
+   },
+   {
+    "query": "Tagebuch Haberstock Central Collecting Point München",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_511_0105.json",
+     "B_323_510_0220.json",
+     "B_323_509_0033.json",
+     "B_323_510_0224.json"
+    ]
+   },
+   {
+    "query": "Memling Madonna Säulenhalle Amsterdam provenance",
+    "top5": [
+     "B_323_511_0005.json",
+     "B_323_510_0214.json",
+     "B_323_511_0166.json",
+     "B_323_511_0190.json",
+     "B_323_510_0011.json"
+    ]
+   },
+   {
+    "query": "tableaux restitués à la France Mieris Wouvermans liste",
+    "top5": [
+     "B_323_510_0339.json",
+     "B_323_510_0300.json",
+     "B_323_510_0243.json",
+     "B_323_510_0208.json",
+     "B_323_510_0301.json"
+    ]
+   },
+   {
+    "query": "Central Collecting Point Wiesbaden looted art records",
+    "top5": [
+     "B_323_510_0224.json",
+     "B_323_509_0033.json",
+     "B_323_511_0079.json",
+     "B_323_510_0230.json",
+     "B_323_511_0036.json"
+    ]
+   },
+   {
+    "query": "Rückerstattung von Kunstwerken nach Holland",
+    "top5": [
+     "B_323_511_0105.json",
+     "B_323_510_0220.json",
+     "B_323_511_0190.json",
+     "B_323_510_0265.json",
+     "B_323_510_0289.json"
+    ]
+   },
+   {
+    "query": "Haberstock paintings Brekelenkamp Teniers interiors",
+    "top5": [
+     "B_323_510_0212.json",
+     "B_323_510_0206.json",
+     "B_323_510_0208.json",
+     "B_323_510_0210.json",
+     "B_323_510_0194.json"
+    ]
+   },
+   {
+    "query": "Eigentum von Rechtsanwalt Dr. Gerhard Mannheimer",
+    "top5": [
+     "B_323_511_0072.json",
+     "B_323_510_0372.json",
+     "B_323_510_0124.json",
+     "B_323_510_0336.json",
+     "B_323_510_0118.json"
+    ]
+   },
+   {
+    "query": "Goudstikker collection tapestries sold to Roloff Arnstorf",
+    "top5": [
+     "B_323_511_0195.json",
+     "B_323_510_0224.json",
+     "B_323_510_0168.json",
+     "B_323_511_0197.json",
+     "B_323_510_0360.json"
+    ]
+   },
+   {
+    "query": "Stichting Nederlandsch Kunstbezit Amsterdam claim Neuerburg",
+    "top5": [
+     "B_323_511_0188.json",
+     "B_323_511_0190.json",
+     "B_323_511_0280.json",
+     "B_323_511_0180.json",
+     "B_323_511_0174.json"
+    ]
+   },
+   {
+    "query": "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage",
+    "top5": [
+     "B_323_511_0324.json",
+     "B_323_509_0031.json",
+     "B_323_511_0105.json",
+     "B_323_511_0300.json",
+     "B_323_509_0013.json"
+    ]
+   },
+   {
+    "query": "Julius Boehler gallery Munich Marieschi Venetian scene painting",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0056.json",
+     "B_323_510_0348.json",
+     "B_323_509_0043.json",
+     "B_323_510_0172.json"
+    ]
+   },
+   {
+    "query": "Versteigerung Dorotheum Wien September 1951 Gemälde",
+    "top5": [
+     "B_323_510_0037.json",
+     "B_323_510_0032.json",
+     "B_323_510_0049.json",
+     "B_323_510_0030.json",
+     "B_323_510_0035.json"
+    ]
+   },
+   {
+    "query": "paintings handed over to Office of Military Government Bremen APO 751",
+    "top5": [
+     "B_323_510_0360.json",
+     "B_323_509_0043.json",
+     "B_323_510_0070.json",
+     "B_323_510_0071.json",
+     "B_323_510_0064.json"
+    ]
+   },
+   {
+    "query": "Galerie Ernst Arnold Dresden Ella Ludwig Gutbier",
+    "top5": [
+     "B_323_510_0204.json",
+     "B_323_510_0205.json",
+     "B_323_510_0177.json",
+     "B_323_510_0125.json",
+     "B_323_510_0167.json"
+    ]
+   },
+   {
+    "query": "Norddeutsche Kreditbank Bremen Kunstübertragungen 1951",
+    "top5": [
+     "B_323_510_0058.json",
+     "B_323_510_0025.json",
+     "B_323_510_0027.json",
+     "B_323_510_0060.json",
+     "B_323_510_0031.json"
+    ]
+   },
+   {
+    "query": "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim",
+    "top5": [
+     "B_323_511_0427.json",
+     "B_323_511_0429.json",
+     "B_323_511_0421.json",
+     "B_323_511_0459.json",
+     "B_323_511_0413.json"
+    ]
+   },
+   {
+    "query": "Rückgabe von Kunst an die Stadt Köln 1950",
+    "top5": [
+     "B_323_510_0249.json",
+     "B_323_510_0283.json",
+     "B_323_510_0259.json",
+     "B_323_510_0247.json",
+     "B_323_510_0257.json"
+    ]
+   },
+   {
+    "query": "Fa. Kahn sale March 1941 Goudstikker list painting",
+    "top5": [
+     "B_323_510_0129.json",
+     "B_323_511_0086.json",
+     "B_323_510_0194.json",
+     "B_323_509_0041.json",
+     "B_323_511_0088.json"
+    ]
+   },
+   {
+    "query": "Heinrich Zimmermann Devisenberater München transfer 1951",
+    "top5": [
+     "B_323_511_0186.json",
+     "B_323_511_0306.json",
+     "B_323_511_0304.json",
+     "B_323_511_0308.json",
+     "B_323_511_0298.json"
+    ]
+   },
+   {
+    "query": "Dr. Rimmelin Rechtsanwalt Bad Godesberg Kunstgegenstände 1954",
+    "top5": [
+     "B_323_510_0098.json",
+     "B_323_510_0090.json",
+     "B_323_510_0074.json",
+     "B_323_510_0078.json",
+     "B_323_510_0096.json"
+    ]
+   },
+   {
+    "query": "Mannheimer Sammlung holländische Meister Ölgemälde Briefmarken",
+    "top5": [
+     "B_323_510_0348.json",
+     "B_323_511_0190.json",
+     "B_323_510_0345.json",
+     "B_323_510_0330.json",
+     "B_323_510_0383.json"
+    ]
+   },
+   {
+    "query": "Bremen APO 751 looted paintings transfer 27.2.1948",
+    "top5": [
+     "B_323_510_0357.json",
+     "B_323_510_0070.json",
+     "B_323_510_0071.json",
+     "B_323_510_0064.json",
+     "B_323_510_0062.json"
+    ]
+   },
+   {
+    "query": "Kahn Nr. 72 Kat. sale 1941 ordnungsgemäß verkauft",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_511_0088.json",
+     "B_323_510_0316.json",
+     "B_323_511_0082.json",
+     "B_323_511_0292.json"
+    ]
+   },
+   {
+    "query": "Schenkung an Treuhandverwaltung Kulturgut München 1953",
+    "top5": [
+     "B_323_511_0186.json",
+     "B_323_509_0055.json",
+     "B_323_509_0033.json",
+     "B_323_511_0473.json",
+     "B_323_511_0075.json"
+    ]
+   },
+   {
+    "query": "Betreuungsstelle für Rasse und Erbgut painting Boehler",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_509_0041.json",
+     "B_323_510_0357.json",
+     "B_323_511_0148.json",
+     "B_323_510_0021.json"
+    ]
+   },
+   {
+    "query": "Mü. 32323 Burkmair Herrenportrait",
+    "top5": [
+     "B_323_510_0216.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0218.json",
+     "B_323_510_0223.json"
+    ]
+   },
+   {
+    "query": "Gemälde an Händler in Frankfurt Ettle zurückgegeben",
+    "top5": [
+     "B_323_510_0360.json",
+     "B_323_510_0049.json",
+     "B_323_511_0079.json",
+     "B_323_509_0047.json",
+     "B_323_509_0005.json"
+    ]
+   }
+  ],
+  "evidence": "115/145",
+  "mean_evidence": 3.97,
+  "xling_stability": 0.13
+ },
+ "t0k0r1": {
+  "bank": [
+   {
+    "query": "Which paintings were restituted to France in 1946 and 1947?",
+    "top5": [
+     "B_323_510_0216.json",
+     "B_323_510_0188.json",
+     "B_323_510_0191.json",
+     "B_323_510_0222.json",
+     "B_323_510_0218.json"
+    ]
+   },
+   {
+    "query": "restituierte Gemälde nach Frankreich 1946 Liste",
+    "top5": [
+     "B_323_510_0216.json",
+     "B_323_510_0218.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0223.json"
+    ]
+   },
+   {
+    "query": "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?",
+    "top5": [
+     "B_323_511_0047.json",
+     "B_323_511_0044.json",
+     "B_323_511_0030.json",
+     "B_323_510_0140.json",
+     "B_323_511_0031.json"
+    ]
+   },
+   {
+    "query": "Tagebuch Haberstock Central Collecting Point München",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_510_0220.json",
+     "B_323_511_0105.json",
+     "B_323_510_0214.json",
+     "B_323_510_0212.json"
+    ]
+   },
+   {
+    "query": "Memling Madonna Säulenhalle Amsterdam provenance",
+    "top5": [
+     "B_323_510_0214.json",
+     "B_323_511_0166.json",
+     "B_323_511_0168.json",
+     "B_323_510_0011.json",
+     "B_323_511_0548.json"
+    ]
+   },
+   {
+    "query": "tableaux restitués à la France Mieris Wouvermans liste",
+    "top5": [
+     "B_323_510_0216.json",
+     "B_323_510_0218.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0301.json"
+    ]
+   },
+   {
+    "query": "Central Collecting Point Wiesbaden looted art records",
+    "top5": [
+     "B_323_510_0224.json",
+     "B_323_509_0078.json",
+     "B_323_510_0107.json",
+     "B_323_509_0076.json",
+     "B_323_510_0305.json"
+    ]
+   },
+   {
+    "query": "Rückerstattung von Kunstwerken nach Holland",
+    "top5": [
+     "B_323_511_0105.json",
+     "B_323_510_0220.json",
+     "B_323_511_0284.json",
+     "B_323_509_0056.json",
+     "B_323_509_0053.json"
+    ]
+   },
+   {
+    "query": "Haberstock paintings Brekelenkamp Teniers interiors",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_510_0212.json",
+     "B_323_510_0206.json",
+     "B_323_510_0214.json",
+     "B_323_510_0210.json"
+    ]
+   },
+   {
+    "query": "Eigentum von Rechtsanwalt Dr. Gerhard Mannheimer",
+    "top5": [
+     "B_323_510_0111.json",
+     "B_323_510_0124.json",
+     "B_323_511_0267.json",
+     "B_323_510_0118.json",
+     "B_323_510_0100.json"
+    ]
+   },
+   {
+    "query": "Goudstikker collection tapestries sold to Roloff Arnstorf",
+    "top5": [
+     "B_323_511_0195.json",
+     "B_323_510_0194.json",
+     "B_323_511_0121.json",
+     "B_323_510_0224.json",
+     "B_323_510_0168.json"
+    ]
+   },
+   {
+    "query": "Stichting Nederlandsch Kunstbezit Amsterdam claim Neuerburg",
+    "top5": [
+     "B_323_511_0180.json",
+     "B_323_511_0174.json",
+     "B_323_511_0158.json",
+     "B_323_511_0123.json",
+     "B_323_510_0048.json"
+    ]
+   },
+   {
+    "query": "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage",
+    "top5": [
+     "B_323_511_0324.json",
+     "B_323_511_0300.json",
+     "B_323_509_0031.json",
+     "B_323_510_0033.json",
+     "B_323_511_0506.json"
+    ]
+   },
+   {
+    "query": "Julius Boehler gallery Munich Marieschi Venetian scene painting",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0054.json",
+     "B_323_511_0064.json",
+     "B_323_509_0033.json",
+     "B_323_511_0544.json"
+    ]
+   },
+   {
+    "query": "Versteigerung Dorotheum Wien September 1951 Gemälde",
+    "top5": [
+     "B_323_510_0037.json",
+     "B_323_510_0032.json",
+     "B_323_510_0049.json",
+     "B_323_510_0043.json",
+     "B_323_510_0035.json"
+    ]
+   },
+   {
+    "query": "paintings handed over to Office of Military Government Bremen APO 751",
+    "top5": [
+     "B_323_510_0070.json",
+     "B_323_510_0064.json",
+     "B_323_510_0071.json",
+     "B_323_510_0062.json",
+     "B_323_511_0546.json"
+    ]
+   },
+   {
+    "query": "Galerie Ernst Arnold Dresden Ella Ludwig Gutbier",
+    "top5": [
+     "B_323_510_0204.json",
+     "B_323_510_0205.json",
+     "B_323_510_0322.json",
+     "B_323_511_0531.json",
+     "B_323_510_0115.json"
+    ]
+   },
+   {
+    "query": "Norddeutsche Kreditbank Bremen Kunstübertragungen 1951",
+    "top5": [
+     "B_323_510_0058.json",
+     "B_323_510_0060.json",
+     "B_323_510_0027.json",
+     "B_323_510_0025.json",
+     "B_323_510_0033.json"
+    ]
+   },
+   {
+    "query": "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim",
+    "top5": [
+     "B_323_511_0451.json",
+     "B_323_511_0429.json",
+     "B_323_511_0457.json",
+     "B_323_511_0445.json",
+     "B_323_511_0443.json"
+    ]
+   },
+   {
+    "query": "Rückgabe von Kunst an die Stadt Köln 1950",
+    "top5": [
+     "B_323_510_0259.json",
+     "B_323_510_0283.json",
+     "B_323_510_0249.json",
+     "B_323_510_0247.json",
+     "B_323_510_0271.json"
+    ]
+   },
+   {
+    "query": "Fa. Kahn sale March 1941 Goudstikker list painting",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_511_0082.json",
+     "B_323_511_0088.json",
+     "B_323_510_0194.json",
+     "B_323_511_0144.json"
+    ]
+   },
+   {
+    "query": "Heinrich Zimmermann Devisenberater München transfer 1951",
+    "top5": [
+     "B_323_511_0304.json",
+     "B_323_511_0300.json",
+     "B_323_511_0307.json",
+     "B_323_511_0306.json",
+     "B_323_511_0310.json"
+    ]
+   },
+   {
+    "query": "Dr. Rimmelin Rechtsanwalt Bad Godesberg Kunstgegenstände 1954",
+    "top5": [
+     "B_323_510_0090.json",
+     "B_323_510_0098.json",
+     "B_323_510_0074.json",
+     "B_323_511_0311.json",
+     "B_323_511_0300.json"
+    ]
+   },
+   {
+    "query": "Mannheimer Sammlung holländische Meister Ölgemälde Briefmarken",
+    "top5": [
+     "B_323_510_0345.json",
+     "B_323_511_0311.json",
+     "B_323_510_0383.json",
+     "B_323_510_0378.json",
+     "B_323_510_0084.json"
+    ]
+   },
+   {
+    "query": "Bremen APO 751 looted paintings transfer 27.2.1948",
+    "top5": [
+     "B_323_510_0064.json",
+     "B_323_510_0070.json",
+     "B_323_510_0071.json",
+     "B_323_510_0062.json",
+     "B_323_509_0041.json"
+    ]
+   },
+   {
+    "query": "Kahn Nr. 72 Kat. sale 1941 ordnungsgemäß verkauft",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_511_0088.json",
+     "B_323_510_0316.json",
+     "B_323_511_0292.json",
+     "B_323_511_0310.json"
+    ]
+   },
+   {
+    "query": "Schenkung an Treuhandverwaltung Kulturgut München 1953",
+    "top5": [
+     "B_323_509_0055.json",
+     "B_323_511_0075.json",
+     "B_323_510_0089.json",
+     "B_323_510_0095.json",
+     "B_323_511_0217.json"
+    ]
+   },
+   {
+    "query": "Betreuungsstelle für Rasse und Erbgut painting Boehler",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0064.json",
+     "B_323_511_0546.json",
+     "B_323_511_0056.json",
+     "B_323_510_0115.json"
+    ]
+   },
+   {
+    "query": "Mü. 32323 Burkmair Herrenportrait",
+    "top5": [
+     "B_323_510_0218.json",
+     "B_323_510_0216.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0210.json"
+    ]
+   },
+   {
+    "query": "Gemälde an Händler in Frankfurt Ettle zurückgegeben",
+    "top5": [
+     "B_323_509_0047.json",
+     "B_323_510_0021.json",
+     "B_323_510_0322.json",
+     "B_323_510_0049.json",
+     "B_323_511_0144.json"
+    ]
+   }
+  ],
+  "evidence": "n/a",
+  "mean_evidence": null,
+  "xling_stability": 0.44
+ },
+ "t0k0r0": {
+  "bank": [
+   {
+    "query": "Which paintings were restituted to France in 1946 and 1947?",
+    "top5": [
+     "B_323_511_0107.json",
+     "B_323_510_0191.json",
+     "B_323_510_0223.json",
+     "B_323_510_0222.json",
+     "B_323_510_0188.json"
+    ]
+   },
+   {
+    "query": "restituierte Gemälde nach Frankreich 1946 Liste",
+    "top5": [
+     "B_323_511_0107.json",
+     "B_323_510_0223.json",
+     "B_323_510_0222.json",
+     "B_323_510_0217.json",
+     "B_323_510_0066.json"
+    ]
+   },
+   {
+    "query": "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?",
+    "top5": [
+     "B_323_510_0129.json",
+     "B_323_510_0230.json",
+     "B_323_510_0125.json",
+     "B_323_510_0131.json",
+     "B_323_511_0047.json"
+    ]
+   },
+   {
+    "query": "Tagebuch Haberstock Central Collecting Point München",
+    "top5": [
+     "B_323_510_0208.json",
+     "B_323_511_0105.json",
+     "B_323_510_0220.json",
+     "B_323_510_0214.json",
+     "B_323_511_0013.json"
+    ]
+   },
+   {
+    "query": "Memling Madonna Säulenhalle Amsterdam provenance",
+    "top5": [
+     "B_323_510_0214.json",
+     "B_323_511_0311.json",
+     "B_323_511_0548.json",
+     "B_323_511_0556.json",
+     "B_323_511_0277.json"
+    ]
+   },
+   {
+    "query": "tableaux restitués à la France Mieris Wouvermans liste",
+    "top5": [
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_510_0218.json",
+     "B_323_510_0216.json",
+     "B_323_510_0223.json"
+    ]
+   },
+   {
+    "query": "Central Collecting Point Wiesbaden looted art records",
+    "top5": [
+     "B_323_511_0036.json",
+     "B_323_510_0305.json",
+     "B_323_509_0070.json",
+     "B_323_509_0078.json",
+     "B_323_510_0107.json"
+    ]
+   },
+   {
+    "query": "Rückerstattung von Kunstwerken nach Holland",
+    "top5": [
+     "B_323_511_0190.json",
+     "B_323_510_0048.json",
+     "B_323_511_0105.json",
+     "B_323_511_0314.json",
+     "B_323_509_0056.json"
+    ]
+   },
+   {
+    "query": "Haberstock paintings Brekelenkamp Teniers interiors",
+    "top5": [
+     "B_323_510_0206.json",
+     "B_323_510_0212.json",
+     "B_323_510_0210.json",
+     "B_323_510_0208.json",
+     "B_323_511_0005.json"
+    ]
+   },
+   {
+    "query": "Eigentum von Rechtsanwalt Dr. Gerhard Mannheimer",
+    "top5": [
+     "B_323_510_0366.json",
+     "B_323_510_0372.json",
+     "B_323_510_0124.json",
+     "B_323_511_0540.json",
+     "B_323_510_0111.json"
+    ]
+   },
+   {
+    "query": "Goudstikker collection tapestries sold to Roloff Arnstorf",
+    "top5": [
+     "B_323_511_0195.json",
+     "B_323_510_0205.json",
+     "B_323_511_0121.json",
+     "B_323_510_0194.json",
+     "B_323_511_0119.json"
+    ]
+   },
+   {
+    "query": "Stichting Nederlandsch Kunstbezit Amsterdam claim Neuerburg",
+    "top5": [
+     "B_323_511_0188.json",
+     "B_323_511_0190.json",
+     "B_323_511_0174.json",
+     "B_323_510_0048.json",
+     "B_323_511_0123.json"
+    ]
+   },
+   {
+    "query": "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage",
+    "top5": [
+     "B_323_511_0324.json",
+     "B_323_509_0031.json",
+     "B_323_510_0048.json",
+     "B_323_510_0033.json",
+     "B_323_511_0506.json"
+    ]
+   },
+   {
+    "query": "Julius Boehler gallery Munich Marieschi Venetian scene painting",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0054.json",
+     "B_323_511_0064.json",
+     "B_323_511_0058.json",
+     "B_323_509_0033.json"
+    ]
+   },
+   {
+    "query": "Versteigerung Dorotheum Wien September 1951 Gemälde",
+    "top5": [
+     "B_323_510_0049.json",
+     "B_323_510_0037.json",
+     "B_323_510_0032.json",
+     "B_323_510_0035.json",
+     "B_323_510_0051.json"
+    ]
+   },
+   {
+    "query": "paintings handed over to Office of Military Government Bremen APO 751",
+    "top5": [
+     "B_323_510_0360.json",
+     "B_323_510_0070.json",
+     "B_323_510_0071.json",
+     "B_323_510_0064.json",
+     "B_323_511_0311.json"
+    ]
+   },
+   {
+    "query": "Galerie Ernst Arnold Dresden Ella Ludwig Gutbier",
+    "top5": [
+     "B_323_510_0204.json",
+     "B_323_510_0205.json",
+     "B_323_510_0167.json",
+     "B_323_510_0322.json",
+     "B_323_510_0166.json"
+    ]
+   },
+   {
+    "query": "Norddeutsche Kreditbank Bremen Kunstübertragungen 1951",
+    "top5": [
+     "B_323_510_0048.json",
+     "B_323_510_0027.json",
+     "B_323_510_0058.json",
+     "B_323_510_0039.json",
+     "B_323_510_0047.json"
+    ]
+   },
+   {
+    "query": "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim",
+    "top5": [
+     "B_323_511_0427.json",
+     "B_323_511_0443.json",
+     "B_323_511_0429.json",
+     "B_323_511_0413.json",
+     "B_323_511_0421.json"
+    ]
+   },
+   {
+    "query": "Rückgabe von Kunst an die Stadt Köln 1950",
+    "top5": [
+     "B_323_510_0249.json",
+     "B_323_510_0283.json",
+     "B_323_510_0259.json",
+     "B_323_510_0247.json",
+     "B_323_510_0265.json"
+    ]
+   },
+   {
+    "query": "Fa. Kahn sale March 1941 Goudstikker list painting",
+    "top5": [
+     "B_323_511_0190.json",
+     "B_323_510_0129.json",
+     "B_323_511_0086.json",
+     "B_323_511_0088.json",
+     "B_323_510_0194.json"
+    ]
+   },
+   {
+    "query": "Heinrich Zimmermann Devisenberater München transfer 1951",
+    "top5": [
+     "B_323_510_0366.json",
+     "B_323_511_0294.json",
+     "B_323_511_0308.json",
+     "B_323_511_0306.json",
+     "B_323_511_0298.json"
+    ]
+   },
+   {
+    "query": "Dr. Rimmelin Rechtsanwalt Bad Godesberg Kunstgegenstände 1954",
+    "top5": [
+     "B_323_510_0098.json",
+     "B_323_510_0090.json",
+     "B_323_511_0123.json",
+     "B_323_511_0298.json",
+     "B_323_511_0311.json"
+    ]
+   },
+   {
+    "query": "Mannheimer Sammlung holländische Meister Ölgemälde Briefmarken",
+    "top5": [
+     "B_323_510_0345.json",
+     "B_323_511_0311.json",
+     "B_323_510_0381.json",
+     "B_323_510_0382.json",
+     "B_323_511_0144.json"
+    ]
+   },
+   {
+    "query": "Bremen APO 751 looted paintings transfer 27.2.1948",
+    "top5": [
+     "B_323_510_0070.json",
+     "B_323_510_0071.json",
+     "B_323_510_0064.json",
+     "B_323_511_0311.json",
+     "B_323_510_0062.json"
+    ]
+   },
+   {
+    "query": "Kahn Nr. 72 Kat. sale 1941 ordnungsgemäß verkauft",
+    "top5": [
+     "B_323_511_0086.json",
+     "B_323_511_0088.json",
+     "B_323_511_0292.json",
+     "B_323_510_0194.json",
+     "B_323_510_0316.json"
+    ]
+   },
+   {
+    "query": "Schenkung an Treuhandverwaltung Kulturgut München 1953",
+    "top5": [
+     "B_323_511_0075.json",
+     "B_323_510_0095.json",
+     "B_323_510_0088.json",
+     "B_323_510_0089.json",
+     "B_323_510_0094.json"
+    ]
+   },
+   {
+    "query": "Betreuungsstelle für Rasse und Erbgut painting Boehler",
+    "top5": [
+     "B_323_510_0174.json",
+     "B_323_511_0148.json",
+     "B_323_511_0142.json",
+     "B_323_511_0128.json",
+     "B_323_511_0144.json"
+    ]
+   },
+   {
+    "query": "Mü. 32323 Burkmair Herrenportrait",
+    "top5": [
+     "B_323_510_0216.json",
+     "B_323_510_0218.json",
+     "B_323_510_0222.json",
+     "B_323_511_0107.json",
+     "B_323_511_0188.json"
+    ]
+   },
+   {
+    "query": "Gemälde an Händler in Frankfurt Ettle zurückgegeben",
+    "top5": [
+     "B_323_510_0049.json",
+     "B_323_509_0047.json",
+     "B_323_511_0518.json",
+     "B_323_510_0129.json",
+     "B_323_510_0021.json"
+    ]
+   }
+  ],
+  "evidence": "n/a",
+  "mean_evidence": null,
+  "xling_stability": 0.34
+ }
+}

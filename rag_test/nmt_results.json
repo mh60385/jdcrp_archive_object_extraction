@@ -1,0 +1,161 @@
+{
+ "Which paintings were restituted to France in 1946 and 1947?": {
+  "src": "en",
+  "exp": {
+   "de": "Welche Gemälde wurden 1946 und 1947 nach Frankreich restituiert?",
+   "en": "Which paintings were restituted to France in 1946 and 1947?",
+   "fr": "Quelles peintures ont été restituées en France en 1946 et 1947 ?"
+  },
+  "latency_s": 10.51
+ },
+ "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?": {
+  "src": "en",
+  "exp": {
+   "de": "Wer beschlagnahmte den Corot-Zeichner Rider in the Storm von Philipp Frank?",
+   "en": "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?",
+   "fr": "Qui a confisqué le Corot dessin Rider dans la tempête de Philipp Frank ?"
+  },
+  "latency_s": 0.71
+ },
+ "Memling Madonna Säulenhalle Amsterdam provenance": {
+  "src": "en",
+  "exp": {
+   "de": "Madonna Säulenhalle Amsterdam Provenienz",
+   "en": "Memling Madonna Säulenhalle Amsterdam provenance",
+   "fr": "Memling Madonna Säulenhalle Provenance Amsterdam"
+  },
+  "latency_s": 0.48
+ },
+ "tableaux restitués à la France Mieris Wouvermans liste": {
+  "src": "fr",
+  "exp": {
+   "de": "Tabellen zurück nach Frankreich Mieris Woubermans Liste",
+   "en": "tables returned to France Mieris Woubermans list",
+   "fr": "tableaux restitués à la France Mieris Wouvermans liste"
+  },
+  "latency_s": 2.47
+ },
+ "Rückerstattung von Kunstwerken nach Holland": {
+  "src": "de",
+  "exp": {
+   "de": "Rückerstattung von Kunstwerken nach Holland",
+   "en": "Refund of artworks to Holland",
+   "fr": "Remboursement des oeuvres à la Hollande"
+  },
+  "latency_s": 3.85
+ },
+ "Versteigerung Dorotheum Wien September 1951 Gemälde": {
+  "src": "de",
+  "exp": {
+   "de": "Versteigerung Dorotheum Wien September 1951 Gemälde",
+   "en": "Auction Dorotheum Vienna September 1951",
+   "fr": "Enchère Dorotheum Vienne Septembre 1951"
+  },
+  "latency_s": 0.42
+ },
+ "Goudstikker collection tapestries sold to Roloff Arnstorf": {
+  "src": "en",
+  "exp": {
+   "de": "Goudstikker-Kollektion an Roloff Arnstorf verkauft",
+   "en": "Goudstikker collection tapestries sold to Roloff Arnstorf",
+   "fr": "Tapisseries de collection Goudstikker vendues à Roloff Arnstorf"
+  },
+  "latency_s": 0.79
+ },
+ "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage": {
+  "src": "de",
+  "exp": {
+   "de": "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage",
+   "en": "Artworks returned to Austria without restitution basis",
+   "fr": "Oeuvres retournées en Autriche sans restitution"
+  },
+  "latency_s": 0.42
+ },
+ "Bremen APO 751 looted paintings transfer 27.2.1948": {
+  "src": "en",
+  "exp": {
+   "de": "Bremen APO 751 Plünderungen übertragen 27.2.1948",
+   "en": "Bremen APO 751 looted paintings transfer 27.2.1948",
+   "fr": "Brême APO 751 peinture pillée transfert 27.2.198"
+  },
+  "latency_s": 0.58
+ },
+ "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim": {
+  "src": "en",
+  "exp": {
+   "de": "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives behaupten",
+   "en": "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim",
+   "fr": "Dr Walter Wehe Würzburg Monuments Beaux-Arts Réclamation Archives"
+  },
+  "latency_s": 0.72
+ },
+ "Bilder an den früheren Besitzer Max Brings Wiesbaden zurückgegeben": {
+  "src": "de",
+  "exp": {
+   "de": "Bilder an den früheren Besitzer Max Brings Wiesbaden zurückgegeben",
+   "en": "Images returned to former owner Max Brings Wiesbaden",
+   "fr": "Images retournées à l'ancien propriétaire Max Brings Wiesbaden"
+  },
+  "latency_s": 0.68
+ },
+ "Quels tableaux ont été restitués à la France en 1946 et 1947 ?": {
+  "src": "fr",
+  "exp": {
+   "de": "Welche Gemälde wurden 1946 und 1947 nach Frankreich zurückgegeben?",
+   "en": "What paintings were returned to France in 1946 and 1947?",
+   "fr": "Quels tableaux ont été restitués à la France en 1946 et 1947 ?"
+  },
+  "latency_s": 0.57
+ },
+ "judge": {
+  "Which paintings were restituted to France in 1946 and 1947?": {
+   "translation": 5,
+   "note": "All translations accurately convey the original meaning and are in the correct language."
+  },
+  "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?": {
+   "translation": 5,
+   "note": "All translations preserve the original meaning accurately."
+  },
+  "Memling Madonna Säulenhalle Amsterdam provenance": {
+   "translation": 5,
+   "note": "All translations preserve the original meaning and order of terms accurately."
+  },
+  "tableaux restitués à la France Mieris Wouvermans liste": {
+   "translation": 5,
+   "note": "All translations preserve the original meaning and structure accurately."
+  },
+  "Rückerstattung von Kunstwerken nach Holland": {
+   "translation": 5,
+   "note": "All translations preserve the original meaning and are grammatically accurate."
+  },
+  "Versteigerung Dorotheum Wien September 1951 Gemälde": {
+   "translation": 5,
+   "note": "All translations accurately preserve the original meaning and context."
+  },
+  "Goudstikker collection tapestries sold to Roloff Arnstorf": {
+   "translation": 5,
+   "note": "All translations preserve the original meaning accurately."
+  },
+  "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage": {
+   "translation": 5,
+   "note": "All translations accurately preserve the original meaning and are in the correct languages."
+  },
+  "Bremen APO 751 looted paintings transfer 27.2.1948": {
+   "translation": 5,
+   "note": "All translations preserve the original meaning and are in the correct language."
+  },
+  "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim": {
+   "translation": 5,
+   "note": "All translations preserve the original meaning and structure accurately."
+  },
+  "Bilder an den früheren Besitzer Max Brings Wiesbaden zurückgegeben": {
+   "translation": 5,
+   "note": "All translations preserve the original meaning and structure exactly."
+  },
+  "Quels tableaux ont été restitués à la France en 1946 et 1947 ?": {
+   "translation": 5,
+   "note": "All translations preserve the original meaning and structure accurately."
+  }
+ },
+ "judge_mean_translation": 5.0
+}

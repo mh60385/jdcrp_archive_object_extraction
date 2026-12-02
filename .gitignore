@@ -1,0 +1,5 @@
+archive_zips/
+B323/
+__pycache__/
+rag_test/b323_index*/
+eval_logs/

@@ -1,0 +1,295 @@
+{
+ "gen": {
+  "granite-4.1-3b-instruct": {
+   "parse_ok": "12/12",
+   "judge_translation": 4.17,
+   "judge_keywords": 4.0
+  },
+  "gemma4-e2b-instruct": {
+   "parse_ok": "12/12",
+   "judge_translation": 4.89,
+   "judge_keywords": 4.33
+  },
+  "ministral-3b-instruct": {
+   "parse_ok": "12/12",
+   "judge_translation": 4.83,
+   "judge_keywords": 4.08
+  }
+ },
+ "judge": {
+  "Which paintings were restituted to France in 1946 and 1947?": {
+   "granite-4.1-3b-instruct": {
+    "translation": 4,
+    "keywords": 4,
+    "note": "Minor deviations in 'back'/'retrogradation' (de/fr) and 'gemälde' (de) are less critical than 'Gemälde/Rückgabe' synonyms in en. French keywords are precise."
+   },
+   "gemma4-e2b-instruct": {
+    "translation": 5,
+    "keywords": 5,
+    "note": "Translations are accurate and keywords are relevant for BM25 retrieval."
+   },
+   "ministral-3b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "French translation is exact; German uses slightly archaic terms but retains meaning."
+   }
+  },
+  "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?": {
+   "granite-4.1-3b-instruct": {
+    "translation": {
+     "de": 4,
+     "en": 5,
+     "fr": 3
+    },
+    "keywords": {
+     "de": 3,
+     "en": 5,
+     "fr": 5
+    },
+    "note": "Franz translation slightly off ('Zeichnung' → 'Zeichnung' is correct but 'Rider in the Storm' loses context of German 'im Sturm'); keywords well-targeted but French misses some implied nuances (e.g. 'confication' → 'confiscation' more precise)."
+   },
+   "gemma4-e2b-instruct": {
+    "translation": {
+     "de": 4,
+     "en": 5,
+     "fr": 4
+    },
+    "keywords": {
+     "de": 4,
+     "en": 4,
+     "fr": 4
+    },
+    "note": "Translations are mostly accurate, with minor variations in terminology (e.g., 'Gemälde' vs 'painting'). Keywords capture relevant concepts but could include more specific WWII archival terms."
+   },
+   "ministral-3b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "French translation is slightly less precise but still relevant for the archive."
+   }
+  },
+  "Memling Madonna Säulenhalle Amsterdam provenance": {
+   "granite-4.1-3b-instruct": {
+    "translation": 4,
+    "keywords": 3,
+    "note": "German/French translations are grammatically correct but less natural; 'Rückgabe'/'Récupération' unnecessary for provenance (archival context prefers 'Rückgabe' over 'Restitution' for direct historical return, though both are valid). English query is perfect, keywords cover core terms."
+   },
+   "gemma4-e2b-instruct": {
+    "translation": [
+     5,
+     5,
+     3
+    ],
+    "keywords": [
+     5,
+     5,
+     4
+    ],
+    "note": "French translation misrepresents Säulenhalle as Salle des colonnes, but remains semantically close."
+   },
+   "ministral-3b-instruct": {
+    "translation": 5,
+    "keywords": 5,
+    "note": "All translations preserve original meaning and keyword lists are highly relevant for BM25 retrieval."
+   }
+  },
+  "tableaux restitués à la France Mieris Wouvermans liste": {
+   "granite-4.1-3b-instruct": {
+    "translation": {
+     "de": 4,
+     "en": 5,
+     "fr": 5
+    },
+    "keywords": {
+     "de": 3,
+     "en": 5,
+     "fr": 5
+    },
+    "note": "Exact parallel expansion with minor lexical variation (e.g., *tableaux* → *paintings*), retaining original intent."
+   },
+   "gemma4-e2b-instruct": {
+    "translation": {
+     "de": 4,
+     "en": 4,
+     "fr": 4
+    },
+    "keywords": {
+     "de": 4,
+     "en": 4,
+     "fr": 4
+    },
+    "note": "All translations capture the core entities but vary in phrasing; keyword lists are comprehensive for BM25 retrieval."
+   },
+   "ministral-3b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "French translation captures the core terms well, while English and German queries are precise but slightly less direct."
+   }
+  },
+  "Rückerstattung von Kunstwerken nach Holland": {
+   "granite-4.1-3b-instruct": {
+    "translation": 3,
+    "keywords": 4,
+    "note": "Queries are conceptually close but contain minor inaccuracies (e.g., *Rückgabe* → *Restitution* in en; *Pays-Bas* could imply broader provenance). Keywords are mostly relevant, though *Bild* and *tableau* lack precision for restitution context."
+   },
+   "gemma4-e2b-instruct": {
+    "translation": 5,
+    "keywords": 5,
+    "note": "All translations and keyword lists are accurate and highly relevant for the multilingual WWII art restitution archive."
+   },
+   "ministral-3b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "French translation is slightly less precise than German/English."
+   }
+  },
+  "Versteigerung Dorotheum Wien September 1951 Gemälde": {
+   "granite-4.1-3b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "Queries are highly accurate; some keyword redundancy (e.g., 'Gemälde' vs. 'paintings') but essential for BM25 expansion."
+   },
+   "gemma4-e2b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "French translation is accurate; English uses slightly different phrasing but retains meaning."
+   },
+   "ministral-3b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "French translation is slightly off in terminology but semantically appropriate."
+   }
+  },
+  "Goudstikker collection tapestries sold to Roloff Arnstorf": {
+   "granite-4.1-3b-instruct": {
+    "translation": {
+     "de": 4.8,
+     "en": 5.0,
+     "fr": 4.6
+    },
+    "keywords": {
+     "usefulness": 4.9
+    },
+    "note": "Deutliche Übersetzungspräzision, aber 'rückgehoben' in DE könnte präziser (z.B. 'zurückerworben') als 'restituted' für historische Dokumente. FR-Keywords 'rétiré/récupéré' sind passend, 'restoration' ist etwas unnötig."
+   },
+   "gemma4-e2b-instruct": {
+    "translation": 4,
+    "keywords": 4,
+    "note": "French translation is slightly off in phrasing but captures intent; all terms relevant for BM25 retrieval."
+   },
+   "ministral-3b-instruct": {
+    "translation": 4,
+    "keywords": 4,
+    "note": "French translation is slightly less precise than German/English versions."
+   }
+  },
+  "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage": {
+   "granite-4.1-3b-instruct": {
+    "translation": 4,
+    "keywords": 5,
+    "note": "French terms mostly match German/English logically but lack precise context for WWII restitution archives."
+   },
+   "gemma4-e2b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "French translation is accurate; English has minor wording differences but retains meaning."
+   },
+   "ministral-3b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "French translation captures core meaning but lacks some nuanced terms like 'Kunstdokumentation'."
+   }
+  },
+  "Bremen APO 751 looted paintings transfer 27.2.1948": {
+   "granite-4.1-3b-instruct": {
+    "translation": {
+     "de": 4,
+     "en": 4,
+     "fr": 2
+    },
+    "keywords": {
+     "de": 4,
+     "en": 3,
+     "fr": 2
+    },
+    "note": "FR keywords are inaccurate ('CONFISE' instead of 'LOOTED'/'PICKED', 'APB' instead of 'APO') and translation poorly aligns with core entities (missing 'APO Bremen' explicitly, 'Gemälden' is not fully translated)."
+   },
+   "gemma4-e2b-instruct": {
+    "translation": 5,
+    "keywords": 5,
+    "note": "All translations and keyword lists accurately preserve the original meaning and are suitable for BM25 retrieval."
+   },
+   "ministral-3b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "French translation is slightly off phrasing but captures essential concepts."
+   }
+  },
+  "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim": {
+   "granite-4.1-3b-instruct": {
+    "translation": {
+     "de": 4,
+     "en": 5,
+     "fr": 3
+    },
+    "keywords": {
+     "de": 3,
+     "en": 5,
+     "fr": 4
+    },
+    "note": "Fr. translation weakens ‘Würzburger Monuments Fine Arts’—‘Würzbourg’ alone omits ‘Monuments Fine Arts’. German keywords slightly redundant with ‘Würzburger’ and ‘Archiv’; some overlap with ‘Fine Arts.’"
+   },
+   "gemma4-e2b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "Translations are accurate; French translation uses correct term 'Archives' instead of 'Art'."
+   },
+   "ministral-3b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "French translation is slightly less precise due to idiomatic differences."
+   }
+  },
+  "Bilder an den früheren Besitzer Max Brings Wiesbaden zurückgegeben": {
+   "granite-4.1-3b-instruct": {
+    "translation": {
+     "de": 5,
+     "en": 3.8,
+     "fr": 5
+    },
+    "keywords": {
+     "de": 5,
+     "en": 4.5,
+     "fr": 4.5
+    },
+    "note": "French query is accurate; English translation loses 'Bilder' specificity but keywords are mostly relevant. Keywords in all languages are precise for restitution archive context."
+   },
+   "gemma4-e2b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "French translation is slightly off in historical terminology but otherwise accurate."
+   },
+   "ministral-3b-instruct": {
+    "translation": 4,
+    "keywords": 4,
+    "note": "French translation is accurate but contains a few minor term variations; keyword lists are relevant though some terms like 'Broughtes' and 'Brought' seem out of place."
+   }
+  },
+  "Quels tableaux ont été restitués à la France en 1946 et 1947 ?": {
+   "granite-4.1-3b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "Expansion accurately captures original intent; French keywords slightly redundant but precise."
+   },
+   "gemma4-e2b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "German translation is exact; French translation is nearly perfect but lacks 'Kunsttransfer' which is a relevant term."
+   },
+   "ministral-3b-instruct": {
+    "translation": 5,
+    "keywords": 4,
+    "note": "French translation is exact; German and English queries are accurate but lack some nuanced terms like 'Rückführung'."
+   }
+  }
+ }
+}

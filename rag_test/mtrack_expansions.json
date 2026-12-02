@@ -1,0 +1,4894 @@
+{
+ "granite-4.1-3b-instruct||Which paintings were restituted to France in 1946 and 1947?": {
+  "de": {
+   "query": "Welche Gemälde wurden 1946 und 1947 an Frankreich zurückgegeben?",
+   "keywords": [
+    "Gemälde",
+    "Rückgabe",
+    "Französisch",
+    "1946",
+    "1947"
+   ]
+  },
+  "en": {
+   "query": "Which paintings were returned to France in 1946 and 1947?",
+   "keywords": [
+    "painting",
+    "restitution",
+    "France",
+    "1946",
+    "1947"
+   ]
+  },
+  "fr": {
+   "query": "Quels tableaux ont été restitués à la France en 1946 et 1947?",
+   "keywords": [
+    "tableau",
+    "rétrogradation",
+    "France",
+    "1946",
+    "1947"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?": {
+  "de": {
+   "query": "Wer beschlagnahmte das Corot-Zeichnung Fahrer im Sturm von Philipp Frank?",
+   "keywords": [
+    "beschlagnahmt",
+    "Corot",
+    "Zeichnung",
+    "Rider in the Storm",
+    "Philipp Frank"
+   ]
+  },
+  "en": {
+   "query": "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?",
+   "keywords": [
+    "confiscated",
+    "Corot",
+    "drawing",
+    "Rider in the Storm",
+    "Philipp Frank"
+   ]
+  },
+  "fr": {
+   "query": "Qui a confis le dessin Corot 'Fahrer im Storm' de Philipp Frank?",
+   "keywords": [
+    "confisqué",
+    "Corot",
+    "dessin",
+    "Rider in the Storm",
+    "Philipp Frank"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Memling Madonna Säulenhalle Amsterdam provenance": {
+  "de": {
+   "query": "Woher stammt die Provenienz der Memling Madonna in der Säulenhalle in Amsterdam?",
+   "keywords": [
+    "Memling Madonna",
+    "Provenienz",
+    "Säulenhalle",
+    "Amsterdam",
+    "Rückgabe"
+   ]
+  },
+  "en": {
+   "query": "What is the provenance of the Memling Madonna in the Säulenhalle in Amsterdam?",
+   "keywords": [
+    "Memling Madonna",
+    "Provenance",
+    "Säulenhalle",
+    "Amsterdam",
+    "Restitution"
+   ]
+  },
+  "fr": {
+   "query": "Quelle est la provenance de la Madonna de Memling dans la Säulenhalle à Amsterdam?",
+   "keywords": [
+    "Memling Madonna",
+    "Provenance",
+    "Säulenhalle",
+    "Amsterdam",
+    "Récupération"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||tableaux restitués à la France Mieris Wouvermans liste": {
+  "de": {
+   "query": "Welche Gemälde wurden Frankreich restituiert und sind in der Liste Mieris Wouvermans enthalten?",
+   "keywords": [
+    "tableaux",
+    "restituiert",
+    "France",
+    "Mieris",
+    "Wouvermans",
+    "liste"
+   ]
+  },
+  "en": {
+   "query": "Which paintings were restituted to France and are listed in the Mieris Wouvermans catalogue?",
+   "keywords": [
+    "paintings",
+    "restituted",
+    "France",
+    "Mieris",
+    "Wouvermans",
+    "list"
+   ]
+  },
+  "fr": {
+   "query": "Quels tableaux ont été restitués à la France et figurent sur la liste Mieris Wouvermans?",
+   "keywords": [
+    "tableaux",
+    "restitués",
+    "France",
+    "Mieris",
+    "Wouvermans",
+    "liste"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Rückerstattung von Kunstwerken nach Holland": {
+  "de": {
+   "query": "Rückgabe von Kunstwerken aus Holland",
+   "keywords": [
+    "Kunstwerk",
+    "Rückgabe",
+    "Holland",
+    "Restitution",
+    "Bild"
+   ]
+  },
+  "en": {
+   "query": "Restitution of artworks from Holland",
+   "keywords": [
+    "artwork",
+    "return",
+    "Holland",
+    "restitution",
+    "painting"
+   ]
+  },
+  "fr": {
+   "query": "Ristitution d'œuvres d'art en provenance des Pays-Bas",
+   "keywords": [
+    "œuvre",
+    "rétour",
+    "Pays-Bas",
+    "restitution",
+    "tableau"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Versteigerung Dorotheum Wien September 1951 Gemälde": {
+  "de": {
+   "query": "Welche Gemälde wurden bei der Versteigerung Dorotheum Wien im September 1951 versteigert?",
+   "keywords": [
+    "Versteigerung",
+    "Dorotheum",
+    "Wien",
+    "September 1951",
+    "Gemälde"
+   ]
+  },
+  "en": {
+   "query": "Which paintings were auctioned at the Dorotheum Vienna sale in September 1951?",
+   "keywords": [
+    "auction",
+    "Dorotheum",
+    "Vienna",
+    "September 1951",
+    "paintings"
+   ]
+  },
+  "fr": {
+   "query": "Quels tableaux ont été mis aux enchères à la vente Dorotheum Vienne en septembre 1951?",
+   "keywords": [
+    "vente",
+    "Dorotheum",
+    "Vienne",
+    "septembre 1951",
+    "tableau"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Goudstikker collection tapestries sold to Roloff Arnstorf": {
+  "de": {
+   "query": "Wie kann man nach den im Goudstikker-Sammlung verkauften Tapestry zu Roloff Arnstorf zurückgehobenen Kunstwerken suchen?",
+   "keywords": [
+    "Goudstikker",
+    "Sammlung",
+    "Tapestry",
+    "Roloff",
+    "Arnstorf",
+    "rückgehoben",
+    "restituiert",
+    "Kunstwerk",
+    "Archive"
+   ]
+  },
+  "en": {
+   "query": "How can one search for tapestries from the Goudstikker collection sold to Roloff Arnstorf that have been restituted?",
+   "keywords": [
+    "Goudstikker",
+    "collection",
+    "tapestry",
+    "Roloff",
+    "Arnstorf",
+    "restituted",
+    "restoration",
+    "artwork",
+    "archive"
+   ]
+  },
+  "fr": {
+   "query": "Comment rechercher les tapisseries de la collection Goudstikker vendues à Roloff Arnstorf qui ont été restituées ?",
+   "keywords": [
+    "Goudstikker",
+    "collection",
+    "tapisserie",
+    "Roloff",
+    "Arnstorf",
+    "rétiré",
+    "récupéré",
+    "œuvre",
+    "archive"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage": {
+  "de": {
+   "query": "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage",
+   "keywords": [
+    "Kunstwerk",
+    "Österreich",
+    "Rückgabe",
+    "Rückführung",
+    "Restitutionsgrundlage"
+   ]
+  },
+  "en": {
+   "query": "Artworks returned to Austria without a restitution basis",
+   "keywords": [
+    "artwork",
+    "Austria",
+    "return",
+    "repatriation",
+    "restitution basis"
+   ]
+  },
+  "fr": {
+   "query": "Œuvres d'art restituées à l'Autriche sans base de restitution",
+   "keywords": [
+    "œuvre",
+    "Autriche",
+    "rétour",
+    "retour",
+    "base de restitution"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Bremen APO 751 looted paintings transfer 27.2.1948": {
+  "de": {
+   "query": "Welche Aufzeichnungen gibt es über den im Jahr 1948 vom APO Bremen übertragenen Transfer von beschlagnahmten Gemälden?",
+   "keywords": [
+    "LOOTED",
+    "PIETRZEWSKI",
+    "TRANSFER",
+    "BREMBEN",
+    "1948",
+    "APO"
+   ]
+  },
+  "en": {
+   "query": "What records exist regarding the 1948 transfer of looted paintings from APO Bremen?",
+   "keywords": [
+    "LOOTED",
+    "PIETRZEWSKI",
+    "TRANSFER",
+    "BREMEN",
+    "1948",
+    "APO"
+   ]
+  },
+  "fr": {
+   "query": "Quels documents existent-ils sur le transfert de tableaux confisqués en 1948 par l'APB de Bremen?",
+   "keywords": [
+    "CONFISE",
+    "PIETRZEWSKI",
+    "TRANSFERT",
+    "BREMEN",
+    "1948",
+    "APB"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim": {
+  "de": {
+   "query": "Welche in den Würzburger Monuments Fine Arts Archives aufgezeichneten Kunstwerke wurden aus dem Zweiten Weltkrieg rückgängig gemacht?",
+   "keywords": [
+    "Kunstwerk",
+    "rückgängig",
+    "Würzburger",
+    "Monuments",
+    "Fine Arts",
+    "Archiv"
+   ]
+  },
+  "en": {
+   "query": "Which artworks recorded in the Würzburger Monuments Fine Arts Archives have been restituted from World War II?",
+   "keywords": [
+    "artwork",
+    "restituted",
+    "Würzburger",
+    "Monuments",
+    "Fine Arts",
+    "archive"
+   ]
+  },
+  "fr": {
+   "query": "Quels œuvres d'art enregistrées dans les Archives des Monuments de la Fine Arts de Würzburg ont été restituées après la Seconde Guerre mondiale?",
+   "keywords": [
+    "œuvre",
+    "restituée",
+    "Würzbourg",
+    "Monuments",
+    "Fine Arts",
+    "archive"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Bilder an den früheren Besitzer Max Brings Wiesbaden zurückgegeben": {
+  "de": {
+   "query": "Werden Bilder an den früheren Besitzer Max Brings in Wiesbaden zurückgegeben?",
+   "keywords": [
+    "Bilder",
+    "Max Brings",
+    "Wiesbaden",
+    "Rückgabe",
+    "Restitution"
+   ]
+  },
+  "en": {
+   "query": "Are paintings returned to the former owner Max Brings in Wiesbaden?",
+   "keywords": [
+    "paintings",
+    "Max Brings",
+    "Wiesbaden",
+    "return",
+    "restitution"
+   ]
+  },
+  "fr": {
+   "query": "Des tableaux sont-ils restitués au précédent propriétaire Max Brings à Wiesbaden?",
+   "keywords": [
+    "tableaux",
+    "Max Brings",
+    "Wiesbaden",
+    "rétour",
+    "restitution"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Quels tableaux ont été restitués à la France en 1946 et 1947 ?": {
+  "de": {
+   "query": "Welche Gemälde wurden Frankreich in den Jahren 1946 und 1947 zurÜckgegeben?",
+   "keywords": [
+    "Gemälde",
+    "rützigabe",
+    "France",
+    "1946",
+    "1947"
+   ]
+  },
+  "en": {
+   "query": "Which paintings were restituted to France in 1946 and 1947?",
+   "keywords": [
+    "painting",
+    "restitution",
+    "France",
+    "1946",
+    "1947"
+   ]
+  },
+  "fr": {
+   "query": "Quels tableaux ont été réstitués à la France en 1946 et 1947?",
+   "keywords": [
+    "tableau",
+    "réstitué",
+    "France",
+    "1946",
+    "1947"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Which paintings were restituted to France in 1946 and 1947?": {
+  "de": {
+   "query": "Welche Gemälde wurden in Frankreich im Jahr 1946 und 1947 restituiert?",
+   "keywords": [
+    "Gemälde",
+    "restituiert",
+    "Frankreich",
+    "1946",
+    "1947",
+    "Kunst",
+    "Rückgabe",
+    "Sammlung",
+    "Archiv"
+   ]
+  },
+  "en": {
+   "query": "Which paintings were restituted to France in 1946 and 1947?",
+   "keywords": [
+    "paintings",
+    "restituted",
+    "France",
+    "1946",
+    "1947",
+    "art",
+    "restitution",
+    "collection",
+    "archive"
+   ]
+  },
+  "fr": {
+   "query": "Quels tableaux ont été restitués à la France en 1946 et 1947 ?",
+   "keywords": [
+    "tableaux",
+    "restitué",
+    "France",
+    "1946",
+    "1947",
+    "art",
+    "restitution",
+    "collection",
+    "archive"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?": {
+  "de": {
+   "query": "Wer das Gemälde Rider in der Sturm von Philipp Frank konfiszierte?",
+   "keywords": [
+    "Gemälde",
+    "Rider in der Sturm",
+    "Konfiszierung",
+    "Philipp Frank",
+    "Archiv",
+    "WWII",
+    "Kunst",
+    "Eigentum"
+   ]
+  },
+  "en": {
+   "query": "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?",
+   "keywords": [
+    "painting",
+    "Rider in the Storm",
+    "confiscation",
+    "Philipp Frank",
+    "archive",
+    "WWII",
+    "art",
+    "ownership"
+   ]
+  },
+  "fr": {
+   "query": "Qui a confisqué le dessin Corot Rider dans la Tempête de Philipp Frank ?",
+   "keywords": [
+    "tableau",
+    "Rider dans la tempête",
+    "confiscation",
+    "Philipp Frank",
+    "archive",
+    "Seconde Guerre mondiale",
+    "art",
+    "propriété"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Memling Madonna Säulenhalle Amsterdam provenance": {
+  "de": {
+   "query": "Provenienz der Memling Madonna Säulenhalle Amsterdam",
+   "keywords": [
+    "Memling",
+    "Madonna",
+    "Säulenhalle",
+    "Amsterdam",
+    "Provenienz",
+    "Archiv",
+    "Sammlung"
+   ]
+  },
+  "en": {
+   "query": "Provenance of the Memling Madonna Hall of Columns Amsterdam",
+   "keywords": [
+    "Memling",
+    "Madonna",
+    "Hall",
+    "Columns",
+    "Amsterdam",
+    "Provenance",
+    "Archive",
+    "Collection"
+   ]
+  },
+  "fr": {
+   "query": "Provenance de la salle des colonnes de la Madone de Memling Amsterdam",
+   "keywords": [
+    "Memling",
+    "Madone",
+    "Salle",
+    "Colonnes",
+    "Amsterdam",
+    "Provenance",
+    "Archive",
+    "Collection"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||tableaux restitués à la France Mieris Wouvermans liste": {
+  "de": {
+   "query": "Restituierten Gemälde der französischen Kunst Mieris Wouvermanns Liste",
+   "keywords": [
+    "Restituiert",
+    "Gemälde",
+    "Französische Kunst",
+    "Mieris Wouvermanns",
+    "Liste",
+    "Archiv",
+    "WWII"
+   ]
+  },
+  "en": {
+   "query": "Restituted paintings to France Mieris Wouvermanns list",
+   "keywords": [
+    "Restituted",
+    "paintings",
+    "French art",
+    "Mieris Wouvermanns",
+    "List",
+    "Archive",
+    "WWII"
+   ]
+  },
+  "fr": {
+   "query": "Tableaux restitués à la France liste Mieris Wouvermanns",
+   "keywords": [
+    "Tableau",
+    "restitué",
+    "France",
+    "liste",
+    "Mieris Wouvermanns",
+    "archive",
+    "WWII"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Rückerstattung von Kunstwerken nach Holland": {
+  "de": {
+   "query": "Rückerstattung von Kunstwerken nach Holland",
+   "keywords": [
+    "Rückerstattung",
+    "Kunstwerke",
+    "Holland",
+    "Restitution",
+    "Sammlung",
+    "Archiv",
+    "WWII",
+    "Kunstgeschichtliche",
+    "Schaden"
+   ]
+  },
+  "en": {
+   "query": "Restitution of artworks to the Netherlands",
+   "keywords": [
+    "Restitution",
+    "Artwork",
+    "Netherlands",
+    "Recovery",
+    "Collection",
+    "Archive",
+    "WWII",
+    "Art History",
+    "Damage"
+   ]
+  },
+  "fr": {
+   "query": "Restitution des œuvres d'art aux Pays-Bas",
+   "keywords": [
+    "Restitution",
+    "Œuvres d'art",
+    "Pays-Bas",
+    "Restauration",
+    "Collection",
+    "Archive",
+    "Seconde Guerre mondiale",
+    "Histoire de l'art",
+    "Dommage"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Versteigerung Dorotheum Wien September 1951 Gemälde": {
+  "de": {
+   "query": "Versteigerunge Dorotheum Wien September 1951 Gemälde",
+   "keywords": [
+    "Versteigerung",
+    "Dorotheum Wien",
+    "September 1951",
+    "Gemälde",
+    "Kunst",
+    "Sammlung",
+    "Auktion"
+   ]
+  },
+  "en": {
+   "query": "Auction Dorotheum Vienna September 1951 painting",
+   "keywords": [
+    "Auction",
+    "Dorotheum Vienna",
+    "September 1951",
+    "painting",
+    "art",
+    "collection",
+    "sale"
+   ]
+  },
+  "fr": {
+   "query": "Vente aux enchères Dorotheum Vienne Septembre 1951 peinture",
+   "keywords": [
+    "Vente aux enchères",
+    "Dorotheum Vienne",
+    "Septembre 1951",
+    "peinture",
+    "art",
+    "collection",
+    "vente"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Goudstikker collection tapestries sold to Roloff Arnstorf": {
+  "de": {
+   "query": "Goudstikker-Sammlung - Tapes verkauft an Roloff Arnstorff",
+   "keywords": [
+    "Goudstikker",
+    "Sammlung",
+    "Tapes",
+    "Verkauf",
+    "Arnstorff",
+    "Archiv",
+    "WWII",
+    "Kunst",
+    "Restitution"
+   ]
+  },
+  "en": {
+   "query": "Goudstikker collection tapes sold to Roloff Arnstorff",
+   "keywords": [
+    "Goudstikker",
+    "collection",
+    "tapes",
+    "sale",
+    "Arnstorff",
+    "archive",
+    "WWII",
+    "art",
+    "restitution"
+   ]
+  },
+  "fr": {
+   "query": "Tapes de la collection Goudstikker vendues à Roloff Arnstorff",
+   "keywords": [
+    "Goudstikker",
+    "collection",
+    "bandes",
+    "vente",
+    "Arnstorff",
+    "archive",
+    "Seconde Guerre mondiale",
+    "art",
+    "restitution"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage": {
+  "de": {
+   "query": "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage",
+   "keywords": [
+    "Kunstwerke",
+    "Österreich",
+    "Rückgabe",
+    "Restitutionsgrundlage",
+    "WWII",
+    "Archiv",
+    "Sammlung",
+    "Besitz",
+    "Schaden",
+    "Kriegszeit"
+   ]
+  },
+  "en": {
+   "query": "Artwork returned to Austria without restitution basis",
+   "keywords": [
+    "Artwork",
+    "Austria",
+    "return",
+    "restitution",
+    "basis",
+    "WWII",
+    "archive",
+    "collection",
+    "possession",
+    "damage",
+    "war"
+   ]
+  },
+  "fr": {
+   "query": "Œuvres d'art retournées à l'Autriche sans base de restitution",
+   "keywords": [
+    "Œuvres d'art",
+    "Autriche",
+    "retour",
+    "restitution",
+    "base",
+    "WWII",
+    "archive",
+    "collection",
+    "possession",
+    "dommage",
+    "guerre"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Bremen APO 751 looted paintings transfer 27.2.1948": {
+  "de": {
+   "query": "Bremen APO 751 gestohlene Gemälde Übertragung 27.2.1948",
+   "keywords": [
+    "Bremen",
+    "APO 751",
+    "plündert",
+    "Gemälde",
+    "Übertragung",
+    "Datum",
+    "1948"
+   ]
+  },
+  "en": {
+   "query": "Bremen APO 751 looted paintings transfer 27.2.1948",
+   "keywords": [
+    "Bremen",
+    "APO 751",
+    "looted",
+    "paintings",
+    "transfer",
+    "date",
+    "1948"
+   ]
+  },
+  "fr": {
+   "query": "Bremen APO 751 tableaux pillés transfert 27.2.1948",
+   "keywords": [
+    "Bremen",
+    "APO 751",
+    "pillés",
+    "tableaux",
+    "transfert",
+    "date",
+    "1948"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim": {
+  "de": {
+   "query": "Archiv der Monumenten Kunst Dr. Walter Wehe Würzburg",
+   "keywords": [
+    "Monumente",
+    "Kunst",
+    "Archiv",
+    "Wehe",
+    "Würzburg",
+    "Sammlung",
+    "Dokumente",
+    "Kunstgeschichte"
+   ]
+  },
+  "en": {
+   "query": "Archive of Monumental Art Dr. Walter Wehe Würzburg",
+   "keywords": [
+    "Monumental Art",
+    "Art",
+    "Archive",
+    "Wehe",
+    "Würzburg",
+    "Collection",
+    "Documents",
+    "Art History"
+   ]
+  },
+  "fr": {
+   "query": "Archives de l'Art Monumental Dr. Walter Wehe Würzburg",
+   "keywords": [
+    "Art Monumental",
+    "Art",
+    "Archive",
+    "Wehe",
+    "Würzburg",
+    "Collection",
+    "Documents",
+    "Histoire de l'art"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Bilder an den früheren Besitzer Max Brings Wiesbaden zurückgegeben": {
+  "de": {
+   "query": "Bilder an den früheren Besitzer Max Brings Wiesbaden zurückgegeben",
+   "keywords": [
+    "Bilder",
+    "zurückgegeben",
+    "Besitzer",
+    "Max Brings",
+    "Wiesbaden",
+    "Archiv",
+    "WWII",
+    "Kunst",
+    "Restitution"
+   ]
+  },
+  "en": {
+   "query": "Pictures returned to the former owner Max Brings Wiesbaden",
+   "keywords": [
+    "Pictures",
+    "returned",
+    "owner",
+    "Max Brings",
+    "Wiesbaden",
+    "archive",
+    "WWII",
+    "art",
+    "restitution"
+   ]
+  },
+  "fr": {
+   "query": "Images retournées au ancien propriétaire Max Brings Wiesbaden",
+   "keywords": [
+    "Images",
+    "retournées",
+    "propriétaire",
+    "Max Brings",
+    "Wiesbaden",
+    "archive",
+    "Seconde Guerre mondiale",
+    "art",
+    "restitution"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Quels tableaux ont été restitués à la France en 1946 et 1947 ?": {
+  "de": {
+   "query": "Welche Gemälde wurden in Frankreich 1946 und 1947 restituiert?",
+   "keywords": [
+    "Gemälde",
+    "Restituiert",
+    "Frankreich",
+    "1946",
+    "1947",
+    "Archiv",
+    "Kunsttransfer"
+   ]
+  },
+  "en": {
+   "query": "Which paintings were restituted to France in 1946 and 1947?",
+   "keywords": [
+    "paintings",
+    "restituted",
+    "France",
+    "1946",
+    "1947",
+    "archive",
+    "arttransfer"
+   ]
+  },
+  "fr": {
+   "query": "Quels tableaux ont été restitués à la France en 1946 et 1947 ?",
+   "keywords": [
+    "tableaux",
+    "restitués",
+    "France",
+    "1946",
+    "1947",
+    "archive",
+    "restitution",
+    "art"
+   ]
+  }
+ },
+ "ministral-3b-instruct||Which paintings were restituted to France in 1946 and 1947?": {
+  "de": {
+   "query": "Welche Gemälde aus der restitutionellen Rückgabe an Frankreich im Jahr 1946 und 1947 nachweisbar sind?",
+   "keywords": [
+    "Gemälde",
+    "Rückgabe",
+    "Frankreich",
+    "Wiederabgabe",
+    "Restitution",
+    "1946/1947",
+    "Entzugskontext",
+    "Schutzschirm",
+    "Kunstgut"
+   ]
+  },
+  "en": {
+   "query": "Which paintings were restituted to France in the years 1946 and 1947?",
+   "keywords": [
+    "painting",
+    "restituted",
+    "France",
+    "return",
+    "1946/1947",
+    "looting",
+    "Allied collecting point",
+    "repatriation",
+    "art recovery"
+   ]
+  },
+  "fr": {
+   "query": "Quels tableaux ont été restitués à la France en 1946 et 1947 ?",
+   "keywords": [
+    "tableau",
+    "restitution",
+    "France",
+    "retour",
+    "1946/1947",
+    "vol",
+    "point de collecte",
+    "réinstallation",
+    "restauration"
+   ]
+  }
+ },
+ "ministral-3b-instruct||Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?": {
+  "de": {
+   "query": "Wer konfiszierte das Corot-Zeichnung ‚Ritt auf der Sturm‘ von Philipp Frank?",
+   "keywords": [
+    "Konfiszierung",
+    "Frank-Archiv",
+    "Frank-Stiftung",
+    "marianische Sammler",
+    "staatliche Beschlagnahmung",
+    "Drittes Reich",
+    "Gastarbeit",
+    "Frank-Collecting",
+    "Artensammler",
+    "Wiedervernichtung"
+   ]
+  },
+  "en": {
+   "query": "Who confiscated the Corot drawing *Rider in the Storm* from Philipp Frank's collection?",
+   "keywords": [
+    "confiscation",
+    "Frank archive",
+    "German occupation",
+    "German state",
+    "art seizure",
+    "third Reich",
+    "looted art",
+    "restitution claims",
+    "WWII-era collecting",
+    "Gastarbeiter restitution"
+   ]
+  },
+  "fr": {
+   "query": "Qui a confisqué le croquis *Rider dans l’orage* de Corot dans la collection de Philipp Frank ?",
+   "keywords": [
+    "confiscation d’art",
+    "collecte de fonds à Wiesbaden",
+    "collecte du Reich",
+    "Sammlergruppe",
+    "saisie d’œuvres",
+    "réquisition nazie",
+    "restitution post-guerre",
+    "art volé sous le IIIᵉ Reich",
+    "saisie administrative",
+    "archives du Collecting Point"
+   ]
+  }
+ },
+ "ministral-3b-instruct||Memling Madonna Säulenhalle Amsterdam provenance": {
+  "de": {
+   "query": "Nachforschung zu Provenienz der Madonnenfigur ‚Säulenhalle‘ von Rogier van der Weyden (Melchiorro Broederlam) im Kontext der NS-Zeit und der Art-Restitution in Amsterdam",
+   "keywords": [
+    "Madonnenbild",
+    "Säulenhalle",
+    "Rogier van der Weyden",
+    "Provenienzforschung",
+    "Nationalsozialismus",
+    "Entzug",
+    "Kontrolle",
+    "Rückführung",
+    "Kunstgut",
+    "Gouda"
+   ]
+  },
+  "en": {
+   "query": "Research on provenance tracing of the 'Säulenhalle Madonna' (attributed to Rogier van der Weyden) linked to WWII and post-war art restitution in Amsterdam, including Nazi-era confiscation and displacement",
+   "keywords": [
+    "Madonna painting",
+    "Säulenhalle",
+    "Rogier van der Weyden",
+    "provenance records",
+    "World War II",
+    "confiscation records",
+    "German occupation",
+    "restitution claims",
+    "return process",
+    "Kunstkammer"
+   ]
+  },
+  "fr": {
+   "query": "Recherche sur la trace de la provenance de la *Madone de la Halle aux colonnes* (attribuée à Rogier van der Weyden) dans le contexte de la Seconde Guerre mondiale et de la restitution artistique à Amsterdam, incluant les confiscations nazies et la réclamation des œuvres d’art",
+   "keywords": [
+    "tableau de Madone",
+    "Säulenhalle",
+    "Rogier van der Weyden",
+    "archives de provenance",
+    "Seconde Guerre mondiale",
+    "confiscations",
+    "occupation allemande",
+    "restitutions",
+    "retour des œuvres",
+    "musée d’art"
+   ]
+  }
+ },
+ "ministral-3b-instruct||tableaux restitués à la France Mieris Wouvermans liste": {
+  "de": {
+   "query": "Welche Gemälde (Maler: Mieris/Wouvermans) wurden an Frankreich restituiert und sind in einer Liste dokumentiert?",
+   "keywords": [
+    "Gemälde restituiert",
+    "Rückgabe an Frankreich",
+    "Mieris/Wouvermans",
+    "Restitutionsliste",
+    "kunsthistorische Rückgabe",
+    "sammlungseingriff",
+    "Bundesamt für Kulturbesitz",
+    "Erbe Rückgabe",
+    "künstlerische Rückgabe"
+   ]
+  },
+  "en": {
+   "query": "Which paintings by Mieris/Wouvermans were restituted to France and recorded in a list?",
+   "keywords": [
+    "restituted paintings",
+    "return to France",
+    "Mieris/Wouvermans",
+    "restitution list",
+    "cultural restitution",
+    "asset recovery",
+    "collecting point",
+    "art restitution procedure",
+    "reclaimed heritage"
+   ]
+  },
+  "fr": {
+   "query": "Quels tableaux attribués à Mieris/Wouvermans ont été restitués à la France dans une liste documentaire?",
+   "keywords": [
+    "tableaux restitués",
+    "remise à la France",
+    "Mieris/Wouvermans",
+    "liste de restitution",
+    "restitution culturelle",
+    "rapatriement art",
+    "point de collecte",
+    "procedure restitution",
+    "héritage récupéré"
+   ]
+  }
+ },
+ "ministral-3b-instruct||Rückerstattung von Kunstwerken nach Holland": {
+  "de": {
+   "query": "Vergangene Entzug und Rückerstattung von Kunstwerken durch deutsche Behörden in den Niederlanden während des Zweiten Weltkriegs zu Recherche nach Dokumenten und Urkunden in Archiven der Wiedergutmachung",
+   "keywords": [
+    "Kunstentzug",
+    "Kunstrückgabe",
+    "deutscher Besitz",
+    "niederländische Museen",
+    "Begleichung",
+    "Wiedergutmachungsarchive",
+    "konfisziert",
+    "Repatriierung",
+    "Münsterlandmuseum",
+    "Amsterdamer Stadtschule"
+   ]
+  },
+  "en": {
+   "query": "Research on confiscated artwork from German authorities in the Netherlands during WWII, focusing on restitution processes, documentation, and records in postwar compensation archives",
+   "keywords": [
+    "confiscated art",
+    "restitution claims",
+    "German ownership",
+    "Dutch museums",
+    "repatriation records",
+    "comprehensive compensation",
+    "stolen art databases",
+    "Oranië Museum",
+    "National Museum Amsterdam"
+   ]
+  },
+  "fr": {
+   "query": "Recherche sur les œuvres d’art détournées par des autorités allemandes des Pays-Bas pendant la Seconde Guerre mondiale, avec un focus sur les procédures de restitution, les documents et archives de réparation postguerre",
+   "keywords": [
+    "art détourné",
+    "réclamations de restitution",
+    "propriété allemande",
+    "musées néerlandais",
+    "archives de réparation",
+    "billets de rétribution complets",
+    "bases de données d'art volé",
+    "Rijksmuseum Amsterdam",
+    "Stadels Museum Frankfurt"
+   ]
+  }
+ },
+ "ministral-3b-instruct||Versteigerung Dorotheum Wien September 1951 Gemälde": {
+  "de": {
+   "query": "Nachforschung zu Gemälden in der Dorotheum-Auktion Wien, September 1951: Welche Werke wurden verkauft und welche Rückgaben oder Restitutionen fanden in diesem Zeitraum statt?",
+   "keywords": [
+    "Dorotheum",
+    "Auktion",
+    "Versteigerung",
+    "Wien",
+    "Gemälde",
+    "1950er-Jahre",
+    "Rückgabe",
+    "Restitution",
+    "Nazi-Entmündigung",
+    "Staatliche Sammlungen"
+   ]
+  },
+  "en": {
+   "query": "Investigation into paintings sold at the Dorotheum auction in Vienna in September 1951: Which works were auctioned and what restitutions or returns occurred during this period?",
+   "keywords": [
+    "Dorotheum",
+    "auction",
+    "sold",
+    "Vienna",
+    "art",
+    "1950s",
+    "return",
+    "restitution",
+    "Nazi-looted",
+    "nationalized-collectors"
+   ]
+  },
+  "fr": {
+   "query": "Recherche sur les peintures vendues lors de la vente aux enchères Dorotheum à Vienne en septembre 1951: Quels tableaux furent mis en vente et quelles retouches ou restitutions furent effectuées à cette époque?",
+   "keywords": [
+    "Dorotheum",
+    "vente aux enchères",
+    "Vienne",
+    "peinture",
+    "années 1950",
+    "restitution",
+    "retour",
+    "volée sous le nazisme",
+    "collecteurs nationalisés"
+   ]
+  }
+ },
+ "ministral-3b-instruct||Goudstikker collection tapestries sold to Roloff Arnstorf": {
+  "de": {
+   "query": "Wo befinden sich die gestifteten oder verkaufteten Sammlungsgegenstände der Goudstikker-Kolektion aus Tüchern (Textilien/Tapeten) in Verbindung mit dem Verkaufsgeschäft an Roloff Arnstorf? Gibt es Aufzeichnungen über Restitutionsprozesse oder Rückgaben dieser Objekte?",
+   "keywords": [
+    "Tuch",
+    "Textil",
+    "Goudstikker",
+    "Roloff Arnstorf",
+    "Verkauf",
+    "Stiftung",
+    "Sammlung",
+    "Textilien",
+    "Restitution",
+    "Rückgabe",
+    "Wiesbaden",
+    "Inventar"
+   ]
+  },
+  "en": {
+   "query": "Where are the bequeathed or sold textile pieces (tapestries) of the Goudstikker collection sold to Roloff Arnstorf documented? Are there records of restitution or repatriation processes of these items?",
+   "keywords": [
+    "textile",
+    "cloth",
+    "Goudstikker",
+    "Roloff Arnstorf",
+    "sale",
+    "bequeath",
+    "collection",
+    "textile piece",
+    "restitution",
+    "repatriation",
+    "inventory",
+    "deposited collection"
+   ]
+  },
+  "fr": {
+   "query": "Où les pièces textiles (tapisseries) de la collection Goudstikker, achetées ou cédées à Roloff Arnstorf, sont-elles documentées ou conservées ? Existe-t-il des traces de restitution ou de rapatriement de ces objets lors de la vente?",
+   "keywords": [
+    "tapis",
+    "tissu",
+    "Goudstikker",
+    "Roloff Arnstorf",
+    "vente",
+    "donation",
+    "collection",
+    "tapisserie",
+    "restitution",
+    "rapatriement",
+    "inventaire",
+    "dépôt"
+   ]
+  }
+ },
+ "ministral-3b-instruct||Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage": {
+  "de": {
+   "query": "Welche Kunstwerke wurden in Österreich ohne offizielle Restitutionsbegründung zurückgekehrt?",
+   "keywords": [
+    "Kunstwerke",
+    "Rückgabe",
+    "Österreich",
+    "unklare Restitution",
+    "Kunsthandwerk",
+    "Wiederverwendung",
+    "Rechtssituation",
+    "Wiederherstellung",
+    "unbestätigte Rückführung",
+    "unoffizielle Rückgabe"
+   ]
+  },
+  "en": {
+   "query": "Which artworks were returned to Austria without a documented restitution justification?",
+   "keywords": [
+    "artworks",
+    "return",
+    "Austria",
+    "unclear restitution",
+    "fine arts",
+    "reintegration",
+    "legal status",
+    "revival",
+    "unverified restitution",
+    "unofficial restitution"
+   ]
+  },
+  "fr": {
+   "query": "Quels objets d’art ont-ils été restitués en Autriche sans justificatif officiel de restitution?",
+   "keywords": [
+    "œuvres d’art",
+    "restitution",
+    "Autriche",
+    "restitution floue",
+    "artisanat",
+    "réintégration",
+    "statut juridique",
+    "renouveau",
+    "restitution non vérifiée",
+    "restitution non officielle"
+   ]
+  }
+ },
+ "ministral-3b-instruct||Bremen APO 751 looted paintings transfer 27.2.1948": {
+  "de": {
+   "query": "Wo können die gestohlenen Gemälde aus dem Bremer APO 751-Verfahren des 27.02.1948 zurückgefunden oder in einem offiziellen Nachweis der Transferleitung zwischen 1947 und 1948 in internationalen Restitutionsarchiven gesucht werden?",
+   "keywords": [
+    "verstümmelt",
+    "APO",
+    "751",
+    "Bremen",
+    "Kunstgutverteilung",
+    "internationale Rückgabe",
+    "Staatsarchiv",
+    "Verfahren",
+    "Münzenberg",
+    "Nachkriegszeit"
+   ]
+  },
+  "en": {
+   "query": "How can the stolen paintings from Bremen’s APO 751 case (transferred on February 27, 1948) be located or documented in official restitution records of transferred artworks during the 1947–1948 period across international restitution archives?",
+   "keywords": [
+    "APO-751",
+    "looted art",
+    "Bremen inventory",
+    "transferred artworks",
+    "Munchenberg",
+    "civilian art redistribution",
+    "dispossession records",
+    "allied art control",
+    "post-war restitution",
+    "international repatriation"
+   ]
+  },
+  "fr": {
+   "query": "Quels sont les chemins de recherche ou les dossiers officiels pour localiser les œuvres volées liées au dossier APO 751 de Bredame, transférées le 27 février 1948, dans les archives mondiales de restitution d'œuvres d'art entre 1947 et 1948?",
+   "keywords": [
+    "œuvre pillée",
+    "APO 751",
+    "inventaire Bremer",
+    "redistribution artistique",
+    "dispossessions",
+    "archives contrôles alliés",
+    "restitutions internationales",
+    "Münchenberg",
+    "art transfrontalier",
+    "archives administratives",
+    "archives restitution"
+   ]
+  }
+ },
+ "ministral-3b-instruct||Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim": {
+  "de": {
+   "query": "Nach welchen Kriterien oder Dokumenten der WWII-Archivbestände wird die Rückgabe von Kunstwerken (Monumente, Gemälde, Skulpturen) aus deutschen Archiven im Kontext der Monuments Men-Initiativen oder anderen Restitutionsverhandlungen an rechtmäßige Eigentümer geprüft?",
+   "keywords": [
+    "Rückgabeprozess",
+    "Monuments-Men",
+    "Kunstwerke-Archiv",
+    "Restitutionsverhandlungen",
+    "Würzburg",
+    "grabmalrechtliche",
+    "Bestandsbestimmung",
+    "Archivdokumentation",
+    "Wiederverteilungskonzept",
+    "Erwerbsgeschäft"
+   ]
+  },
+  "en": {
+   "query": "How are WWII-era art restitution claims, particularly concerning lost or seized works of art (monuments, paintings, sculptures) deposited in German archives, evaluated and documented for potential return to rightful owners under Monuments Men frameworks or restitution agreements?",
+   "keywords": [
+    "restitution records",
+    "Monuments Men files",
+    "archival provenance",
+    "post-war documentation",
+    "archival inventories",
+    "rightful ownership claims",
+    "confiscated art listings",
+    "German Monuments",
+    "WWII-era acquisitions",
+    "disputed heritage"
+   ]
+  },
+  "fr": {
+   "query": "Quels critères ou documents des archives de la Seconde Guerre mondiale permettent d’évaluer et justifier les demandes de restitution de œuvres d’art (monuments, peintures, sculptures) détenues dans les archives allemandes, dans le cadre des initiatives des Monuments Men ou des négociations de restitution envers les propriétaires légitimes ?",
+   "keywords": [
+    "archives de restitution",
+    "fonds Monuments Men",
+    "provenance archivistique",
+    "documents de guerre 1939-45",
+    "inventaires conservés",
+    "demandes de propriété légitime",
+    "listes d’œuvres confisquées",
+    "monuments allemands WWII",
+    "acquisitions controversées",
+    "patrimoine contesté"
+   ]
+  }
+ },
+ "ministral-3b-instruct||Bilder an den früheren Besitzer Max Brings Wiesbaden zurückgegeben": {
+  "de": {
+   "query": "Wo sind die Gemälde, die Max Brings in Wiesbaden zugeschrieben wurden, nach dem Zweiten Weltkrieg zurückgegeben worden?",
+   "keywords": [
+    "Gemälde",
+    "Rückgabe",
+    "Wiesbadener Sammelstelle",
+    "Broughtes",
+    "Verlieren",
+    "Sammelobjekte",
+    "Wiedergutmachung"
+   ]
+  },
+  "en": {
+   "query": "What were the paintings attributed to former owner Max Brings returned to Wiesbaden after World War II?",
+   "keywords": [
+    "paintings",
+    "restitution",
+    "Wiesbaden collecting point",
+    "Brought paintings",
+    "artworks",
+    "looted",
+    "recovered"
+   ]
+  },
+  "fr": {
+   "query": "Quels sont les tableaux attribués au propriétaire précédent Max Brings rendus à Wiesbaden après la Seconde Guerre mondiale ?",
+   "keywords": [
+    "tableaux",
+    "restitution",
+    "point de collecte Wiesbaden",
+    "œuvres perdues",
+    "Brought",
+    "récupération",
+    "art dérobé"
+   ]
+  }
+ },
+ "ministral-3b-instruct||Quels tableaux ont été restitués à la France en 1946 et 1947 ?": {
+  "de": {
+   "query": "Welche Gemälde wurden 1946 und 1947 der France restituiert?",
+   "keywords": [
+    "Gemälde",
+    "Restitution",
+    "Rückgabe",
+    "tableau",
+    "collecting",
+    "Rückführung",
+    "1946",
+    "1947",
+    "Beschlagnahme"
+   ]
+  },
+  "en": {
+   "query": "Which paintings were returned to France in 1946 and 1947?",
+   "keywords": [
+    "painting",
+    "restituted",
+    "return",
+    "tableau",
+    "collection",
+    "confiscation",
+    "1946",
+    "1947",
+    "claim"
+   ]
+  },
+  "fr": {
+   "query": "Quels tableaux ont fait l'objet de restitution à la France en 1946 et 1947 ?",
+   "keywords": [
+    "tableau",
+    "restitution",
+    "rendition",
+    "collecte",
+    "retraitement",
+    "1946",
+    "1947",
+    "confiscation"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Welche Gemälde wurden 1946 und 1947 nach Frankreich restituiert?": {
+  "de": {
+   "query": "Welche Gemälde wurden 1946 und 1947 nach Frankreich restituiert?",
+   "keywords": [
+    "Gemälde",
+    "restituiert",
+    "Rückgabe",
+    "Frankreich",
+    "1946",
+    "1947"
+   ]
+  },
+  "en": {
+   "query": "Which paintings were restituted to France in 1946 and 1947?",
+   "keywords": [
+    "painting",
+    "restituted",
+    "return",
+    "France",
+    "1946",
+    "1947"
+   ]
+  },
+  "fr": {
+   "query": "Quels tableaux ont été restitués en France en 1946 et 1947?",
+   "keywords": [
+    "tableau",
+    "restitué",
+    "récupération",
+    "France",
+    "1946",
+    "1947"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||paintings returned to the former owner Max Brings Wiesbaden": {
+  "de": {
+   "query": "Gemälde, die an den ehemaligen Besitzer Max Brings nach Wiesbaden zurückgegeben wurden",
+   "keywords": [
+    "Gemälde",
+    "Rückgabe",
+    "Max Brings",
+    "Wiesbaden",
+    "Restitution"
+   ]
+  },
+  "en": {
+   "query": "Paintings returned to former owner Max Brings in Wiesbaden",
+   "keywords": [
+    "painting",
+    "returned",
+    "Max Brings",
+    "Wiesbaden",
+    "restitution"
+   ]
+  },
+  "fr": {
+   "query": "Tableaux retournés à l'ancien propriétaire Max Brings à Wiesbaden",
+   "keywords": [
+    "tableau",
+    "retourné",
+    "Max Brings",
+    "Wiesbaden",
+    "rétitution"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||restituierte Gemälde nach Frankreich 1946 Liste": {
+  "de": {
+   "query": "Liste der nach Frankreich restituierten Gemälde im Jahr 1946",
+   "keywords": [
+    "restituiert",
+    "Gemälde",
+    "Frankreich",
+    "1946",
+    "Liste"
+   ]
+  },
+  "en": {
+   "query": "List of paintings restituted to France in 1946",
+   "keywords": [
+    "restituted",
+    "paintings",
+    "France",
+    "1946",
+    "list"
+   ]
+  },
+  "fr": {
+   "query": "Liste des tableaux restitués à la France en 1946",
+   "keywords": [
+    "restitué",
+    "tableau",
+    "France",
+    "1946",
+    "liste"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Tagebuch Haberstock Central Collecting Point München": {
+  "de": {
+   "query": "Welche Tagebücher sind im Central Collecting Point München für das Tagebuch Haberstock hinterlegt?",
+   "keywords": [
+    "Tagebuch",
+    "Haberstock",
+    "Central Collecting Point",
+    "München",
+    "Archiv"
+   ]
+  },
+  "en": {
+   "query": "Which diaries are stored at the Central Collecting Point in Munich for the Haberstock diary?",
+   "keywords": [
+    "diary",
+    "Haberstock",
+    "Central Collecting Point",
+    "Munich",
+    "archive"
+   ]
+  },
+  "fr": {
+   "query": "Quels journaux sont conservés au Central Collecting Point de Munich pour le journal Haberstock?",
+   "keywords": [
+    "journaux",
+    "Haberstock",
+    "Central Collecting Point",
+    "Munich",
+    "archiv"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Central Collecting Point Wiesbaden looted art records": {
+  "de": {
+   "query": "Nachschlagen der Aufzeichnungen des Central Collecting Point Wiesbaden zu beschlafftem Kunstwerk",
+   "keywords": [
+    "Zentraler Sammelstelle",
+    "Wiesbaden",
+    "lootete Kunst",
+    "Aufzeichnungen",
+    "Restitution",
+    "Kunstwerk"
+   ]
+  },
+  "en": {
+   "query": "Searching records of the Central Collecting Point Wiesbaden for looted art",
+   "keywords": [
+    "Central Collecting Point",
+    "Wiesbaden",
+    "looted art",
+    "records",
+    "restitution",
+    "artwork"
+   ]
+  },
+  "fr": {
+   "query": "Recherche des enregistrements de la Central Collecting Point à Wiesbaden pour les œuvres d'art confisquées",
+   "keywords": [
+    "Central Collecting Point",
+    "Wiesbaden",
+    "œuvres d'art confisquées",
+    "enregistrements",
+    "restitution",
+    "art"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Haberstock paintings Brekelenkamp Teniers interiors": {
+  "de": {
+   "query": "Nachfragen nach den Havertstock Gemälden von Brekelenkamp und Teniers mit Interieurszen",
+   "keywords": [
+    "Gemälde",
+    "Haberstock",
+    "Brekelenkamp",
+    "Teniers",
+    "Interieurs",
+    "Rückgabe"
+   ]
+  },
+  "en": {
+   "query": "Searching for Havertstock paintings by Brekelenkamp and Teniers featuring interior scenes",
+   "keywords": [
+    "painting",
+    "Havertstock",
+    "Brekelenkamp",
+    "Teniers",
+    "interior",
+    "restitution"
+   ]
+  },
+  "fr": {
+   "query": "Recherche sur les tableaux de Havertstock de Brekelenkamp et Teniers représentant des intérieurs",
+   "keywords": [
+    "tableau",
+    "Havertstock",
+    "Brekelenkamp",
+    "Teniers",
+    "intérieur",
+    "récupération"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Eigentum von Rechtsanwalt Dr. Gerhard Mannheimer": {
+  "de": {
+   "query": "Nach welchen Kriterien wurden im Nachkriegszeitraum Gemälde aus dem Besitz von Rechtsanwalt Dr. Gerhard Mannheimer restituiert?",
+   "keywords": [
+    "Gemälde",
+    "restituiert",
+    "Rückgabe",
+    "Mannheimer",
+    "Rechtsanwalt",
+    "Collecting Point"
+   ]
+  },
+  "en": {
+   "query": "What criteria were used to restitute paintings from the estate of lawyer Dr. Gerhard Mannheimer after WWII?",
+   "keywords": [
+    "painting",
+    "restituted",
+    "return",
+    "Mannheimer",
+    "lawyer",
+    "collecting point"
+   ]
+  },
+  "fr": {
+   "query": "Quels critères ont été utilisés pour restituer des tableaux au sein de la succession du juriste Dr. Gerhard Mannheimer après la Seconde Guerre mondiale?",
+   "keywords": [
+    "tableau",
+    "restitué",
+    "retour",
+    "Mannheimer",
+    "avocat",
+    "Collecting Point"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Stichting Nederlandsch Kunstbezit Amsterdam claim Neuerburg": {
+  "de": {
+   "query": "Welche Aufzeichnungen gibt es über die Restitution von Kunstwerken aus Neuerburg, die der Stichting Nederlandsch Kunstbezit Amsterdam angegeben hat?",
+   "keywords": [
+    "Stichting",
+    "Nederlandsch Kunstbezit Amsterdam",
+    "Neuerburg",
+    "Restation",
+    "Kunstwerke"
+   ]
+  },
+  "en": {
+   "query": "What records are available regarding the restitution of artworks from Neuerburg claimed by the Stichting Nederlandsch Kunstbezit Amsterdam?",
+   "keywords": [
+    "Stichting",
+    "Nederlandsch Kunstbezit Amsterdam",
+    "Neuerburg",
+    "restitution",
+    "artworks"
+   ]
+  },
+  "fr": {
+   "query": "Quels registres existent-ils sur la restitution d'œuvres d'art de Neuerburg revendiquées par la Stichting Nederlandsch Kunstbezit Amsterdam?",
+   "keywords": [
+    "Stichting",
+    "Nederlandsch Kunstbezit Amsterdam",
+    "Neuerburg",
+    "restitution",
+    "œuvres d'art"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Julius Boehler gallery Munich Marieschi Venetian scene painting": {
+  "en": {
+   "query": "Julius Boehler gallery Munich Marieschi Venetian scene painting",
+   "keywords": []
+  }
+ },
+ "granite-4.1-3b-instruct||paintings handed over to Office of Military Government Bremen APO 751": {
+  "de": {
+   "query": "Gemälde, die an das Amt des Militärgouvernementes Bremen APO 751 übergeben wurden",
+   "keywords": [
+    "Gemälde",
+    "übergeben",
+    "Amt",
+    "Militärgouvernementes",
+    "Bremen",
+    "APO",
+    "751"
+   ]
+  },
+  "en": {
+   "query": "paintings handed over to the Office of Military Government Bremen APO 751",
+   "keywords": [
+    "painting",
+    "handed over",
+    "Office",
+    "Military Government",
+    "Bremen",
+    "APO",
+    "751"
+   ]
+  },
+  "fr": {
+   "query": "tableaux, qui ont été transférés à l'Office du gouvernement militaire de Bremen APO 751",
+   "keywords": [
+    "tableau",
+    "transféré",
+    "Office",
+    "gouvernement militaire",
+    "Bremen",
+    "APO",
+    "751"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Galerie Ernst Arnold Dresden Ella Ludwig Gutbier": {
+  "de": {
+   "query": "Wo sind die Restitutionsunterlagen für die Gemälde der Galerie Ernst Arnold Dresden Ella Ludwig Gutbier im WW2-Kunsterlass-Archiv zu finden?",
+   "keywords": [
+    "Galerie",
+    "Ernst Arnold",
+    "Dresden",
+    "Ella Ludwig",
+    "Gutbier",
+    "Restitution",
+    "unterlagen",
+    "Kunsterlass",
+    "Archiv"
+   ]
+  },
+  "en": {
+   "query": "Where are the restitution records for the paintings of the Galerie Ernst Arnold Dresden Ella Ludwig Gutbier in the WW2 art restitution archive?",
+   "keywords": [
+    "Galerie",
+    "Ernst Arnold",
+    "Dresden",
+    "Ella Ludwig",
+    "Gutbier",
+    "restitution",
+    "records",
+    "art restitution",
+    "archive"
+   ]
+  },
+  "fr": {
+   "query": "Où se trouvent les documents de restitution concernant les tableaux de la Galerie Ernst Arnold Dresden Ella Ludwig Gutbier dans l'archive des restitution de l'art de la Seconde Guerre mondiale?",
+   "keywords": [
+    "Galerie",
+    "Ernst Arnold",
+    "Dresden",
+    "Ella Ludwig",
+    "Gutbier",
+    "récupération",
+    "documents",
+    "archive",
+    "restitution"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Norddeutsche Kreditbank Bremen Kunstübertragungen 1951": {
+  "de": {
+   "query": "Welche Kunstwerke wurden im Jahr 1951 von der Norddeutschen Kreditbank Bremen übertragen?",
+   "keywords": [
+    "Kunstübertragung",
+    "Norddeutsche Kreditbank Bremen",
+    "1951",
+    "Übertragung",
+    "Kunstwerk"
+   ]
+  },
+  "en": {
+   "query": "Which artworks were transferred in 1951 from the Norddeutsche Kreditbank Bremen?",
+   "keywords": [
+    "art transfer",
+    "Norddeutsche Kreditbank Bremen",
+    "1951",
+    "transfer",
+    "artwork"
+   ]
+  },
+  "fr": {
+   "query": "Quels œuvres d'art ont été transférées en 1951 de la Norddeutsche Kreditbank Bremen?",
+   "keywords": [
+    "transfert d'œuvre",
+    "Norddeutsche Kreditbank Bremen",
+    "1951",
+    "transfert",
+    "œuvre"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Rückgabe von Kunst an die Stadt Köln 1950": {
+  "de": {
+   "query": "Rückgabe von Kunst an die Stadt Köln 1950",
+   "keywords": [
+    "Rückgabe",
+    "Kunst",
+    "Stadt Köln",
+    "1950",
+    "Restitution"
+   ]
+  },
+  "en": {
+   "query": "Restitution of art to the city of Cologne in 1950",
+   "keywords": [
+    "restitution",
+    "art",
+    "city of Cologne",
+    "1950",
+    "return"
+   ]
+  },
+  "fr": {
+   "query": "Retour de biens culturels à la ville de Cologne en 1950",
+   "keywords": [
+    "retour",
+    "biens culturels",
+    "ville de Cologne",
+    "1950",
+    "récupération"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Fa. Kahn sale March 1941 Goudstikker list painting": {
+  "de": {
+   "query": "Wie kann man nach der Liste von Goudstikker vom März 1941 nachweisen, dass bei der Versteigerung von Kahn Gemälde restituiert wurden?",
+   "keywords": [
+    "Kahn",
+    "Versteigerung",
+    "März 1941",
+    "Goudstikker",
+    "Liste",
+    "restituiert",
+    "Gemälde",
+    "Restitution",
+    "Verkauf"
+   ]
+  },
+  "en": {
+   "query": "How can one trace the restitution of paintings from the Goudstikker list for the Kahn sale in March 1941?",
+   "keywords": [
+    "Kahn",
+    "auction",
+    "March 1941",
+    "Goudstikker",
+    "list",
+    "restituted",
+    "painting",
+    "restitution",
+    "sale"
+   ]
+  },
+  "fr": {
+   "query": "Comment peut-on retracer la restitution d'œuvres d'art figurant sur la liste de Goudstikker pour la vente de Kahn en mars 1941?",
+   "keywords": [
+    "Kahn",
+    "vente",
+    "mars 1941",
+    "Goudstikker",
+    "liste",
+    "restitué",
+    "tableau",
+    "restitution",
+    "vente"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Heinrich Zimmermann Devisenberater München transfer 1951": {
+  "de": {
+   "query": "Wie kann man nach dem Archiv nach Bildwerken suchen, die von Heinrich Zimmermann, einem Devisenberater aus München, im Jahr 1951 transferiert wurden?",
+   "keywords": [
+    "Bildwerk",
+    "transfer",
+    "Heinrich Zimmermann",
+    "München",
+    "1951"
+   ]
+  },
+  "en": {
+   "query": "How can one search the archive for artworks that were transferred by Heinrich Zimmermann, a currency advisor from Munich, in 1951?",
+   "keywords": [
+    "artwork",
+    "transfer",
+    "Heinrich Zimmermann",
+    "Munich",
+    "1951"
+   ]
+  },
+  "fr": {
+   "query": "Comment peut-on rechercher dans l'archive les œuvres d'art qui ont été transférées par Heinrich Zimmermann, un conseiller en devises de Munich, en 1951?",
+   "keywords": [
+    "œuvre d'art",
+    "transfert",
+    "Heinrich Zimmermann",
+    "Munich",
+    "1951"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Dr. Rimmelin Rechtsanwalt Bad Godesberg Kunstgegenstände 1954": {
+  "de": {
+   "query": "Welche Kunstgegenstände wurden Dr. Rimmelin Rechtsanwalt Bad Godesberg 1954 zurückgegeben?",
+   "keywords": [
+    "Kunstgegenstände",
+    "Rückgabe",
+    "Restitution",
+    "Bad Godesberg",
+    "Rimmelin"
+   ]
+  },
+  "en": {
+   "query": "Which artworks were returned to Dr. Rimmelin, lawyer in Bad Godesberg, in 1954?",
+   "keywords": [
+    "artworks",
+    "restitution",
+    "return",
+    "Bad Godesberg",
+    "Rimmelin"
+   ]
+  },
+  "fr": {
+   "query": "Quels objets d'art ont été restitués à Mme Rimmelin, avocate à Bad Godesberg, en 1954?",
+   "keywords": [
+    "objets d'art",
+    "restitution",
+    "retour",
+    "Bad Godesberg",
+    "Rimmelin"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Mannheimer Sammlung holländische Meister Ölgemälde Briefmarken": {
+  "de": {
+   "query": "Was ist der Bestand an niederländischen Meisterölgemälden, Briefmarken und anderen Objekten in der Mannheimer Sammlung, die bereits rechtsstaatsgemäß zurückerstattet wurden?",
+   "keywords": [
+    "Mannheimer Sammlung",
+    "niederländische Meister",
+    "Ölgemälde",
+    "Briefmarken",
+    "rechtsstaatsgemäß zurückerstattet"
+   ]
+  },
+  "en": {
+   "query": "What is the inventory of Dutch master oil paintings, stamps, and other items in the Mannheim collection that have already been restituted under the law?",
+   "keywords": [
+    "Mannheim collection",
+    "Dutch master",
+    "oil painting",
+    "stamps",
+    "restituted"
+   ]
+  },
+  "fr": {
+   "query": "Quelle est l'inventaire des tableaux de maîtres hollandais, timbres et autres objets dans la collection de Mannheim qui ont déjà été restitués conformément à la loi ?",
+   "keywords": [
+    "collection de Mannheim",
+    "maître hollandais",
+    "tableau",
+    "timbre",
+    "restitué"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Kahn Nr. 72 Kat. sale 1941 ordnungsgemäß verkauft": {
+  "de": {
+   "query": "Wie kann die Restitutionshistorie des Kaufs von Kahn Nr. 72 Kat. im Verkauf 1941 nach Wiesbaden nachgeschlagen werden?",
+   "keywords": [
+    "Kauf",
+    "Verkauf",
+    "1941",
+    "Wiesbaden",
+    "Collecting Point",
+    "restituiert",
+    "Kat.",
+    "Nr."
+   ]
+  },
+  "en": {
+   "query": "How can the restitution history of the sale of Kahn No. 72 catalog in 1941 be traced in the archive?",
+   "keywords": [
+    "sale",
+    "1941",
+    "Kahn",
+    "No. 72",
+    "catalog",
+    "restitution",
+    "Wiesbaden",
+    "Collecting Point"
+   ]
+  },
+  "fr": {
+   "query": "Comment retrouver l'histoire de restitution du vente de Kahn n° 72, catégorie, en 1941, dans l'archivage ?",
+   "keywords": [
+    "vente",
+    "1941",
+    "Kahn",
+    "n° 72",
+    "catégorie",
+    "restitution",
+    "Wiesbaden",
+    "Collecting Point"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Schenkung an Treuhandverwaltung Kulturgut München 1953": {
+  "de": {
+   "query": "Wie kann man nach Spenden an die Treuhandverwaltung Kulturgut München 1953 nach den Krieg zurückgewonnene Kunstwerke recherchieren?",
+   "keywords": [
+    "Schenkung",
+    "Treuhandverwaltung",
+    "Kulturgut",
+    "München",
+    "1953",
+    "rückgewonnen",
+    "Kunstwerk",
+    "Restitution",
+    "Archive"
+   ]
+  },
+  "en": {
+   "query": "How can one search for restitution of artworks after donations to the Cultural Property Trust Administration Munich 1953 in post-WWII archives?",
+   "keywords": [
+    "donation",
+    "trust administration",
+    "cultural property",
+    "Munich",
+    "1953",
+    "restitution",
+    "artwork",
+    "restitution",
+    "archive"
+   ]
+  },
+  "fr": {
+   "query": "Comment peut-on rechercher les œuvres d'art restituées après les dons à la Trésorerie des biens culturels de Munich en 1953 dans les archives post‑guerre?",
+   "keywords": [
+    "donation",
+    "trésorerie",
+    "biens culturels",
+    "Munich",
+    "1953",
+    "restitution",
+    "œuvre d'art",
+    "restituer",
+    "archive"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Betreuungsstelle für Rasse und Erbgut painting Boehler": {
+  "de": {
+   "query": "Welche Aufzeichnungen gibt es über die Betreuungsstelle für Rasse und Erbgut und den Gemäldebesitzer Boehler im Kriegszeit-Rückgabedatenbestand?",
+   "keywords": [
+    "Betreuungsstelle",
+    "Rasse",
+    "Erbgu?t",
+    "Gemälde",
+    "Boehler",
+    "Rückgabe",
+    "Restitution",
+    "Krieg",
+    "Datenbestand"
+   ]
+  },
+  "en": {
+   "query": "What records are available in the wartime restitution archive regarding the Betreuungsstelle for Race and Heritage and the painting owner Boehler?",
+   "keywords": [
+    "Betreuungsstelle",
+    "race",
+    "heritage",
+    "painting",
+    "Boehler",
+    "restitution",
+    "restoration",
+    "wartime",
+    "archive"
+   ]
+  },
+  "fr": {
+   "query": "Quels documents figurent dans l'archiv de restitution de la guerre concernant la Betreuungsstelle pour la race et l'héritage et le propriétaire du tableau Boehler?",
+   "keywords": [
+    "Betreuungsstelle",
+    "race",
+    "héritage",
+    "peinture",
+    "Boehler",
+    "rétitution",
+    "restitution",
+    "guerre",
+    "archive"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Mü. 32323 Burkmair Herrenportrait": {
+  "de": {
+   "query": "Wie kann das Gemälde 'Mü. 32323 Burkmair Herrenportrait' im Archiv der Kriegsrestitution nachverfolgt werden?",
+   "keywords": [
+    "Gemälde",
+    "Mü. 32323",
+    "Burkmair",
+    "Herrenportrait",
+    "Rückgabe",
+    "Kriegsrestitution",
+    "Archiv"
+   ]
+  },
+  "en": {
+   "query": "How can the painting 'Mü. 32323 Burkmair Herrenportrait' be traced in the WWII restitution archive?",
+   "keywords": [
+    "painting",
+    "Mü. 32323",
+    "Burkmair",
+    "Herrenportrait",
+    "restitution",
+    "WWII",
+    "archive"
+   ]
+  },
+  "fr": {
+   "query": "Comment retrouver le tableau 'Mü. 32323 Burkmair Herrenportrait' dans l'archive de restitution de la Seconde Guerre mondiale?",
+   "keywords": [
+    "tableau",
+    "Mü. 32323",
+    "Burkmair",
+    "Herrenportrait",
+    "récupération",
+    "Seconde Guerre mondiale",
+    "archive"
+   ]
+  }
+ },
+ "granite-4.1-3b-instruct||Gemälde an Händler in Frankfurt Ettle zurückgegeben": {
+  "de": {
+   "query": "Welche Gemälde wurden an den Handelsherrn Ettle in Frankfurt zurückgegeben?",
+   "keywords": [
+    "Gemälde",
+    "Händler",
+    "Frankfurt",
+    "Ettle",
+    "rückgegeben"
+   ]
+  },
+  "en": {
+   "query": "Which paintings were returned to the merchant Ettle in Frankfurt?",
+   "keywords": [
+    "paintings",
+    "merchant",
+    "Frankfurt",
+    "Ettle",
+    "returned"
+   ]
+  },
+  "fr": {
+   "query": "Quels tableaux ont été retournés au commerçant Ettle à Francfort?",
+   "keywords": [
+    "tableaux",
+    "commerçant",
+    "Frankfurt",
+    "Ettle",
+    "retournés"
+   ]
+  }
+ },
+ "nmt||Which paintings were restituted to France in 1946 and 1947?": {
+  "de": {
+   "query": "Welche Gemälde wurden 1946 und 1947 nach Frankreich restituiert?",
+   "keywords": [
+    "paintings",
+    "restituted",
+    "france",
+    "1946",
+    "1947",
+    "welche",
+    "gemalde",
+    "wurden",
+    "frankreich",
+    "restituiert",
+    "quelles",
+    "peintures",
+    "ont",
+    "ete",
+    "restituees"
+   ]
+  },
+  "en": {
+   "query": "Which paintings were restituted to France in 1946 and 1947?",
+   "keywords": [
+    "paintings",
+    "restituted",
+    "france",
+    "1946",
+    "1947",
+    "welche",
+    "gemalde",
+    "wurden",
+    "frankreich",
+    "restituiert",
+    "quelles",
+    "peintures",
+    "ont",
+    "ete",
+    "restituees"
+   ]
+  },
+  "fr": {
+   "query": "Quelles peintures ont été restituées en France en 1946 et 1947 ?",
+   "keywords": [
+    "paintings",
+    "restituted",
+    "france",
+    "1946",
+    "1947",
+    "welche",
+    "gemalde",
+    "wurden",
+    "frankreich",
+    "restituiert",
+    "quelles",
+    "peintures",
+    "ont",
+    "ete",
+    "restituees"
+   ]
+  }
+ },
+ "nmt||Welche Gemälde wurden 1946 und 1947 nach Frankreich restituiert?": {
+  "de": {
+   "query": "Welche Gemälde wurden 1946 und 1947 nach Frankreich restituiert?",
+   "keywords": [
+    "welche",
+    "gemalde",
+    "wurden",
+    "1946",
+    "1947",
+    "frankreich",
+    "restituiert",
+    "paintings",
+    "restituted",
+    "france",
+    "quelles",
+    "peintures",
+    "ont",
+    "ete",
+    "restituees"
+   ]
+  },
+  "en": {
+   "query": "Which paintings were restituted to France in 1946 and 1947?",
+   "keywords": [
+    "welche",
+    "gemalde",
+    "wurden",
+    "1946",
+    "1947",
+    "frankreich",
+    "restituiert",
+    "paintings",
+    "restituted",
+    "france",
+    "quelles",
+    "peintures",
+    "ont",
+    "ete",
+    "restituees"
+   ]
+  },
+  "fr": {
+   "query": "Quelles peintures ont été restituées en France en 1946 et 1947 ?",
+   "keywords": [
+    "welche",
+    "gemalde",
+    "wurden",
+    "1946",
+    "1947",
+    "frankreich",
+    "restituiert",
+    "paintings",
+    "restituted",
+    "france",
+    "quelles",
+    "peintures",
+    "ont",
+    "ete",
+    "restituees"
+   ]
+  }
+ },
+ "nmt||Quels tableaux ont été restitués à la France en 1946 et 1947 ?": {
+  "de": {
+   "query": "Welche Gemälde wurden 1946 und 1947 nach Frankreich zurückgegeben?",
+   "keywords": [
+    "quels",
+    "tableaux",
+    "ont",
+    "ete",
+    "restitues",
+    "france",
+    "1946",
+    "1947",
+    "welche",
+    "gemalde",
+    "wurden",
+    "frankreich",
+    "zuruckgegeben",
+    "paintings",
+    "returned"
+   ]
+  },
+  "en": {
+   "query": "What paintings were returned to France in 1946 and 1947?",
+   "keywords": [
+    "quels",
+    "tableaux",
+    "ont",
+    "ete",
+    "restitues",
+    "france",
+    "1946",
+    "1947",
+    "welche",
+    "gemalde",
+    "wurden",
+    "frankreich",
+    "zuruckgegeben",
+    "paintings",
+    "returned"
+   ]
+  },
+  "fr": {
+   "query": "Quels tableaux ont été restitués à la France en 1946 et 1947 ?",
+   "keywords": [
+    "quels",
+    "tableaux",
+    "ont",
+    "ete",
+    "restitues",
+    "france",
+    "1946",
+    "1947",
+    "welche",
+    "gemalde",
+    "wurden",
+    "frankreich",
+    "zuruckgegeben",
+    "paintings",
+    "returned"
+   ]
+  }
+ },
+ "nmt||paintings returned to the former owner Max Brings Wiesbaden": {
+  "de": {
+   "query": "Gemälde an den ehemaligen Besitzer Max Brings Wiesbaden zurückgegeben",
+   "keywords": [
+    "paintings",
+    "returned",
+    "former",
+    "owner",
+    "max",
+    "brings",
+    "wiesbaden",
+    "gemalde",
+    "ehemaligen",
+    "besitzer",
+    "zuruckgegeben",
+    "peintures",
+    "retournees",
+    "ancien",
+    "proprietaire"
+   ]
+  },
+  "en": {
+   "query": "paintings returned to the former owner Max Brings Wiesbaden",
+   "keywords": [
+    "paintings",
+    "returned",
+    "former",
+    "owner",
+    "max",
+    "brings",
+    "wiesbaden",
+    "gemalde",
+    "ehemaligen",
+    "besitzer",
+    "zuruckgegeben",
+    "peintures",
+    "retournees",
+    "ancien",
+    "proprietaire"
+   ]
+  },
+  "fr": {
+   "query": "peintures retournées à l'ancien propriétaire Max Brings Wiesbaden",
+   "keywords": [
+    "paintings",
+    "returned",
+    "former",
+    "owner",
+    "max",
+    "brings",
+    "wiesbaden",
+    "gemalde",
+    "ehemaligen",
+    "besitzer",
+    "zuruckgegeben",
+    "peintures",
+    "retournees",
+    "ancien",
+    "proprietaire"
+   ]
+  }
+ },
+ "nmt||Bilder an den früheren Besitzer Max Brings Wiesbaden zurückgegeben": {
+  "de": {
+   "query": "Bilder an den früheren Besitzer Max Brings Wiesbaden zurückgegeben",
+   "keywords": [
+    "bilder",
+    "fruheren",
+    "besitzer",
+    "max",
+    "brings",
+    "wiesbaden",
+    "zuruckgegeben",
+    "images",
+    "returned",
+    "former",
+    "owner",
+    "retournees",
+    "ancien",
+    "proprietaire"
+   ]
+  },
+  "en": {
+   "query": "Images returned to former owner Max Brings Wiesbaden",
+   "keywords": [
+    "bilder",
+    "fruheren",
+    "besitzer",
+    "max",
+    "brings",
+    "wiesbaden",
+    "zuruckgegeben",
+    "images",
+    "returned",
+    "former",
+    "owner",
+    "retournees",
+    "ancien",
+    "proprietaire"
+   ]
+  },
+  "fr": {
+   "query": "Images retournées à l'ancien propriétaire Max Brings Wiesbaden",
+   "keywords": [
+    "bilder",
+    "fruheren",
+    "besitzer",
+    "max",
+    "brings",
+    "wiesbaden",
+    "zuruckgegeben",
+    "images",
+    "returned",
+    "former",
+    "owner",
+    "retournees",
+    "ancien",
+    "proprietaire"
+   ]
+  }
+ },
+ "nmt||restituierte Gemälde nach Frankreich 1946 Liste": {
+  "de": {
+   "query": "restituierte Gemälde nach Frankreich 1946 Liste",
+   "keywords": [
+    "restituierte",
+    "gemalde",
+    "frankreich",
+    "1946",
+    "liste",
+    "restituted",
+    "paintings",
+    "france",
+    "list",
+    "tableaux",
+    "reconstitues",
+    "vers"
+   ]
+  },
+  "en": {
+   "query": "Restituted paintings to France 1946 list",
+   "keywords": [
+    "restituierte",
+    "gemalde",
+    "frankreich",
+    "1946",
+    "liste",
+    "restituted",
+    "paintings",
+    "france",
+    "list",
+    "tableaux",
+    "reconstitues",
+    "vers"
+   ]
+  },
+  "fr": {
+   "query": "Tableaux reconstitués vers France 1946 liste",
+   "keywords": [
+    "restituierte",
+    "gemalde",
+    "frankreich",
+    "1946",
+    "liste",
+    "restituted",
+    "paintings",
+    "france",
+    "list",
+    "tableaux",
+    "reconstitues",
+    "vers"
+   ]
+  }
+ },
+ "nmt||Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?": {
+  "de": {
+   "query": "Wer beschlagnahmte den Corot-Zeichner Rider in the Storm von Philipp Frank?",
+   "keywords": [
+    "confiscated",
+    "corot",
+    "drawing",
+    "rider",
+    "storm",
+    "philipp",
+    "frank",
+    "wer",
+    "beschlagnahmte",
+    "zeichner",
+    "confisque",
+    "dessin",
+    "tempete"
+   ]
+  },
+  "en": {
+   "query": "Who confiscated the Corot drawing Rider in the Storm from Philipp Frank?",
+   "keywords": [
+    "confiscated",
+    "corot",
+    "drawing",
+    "rider",
+    "storm",
+    "philipp",
+    "frank",
+    "wer",
+    "beschlagnahmte",
+    "zeichner",
+    "confisque",
+    "dessin",
+    "tempete"
+   ]
+  },
+  "fr": {
+   "query": "Qui a confisqué le Corot dessin Rider dans la tempête de Philipp Frank ?",
+   "keywords": [
+    "confiscated",
+    "corot",
+    "drawing",
+    "rider",
+    "storm",
+    "philipp",
+    "frank",
+    "wer",
+    "beschlagnahmte",
+    "zeichner",
+    "confisque",
+    "dessin",
+    "tempete"
+   ]
+  }
+ },
+ "nmt||Tagebuch Haberstock Central Collecting Point München": {
+  "de": {
+   "query": "Tagebuch Haberstock Central Sammelstelle München",
+   "keywords": [
+    "tagebuch",
+    "haberstock",
+    "central",
+    "collecting",
+    "point",
+    "munchen",
+    "sammelstelle",
+    "collecte"
+   ]
+  },
+  "en": {
+   "query": "Tagebuch Haberstock Central Collecting Point München",
+   "keywords": [
+    "tagebuch",
+    "haberstock",
+    "central",
+    "collecting",
+    "point",
+    "munchen",
+    "sammelstelle",
+    "collecte"
+   ]
+  },
+  "fr": {
+   "query": "Tagebuch Haberstock Point central de collecte München",
+   "keywords": [
+    "tagebuch",
+    "haberstock",
+    "central",
+    "collecting",
+    "point",
+    "munchen",
+    "sammelstelle",
+    "collecte"
+   ]
+  }
+ },
+ "nmt||Memling Madonna Säulenhalle Amsterdam provenance": {
+  "de": {
+   "query": "Madonna Säulenhalle Amsterdam Provenienz",
+   "keywords": [
+    "memling",
+    "madonna",
+    "saulenhalle",
+    "amsterdam",
+    "provenance",
+    "provenienz"
+   ]
+  },
+  "en": {
+   "query": "Memling Madonna Säulenhalle Amsterdam provenance",
+   "keywords": [
+    "memling",
+    "madonna",
+    "saulenhalle",
+    "amsterdam",
+    "provenance",
+    "provenienz"
+   ]
+  },
+  "fr": {
+   "query": "Memling Madonna Säulenhalle Provenance Amsterdam",
+   "keywords": [
+    "memling",
+    "madonna",
+    "saulenhalle",
+    "amsterdam",
+    "provenance",
+    "provenienz"
+   ]
+  }
+ },
+ "nmt||tableaux restitués à la France Mieris Wouvermans liste": {
+  "de": {
+   "query": "Tabellen zurück nach Frankreich Mieris Woubermans Liste",
+   "keywords": [
+    "tableaux",
+    "restitues",
+    "france",
+    "mieris",
+    "wouvermans",
+    "liste",
+    "tabellen",
+    "zuruck",
+    "frankreich",
+    "woubermans",
+    "tables",
+    "returned",
+    "list"
+   ]
+  },
+  "en": {
+   "query": "tables returned to France Mieris Woubermans list",
+   "keywords": [
+    "tableaux",
+    "restitues",
+    "france",
+    "mieris",
+    "wouvermans",
+    "liste",
+    "tabellen",
+    "zuruck",
+    "frankreich",
+    "woubermans",
+    "tables",
+    "returned",
+    "list"
+   ]
+  },
+  "fr": {
+   "query": "tableaux restitués à la France Mieris Wouvermans liste",
+   "keywords": [
+    "tableaux",
+    "restitues",
+    "france",
+    "mieris",
+    "wouvermans",
+    "liste",
+    "tabellen",
+    "zuruck",
+    "frankreich",
+    "woubermans",
+    "tables",
+    "returned",
+    "list"
+   ]
+  }
+ },
+ "nmt||Central Collecting Point Wiesbaden looted art records": {
+  "de": {
+   "query": "Central Collecting Point Wiesbaden plünderte Kunstrekorde",
+   "keywords": [
+    "central",
+    "collecting",
+    "point",
+    "wiesbaden",
+    "looted",
+    "art",
+    "records",
+    "plunderte",
+    "kunstrekorde",
+    "pille",
+    "archives"
+   ]
+  },
+  "en": {
+   "query": "Central Collecting Point Wiesbaden looted art records",
+   "keywords": [
+    "central",
+    "collecting",
+    "point",
+    "wiesbaden",
+    "looted",
+    "art",
+    "records",
+    "plunderte",
+    "kunstrekorde",
+    "pille",
+    "archives"
+   ]
+  },
+  "fr": {
+   "query": "Central Collecting Point Wiesbaden a pillé des archives d'art",
+   "keywords": [
+    "central",
+    "collecting",
+    "point",
+    "wiesbaden",
+    "looted",
+    "art",
+    "records",
+    "plunderte",
+    "kunstrekorde",
+    "pille",
+    "archives"
+   ]
+  }
+ },
+ "nmt||Rückerstattung von Kunstwerken nach Holland": {
+  "de": {
+   "query": "Rückerstattung von Kunstwerken nach Holland",
+   "keywords": [
+    "ruckerstattung",
+    "kunstwerken",
+    "holland",
+    "refund",
+    "artworks",
+    "remboursement",
+    "oeuvres",
+    "hollande"
+   ]
+  },
+  "en": {
+   "query": "Refund of artworks to Holland",
+   "keywords": [
+    "ruckerstattung",
+    "kunstwerken",
+    "holland",
+    "refund",
+    "artworks",
+    "remboursement",
+    "oeuvres",
+    "hollande"
+   ]
+  },
+  "fr": {
+   "query": "Remboursement des oeuvres à la Hollande",
+   "keywords": [
+    "ruckerstattung",
+    "kunstwerken",
+    "holland",
+    "refund",
+    "artworks",
+    "remboursement",
+    "oeuvres",
+    "hollande"
+   ]
+  }
+ },
+ "nmt||Haberstock paintings Brekelenkamp Teniers interiors": {
+  "de": {
+   "query": "Haberstock Gemälde Brekelenkamp Interieur von Teniers",
+   "keywords": [
+    "haberstock",
+    "paintings",
+    "brekelenkamp",
+    "teniers",
+    "interiors",
+    "gemalde",
+    "interieur",
+    "peintures",
+    "interieurs",
+    "locataires"
+   ]
+  },
+  "en": {
+   "query": "Haberstock paintings Brekelenkamp Teniers interiors",
+   "keywords": [
+    "haberstock",
+    "paintings",
+    "brekelenkamp",
+    "teniers",
+    "interiors",
+    "gemalde",
+    "interieur",
+    "peintures",
+    "interieurs",
+    "locataires"
+   ]
+  },
+  "fr": {
+   "query": "Haberstock peintures Brekelenkamp Intérieurs des locataires",
+   "keywords": [
+    "haberstock",
+    "paintings",
+    "brekelenkamp",
+    "teniers",
+    "interiors",
+    "gemalde",
+    "interieur",
+    "peintures",
+    "interieurs",
+    "locataires"
+   ]
+  }
+ },
+ "nmt||Eigentum von Rechtsanwalt Dr. Gerhard Mannheimer": {
+  "de": {
+   "query": "Eigentum von Rechtsanwalt Dr. Gerhard Mannheimer",
+   "keywords": [
+    "eigentum",
+    "rechtsanwalt",
+    "dr.",
+    "gerhard",
+    "mannheimer",
+    "property",
+    "attorney",
+    "propriete",
+    "avocat"
+   ]
+  },
+  "en": {
+   "query": "Property of attorney Dr. Gerhard Mannheimer",
+   "keywords": [
+    "eigentum",
+    "rechtsanwalt",
+    "dr.",
+    "gerhard",
+    "mannheimer",
+    "property",
+    "attorney",
+    "propriete",
+    "avocat"
+   ]
+  },
+  "fr": {
+   "query": "Propriété de l'avocat Dr Gerhard Mannheimer",
+   "keywords": [
+    "eigentum",
+    "rechtsanwalt",
+    "dr.",
+    "gerhard",
+    "mannheimer",
+    "property",
+    "attorney",
+    "propriete",
+    "avocat"
+   ]
+  }
+ },
+ "nmt||Goudstikker collection tapestries sold to Roloff Arnstorf": {
+  "de": {
+   "query": "Goudstikker-Kollektion an Roloff Arnstorf verkauft",
+   "keywords": [
+    "goudstikker",
+    "collection",
+    "tapestries",
+    "sold",
+    "roloff",
+    "arnstorf",
+    "kollektion",
+    "verkauft",
+    "tapisseries",
+    "vendues"
+   ]
+  },
+  "en": {
+   "query": "Goudstikker collection tapestries sold to Roloff Arnstorf",
+   "keywords": [
+    "goudstikker",
+    "collection",
+    "tapestries",
+    "sold",
+    "roloff",
+    "arnstorf",
+    "kollektion",
+    "verkauft",
+    "tapisseries",
+    "vendues"
+   ]
+  },
+  "fr": {
+   "query": "Tapisseries de collection Goudstikker vendues à Roloff Arnstorf",
+   "keywords": [
+    "goudstikker",
+    "collection",
+    "tapestries",
+    "sold",
+    "roloff",
+    "arnstorf",
+    "kollektion",
+    "verkauft",
+    "tapisseries",
+    "vendues"
+   ]
+  }
+ },
+ "nmt||Stichting Nederlandsch Kunstbezit Amsterdam claim Neuerburg": {
+  "de": {
+   "query": "Stichting Nederlandsch Kunstbezit Amsterdam claim Neuerburg",
+   "keywords": [
+    "stichting",
+    "nederlandsch",
+    "kunstbezit",
+    "amsterdam",
+    "claim",
+    "neuerburg",
+    "revendique"
+   ]
+  },
+  "en": {
+   "query": "Stichting Nederlandsch Kunstbezit Amsterdam claim Neuerburg",
+   "keywords": [
+    "stichting",
+    "nederlandsch",
+    "kunstbezit",
+    "amsterdam",
+    "claim",
+    "neuerburg",
+    "revendique"
+   ]
+  },
+  "fr": {
+   "query": "Stichting Nederlandsch Kunstbezit Amsterdam revendique Neuerburg",
+   "keywords": [
+    "stichting",
+    "nederlandsch",
+    "kunstbezit",
+    "amsterdam",
+    "claim",
+    "neuerburg",
+    "revendique"
+   ]
+  }
+ },
+ "nmt||Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage": {
+  "de": {
+   "query": "Kunstwerke an Österreich zurückgegeben ohne Restitutionsgrundlage",
+   "keywords": [
+    "kunstwerke",
+    "osterreich",
+    "zuruckgegeben",
+    "ohne",
+    "restitutionsgrundlage",
+    "artworks",
+    "returned",
+    "austria",
+    "without",
+    "restitution",
+    "basis",
+    "oeuvres",
+    "retournees",
+    "autriche",
+    "sans"
+   ]
+  },
+  "en": {
+   "query": "Artworks returned to Austria without restitution basis",
+   "keywords": [
+    "kunstwerke",
+    "osterreich",
+    "zuruckgegeben",
+    "ohne",
+    "restitutionsgrundlage",
+    "artworks",
+    "returned",
+    "austria",
+    "without",
+    "restitution",
+    "basis",
+    "oeuvres",
+    "retournees",
+    "autriche",
+    "sans"
+   ]
+  },
+  "fr": {
+   "query": "Oeuvres retournées en Autriche sans restitution",
+   "keywords": [
+    "kunstwerke",
+    "osterreich",
+    "zuruckgegeben",
+    "ohne",
+    "restitutionsgrundlage",
+    "artworks",
+    "returned",
+    "austria",
+    "without",
+    "restitution",
+    "basis",
+    "oeuvres",
+    "retournees",
+    "autriche",
+    "sans"
+   ]
+  }
+ },
+ "nmt||Julius Boehler gallery Munich Marieschi Venetian scene painting": {
+  "de": {
+   "query": "Julius Boehler gallery Munich Marieschi Venetian scene painting",
+   "keywords": [
+    "julius",
+    "boehler",
+    "gallery",
+    "munich",
+    "marieschi",
+    "venetian",
+    "scene",
+    "painting",
+    "galerie",
+    "peinture",
+    "venitienne"
+   ]
+  },
+  "en": {
+   "query": "Julius Boehler gallery Munich Marieschi Venetian scene painting",
+   "keywords": [
+    "julius",
+    "boehler",
+    "gallery",
+    "munich",
+    "marieschi",
+    "venetian",
+    "scene",
+    "painting",
+    "galerie",
+    "peinture",
+    "venitienne"
+   ]
+  },
+  "fr": {
+   "query": "Galerie Julius Boehler Munich Marieschi Peinture de scène vénitienne",
+   "keywords": [
+    "julius",
+    "boehler",
+    "gallery",
+    "munich",
+    "marieschi",
+    "venetian",
+    "scene",
+    "painting",
+    "galerie",
+    "peinture",
+    "venitienne"
+   ]
+  }
+ },
+ "nmt||Versteigerung Dorotheum Wien September 1951 Gemälde": {
+  "de": {
+   "query": "Versteigerung Dorotheum Wien September 1951 Gemälde",
+   "keywords": [
+    "versteigerung",
+    "dorotheum",
+    "wien",
+    "september",
+    "1951",
+    "gemalde",
+    "auction",
+    "vienna",
+    "enchere",
+    "vienne",
+    "septembre"
+   ]
+  },
+  "en": {
+   "query": "Auction Dorotheum Vienna September 1951",
+   "keywords": [
+    "versteigerung",
+    "dorotheum",
+    "wien",
+    "september",
+    "1951",
+    "gemalde",
+    "auction",
+    "vienna",
+    "enchere",
+    "vienne",
+    "septembre"
+   ]
+  },
+  "fr": {
+   "query": "Enchère Dorotheum Vienne Septembre 1951",
+   "keywords": [
+    "versteigerung",
+    "dorotheum",
+    "wien",
+    "september",
+    "1951",
+    "gemalde",
+    "auction",
+    "vienna",
+    "enchere",
+    "vienne",
+    "septembre"
+   ]
+  }
+ },
+ "nmt||paintings handed over to Office of Military Government Bremen APO 751": {
+  "de": {
+   "query": "Gemälde übergeben an das Amt der Militärregierung Bremen APO 751",
+   "keywords": [
+    "paintings",
+    "handed",
+    "over",
+    "office",
+    "military",
+    "government",
+    "bremen",
+    "apo",
+    "751",
+    "gemalde",
+    "ubergeben",
+    "amt",
+    "militarregierung",
+    "peintures",
+    "remises"
+   ]
+  },
+  "en": {
+   "query": "paintings handed over to Office of Military Government Bremen APO 751",
+   "keywords": [
+    "paintings",
+    "handed",
+    "over",
+    "office",
+    "military",
+    "government",
+    "bremen",
+    "apo",
+    "751",
+    "gemalde",
+    "ubergeben",
+    "amt",
+    "militarregierung",
+    "peintures",
+    "remises"
+   ]
+  },
+  "fr": {
+   "query": "peintures remises au Bureau du gouvernement militaire Brême APO 751",
+   "keywords": [
+    "paintings",
+    "handed",
+    "over",
+    "office",
+    "military",
+    "government",
+    "bremen",
+    "apo",
+    "751",
+    "gemalde",
+    "ubergeben",
+    "amt",
+    "militarregierung",
+    "peintures",
+    "remises"
+   ]
+  }
+ },
+ "nmt||Galerie Ernst Arnold Dresden Ella Ludwig Gutbier": {
+  "de": {
+   "query": "Galerie Ernst Arnold Dresden Ella Ludwig Gutbier",
+   "keywords": [
+    "galerie",
+    "ernst",
+    "arnold",
+    "dresden",
+    "ella",
+    "ludwig",
+    "gutbier"
+   ]
+  },
+  "en": {
+   "query": "Galerie Ernst Arnold Dresden Ella Ludwig Gutbier",
+   "keywords": [
+    "galerie",
+    "ernst",
+    "arnold",
+    "dresden",
+    "ella",
+    "ludwig",
+    "gutbier"
+   ]
+  },
+  "fr": {
+   "query": "Galerie Ernst Arnold Dresden Ella Ludwig Gutbier",
+   "keywords": [
+    "galerie",
+    "ernst",
+    "arnold",
+    "dresden",
+    "ella",
+    "ludwig",
+    "gutbier"
+   ]
+  }
+ },
+ "nmt||Norddeutsche Kreditbank Bremen Kunstübertragungen 1951": {
+  "de": {
+   "query": "Norddeutsche Kreditbank Bremen Kunstübertragungen 1951",
+   "keywords": [
+    "norddeutsche",
+    "kreditbank",
+    "bremen",
+    "kunstubertragungen",
+    "1951",
+    "art",
+    "transmissions",
+    "breme"
+   ]
+  },
+  "en": {
+   "query": "Norddeutsche Kreditbank Bremen Art Transmissions 1951",
+   "keywords": [
+    "norddeutsche",
+    "kreditbank",
+    "bremen",
+    "kunstubertragungen",
+    "1951",
+    "art",
+    "transmissions",
+    "breme"
+   ]
+  },
+  "fr": {
+   "query": "Norddeutsche Kreditbank Brême Art Transmissions 1951",
+   "keywords": [
+    "norddeutsche",
+    "kreditbank",
+    "bremen",
+    "kunstubertragungen",
+    "1951",
+    "art",
+    "transmissions",
+    "breme"
+   ]
+  }
+ },
+ "nmt||Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim": {
+  "de": {
+   "query": "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim",
+   "keywords": [
+    "dr.",
+    "walter",
+    "wehe",
+    "wurzburg",
+    "monuments",
+    "fine",
+    "arts",
+    "archives",
+    "claim",
+    "beaux",
+    "reclamation"
+   ]
+  },
+  "en": {
+   "query": "Dr. Walter Wehe Würzburg Monuments Fine Arts Archives claim",
+   "keywords": [
+    "dr.",
+    "walter",
+    "wehe",
+    "wurzburg",
+    "monuments",
+    "fine",
+    "arts",
+    "archives",
+    "claim",
+    "beaux",
+    "reclamation"
+   ]
+  },
+  "fr": {
+   "query": "Dr Walter Wehe Würzburg Monuments Beaux-Arts Réclamation Archives",
+   "keywords": [
+    "dr.",
+    "walter",
+    "wehe",
+    "wurzburg",
+    "monuments",
+    "fine",
+    "arts",
+    "archives",
+    "claim",
+    "beaux",
+    "reclamation"
+   ]
+  }
+ },
+ "nmt||Rückgabe von Kunst an die Stadt Köln 1950": {
+  "de": {
+   "query": "Rückgabe von Kunst an die Stadt Köln 1950",
+   "keywords": [
+    "ruckgabe",
+    "kunst",
+    "stadt",
+    "koln",
+    "1950",
+    "return",
+    "art",
+    "city",
+    "cologne",
+    "retour"
+   ]
+  },
+  "en": {
+   "query": "Return of art to the city of Cologne in 1950",
+   "keywords": [
+    "ruckgabe",
+    "kunst",
+    "stadt",
+    "koln",
+    "1950",
+    "return",
+    "art",
+    "city",
+    "cologne",
+    "retour"
+   ]
+  },
+  "fr": {
+   "query": "Retour de l'art à Cologne en 1950",
+   "keywords": [
+    "ruckgabe",
+    "kunst",
+    "stadt",
+    "koln",
+    "1950",
+    "return",
+    "art",
+    "city",
+    "cologne",
+    "retour"
+   ]
+  }
+ },
+ "nmt||Fa. Kahn sale March 1941 Goudstikker list painting": {
+  "de": {
+   "query": "Fa. Kahn sale March 1941 Goudstikker list painting",
+   "keywords": [
+    "fa.",
+    "kahn",
+    "sale",
+    "march",
+    "1941",
+    "goudstikker",
+    "list",
+    "painting",
+    "vente",
+    "mars",
+    "liste",
+    "peinture"
+   ]
+  },
+  "en": {
+   "query": "Fa. Kahn sale March 1941 Goudstikker list painting",
+   "keywords": [
+    "fa.",
+    "kahn",
+    "sale",
+    "march",
+    "1941",
+    "goudstikker",
+    "list",
+    "painting",
+    "vente",
+    "mars",
+    "liste",
+    "peinture"
+   ]
+  },
+  "fr": {
+   "query": "Fa. Kahn vente mars 1941 Goudstikker liste peinture",
+   "keywords": [
+    "fa.",
+    "kahn",
+    "sale",
+    "march",
+    "1941",
+    "goudstikker",
+    "list",
+    "painting",
+    "vente",
+    "mars",
+    "liste",
+    "peinture"
+   ]
+  }
+ },
+ "nmt||Heinrich Zimmermann Devisenberater München transfer 1951": {
+  "de": {
+   "query": "Heinrich Zimmermann Devisenberater München transfer 1951",
+   "keywords": [
+    "heinrich",
+    "zimmermann",
+    "devisenberater",
+    "munchen",
+    "transfer",
+    "1951",
+    "foreign",
+    "exchange",
+    "advisor",
+    "munich",
+    "conseiller",
+    "change",
+    "transfert"
+   ]
+  },
+  "en": {
+   "query": "Heinrich Zimmermann Foreign Exchange Advisor Munich Transfer 1951",
+   "keywords": [
+    "heinrich",
+    "zimmermann",
+    "devisenberater",
+    "munchen",
+    "transfer",
+    "1951",
+    "foreign",
+    "exchange",
+    "advisor",
+    "munich",
+    "conseiller",
+    "change",
+    "transfert"
+   ]
+  },
+  "fr": {
+   "query": "Heinrich Zimmermann Conseiller en change à Munich Transfert 1951",
+   "keywords": [
+    "heinrich",
+    "zimmermann",
+    "devisenberater",
+    "munchen",
+    "transfer",
+    "1951",
+    "foreign",
+    "exchange",
+    "advisor",
+    "munich",
+    "conseiller",
+    "change",
+    "transfert"
+   ]
+  }
+ },
+ "nmt||Dr. Rimmelin Rechtsanwalt Bad Godesberg Kunstgegenstände 1954": {
+  "de": {
+   "query": "Dr. Rimmelin Rechtsanwalt Bad Godesberg Kunstgegenstände 1954",
+   "keywords": [
+    "dr.",
+    "rimmelin",
+    "rechtsanwalt",
+    "bad",
+    "godesberg",
+    "kunstgegenstande",
+    "1954",
+    "attorney",
+    "artifacts",
+    "avocat",
+    "artefacts"
+   ]
+  },
+  "en": {
+   "query": "Dr. Rimmelin attorney Bad Godesberg Artifacts 1954",
+   "keywords": [
+    "dr.",
+    "rimmelin",
+    "rechtsanwalt",
+    "bad",
+    "godesberg",
+    "kunstgegenstande",
+    "1954",
+    "attorney",
+    "artifacts",
+    "avocat",
+    "artefacts"
+   ]
+  },
+  "fr": {
+   "query": "Dr. Rimmelin avocat Bad Godesberg Artefacts 1954",
+   "keywords": [
+    "dr.",
+    "rimmelin",
+    "rechtsanwalt",
+    "bad",
+    "godesberg",
+    "kunstgegenstande",
+    "1954",
+    "attorney",
+    "artifacts",
+    "avocat",
+    "artefacts"
+   ]
+  }
+ },
+ "nmt||Mannheimer Sammlung holländische Meister Ölgemälde Briefmarken": {
+  "de": {
+   "query": "Mannheimer Sammlung holländische Meister Ölgemälde Briefmarken",
+   "keywords": [
+    "mannheimer",
+    "sammlung",
+    "hollandische",
+    "meister",
+    "olgemalde",
+    "briefmarken",
+    "mannheim",
+    "collection",
+    "dutch",
+    "master",
+    "oil",
+    "painting",
+    "stamps",
+    "timbres",
+    "peinture"
+   ]
+  },
+  "en": {
+   "query": "Mannheim Collection of Dutch Master Oil Painting Stamps",
+   "keywords": [
+    "mannheimer",
+    "sammlung",
+    "hollandische",
+    "meister",
+    "olgemalde",
+    "briefmarken",
+    "mannheim",
+    "collection",
+    "dutch",
+    "master",
+    "oil",
+    "painting",
+    "stamps",
+    "timbres",
+    "peinture"
+   ]
+  },
+  "fr": {
+   "query": "Mannheim Collection de timbres de peinture à l'huile de maître hollandais",
+   "keywords": [
+    "mannheimer",
+    "sammlung",
+    "hollandische",
+    "meister",
+    "olgemalde",
+    "briefmarken",
+    "mannheim",
+    "collection",
+    "dutch",
+    "master",
+    "oil",
+    "painting",
+    "stamps",
+    "timbres",
+    "peinture"
+   ]
+  }
+ },
+ "nmt||Bremen APO 751 looted paintings transfer 27.2.1948": {
+  "de": {
+   "query": "Bremen APO 751 Plünderungen übertragen 27.2.1948",
+   "keywords": [
+    "bremen",
+    "apo",
+    "751",
+    "looted",
+    "paintings",
+    "transfer",
+    "27.2.1948",
+    "plunderungen",
+    "ubertragen",
+    "breme",
+    "peinture",
+    "pillee",
+    "transfert",
+    "27.2.198"
+   ]
+  },
+  "en": {
+   "query": "Bremen APO 751 looted paintings transfer 27.2.1948",
+   "keywords": [
+    "bremen",
+    "apo",
+    "751",
+    "looted",
+    "paintings",
+    "transfer",
+    "27.2.1948",
+    "plunderungen",
+    "ubertragen",
+    "breme",
+    "peinture",
+    "pillee",
+    "transfert",
+    "27.2.198"
+   ]
+  },
+  "fr": {
+   "query": "Brême APO 751 peinture pillée transfert 27.2.198",
+   "keywords": [
+    "bremen",
+    "apo",
+    "751",
+    "looted",
+    "paintings",
+    "transfer",
+    "27.2.1948",
+    "plunderungen",
+    "ubertragen",
+    "breme",
+    "peinture",
+    "pillee",
+    "transfert",
+    "27.2.198"
+   ]
+  }
+ },
+ "nmt||Kahn Nr. 72 Kat. sale 1941 ordnungsgemäß verkauft": {
+  "de": {
+   "query": "Kahn Nr. 72 Kat. sale 1941 ordnungsgemäß verkauft",
+   "keywords": [
+    "kahn",
+    "nr.",
+    "kat.",
+    "sale",
+    "1941",
+    "ordnungsgemass",
+    "verkauft",
+    "no.",
+    "duly",
+    "sold",
+    "vente",
+    "dument",
+    "vendue"
+   ]
+  },
+  "en": {
+   "query": "Kahn No. 72 Kat. sale 1941 duly sold",
+   "keywords": [
+    "kahn",
+    "nr.",
+    "kat.",
+    "sale",
+    "1941",
+    "ordnungsgemass",
+    "verkauft",
+    "no.",
+    "duly",
+    "sold",
+    "vente",
+    "dument",
+    "vendue"
+   ]
+  },
+  "fr": {
+   "query": "Kahn No. 72 Kat. vente 1941 dûment vendue",
+   "keywords": [
+    "kahn",
+    "nr.",
+    "kat.",
+    "sale",
+    "1941",
+    "ordnungsgemass",
+    "verkauft",
+    "no.",
+    "duly",
+    "sold",
+    "vente",
+    "dument",
+    "vendue"
+   ]
+  }
+ },
+ "nmt||Schenkung an Treuhandverwaltung Kulturgut München 1953": {
+  "de": {
+   "query": "Schenkung an Treuhandverwaltung Kulturgut München 1953",
+   "keywords": [
+    "schenkung",
+    "treuhandverwaltung",
+    "kulturgut",
+    "munchen",
+    "1953",
+    "donation",
+    "trust",
+    "administration",
+    "cultural",
+    "property",
+    "munich",
+    "don",
+    "biens",
+    "culturels"
+   ]
+  },
+  "en": {
+   "query": "Donation to Trust Administration Cultural Property Munich 1953",
+   "keywords": [
+    "schenkung",
+    "treuhandverwaltung",
+    "kulturgut",
+    "munchen",
+    "1953",
+    "donation",
+    "trust",
+    "administration",
+    "cultural",
+    "property",
+    "munich",
+    "don",
+    "biens",
+    "culturels"
+   ]
+  },
+  "fr": {
+   "query": "Don à Trust Administration Biens culturels Munich 1953",
+   "keywords": [
+    "schenkung",
+    "treuhandverwaltung",
+    "kulturgut",
+    "munchen",
+    "1953",
+    "donation",
+    "trust",
+    "administration",
+    "cultural",
+    "property",
+    "munich",
+    "don",
+    "biens",
+    "culturels"
+   ]
+  }
+ },
+ "nmt||Betreuungsstelle für Rasse und Erbgut painting Boehler": {
+  "de": {
+   "query": "Betreuungsstelle für Rasse und Erbgut painting Boehler",
+   "keywords": [
+    "betreuungsstelle",
+    "fur",
+    "rasse",
+    "erbgut",
+    "painting",
+    "boehler",
+    "care",
+    "centre",
+    "breed",
+    "genetic",
+    "material",
+    "soins",
+    "race",
+    "materiel",
+    "genetique"
+   ]
+  },
+  "en": {
+   "query": "Care centre for breed and genetic material painting Boehler",
+   "keywords": [
+    "betreuungsstelle",
+    "fur",
+    "rasse",
+    "erbgut",
+    "painting",
+    "boehler",
+    "care",
+    "centre",
+    "breed",
+    "genetic",
+    "material",
+    "soins",
+    "race",
+    "materiel",
+    "genetique"
+   ]
+  },
+  "fr": {
+   "query": "Centre de soins pour la race et le matériel génétique peinture Boehler",
+   "keywords": [
+    "betreuungsstelle",
+    "fur",
+    "rasse",
+    "erbgut",
+    "painting",
+    "boehler",
+    "care",
+    "centre",
+    "breed",
+    "genetic",
+    "material",
+    "soins",
+    "race",
+    "materiel",
+    "genetique"
+   ]
+  }
+ },
+ "nmt||Mü. 32323 Burkmair Herrenportrait": {
+  "de": {
+   "query": "Mü. 32323 Burkmair Herrenportrait",
+   "keywords": [
+    "mu.",
+    "32323",
+    "burkmair",
+    "herrenportrait",
+    "men",
+    "portrait",
+    "hommes"
+   ]
+  },
+  "en": {
+   "query": "Mü 32323 Burkmair men's portrait",
+   "keywords": [
+    "mu.",
+    "32323",
+    "burkmair",
+    "herrenportrait",
+    "men",
+    "portrait",
+    "hommes"
+   ]
+  },
+  "fr": {
+   "query": "Mü 32323 Portrait des hommes de Burkmair",
+   "keywords": [
+    "mu.",
+    "32323",
+    "burkmair",
+    "herrenportrait",
+    "men",
+    "portrait",
+    "hommes"
+   ]
+  }
+ },
+ "nmt||Gemälde an Händler in Frankfurt Ettle zurückgegeben": {
+  "de": {
+   "query": "Gemälde an Händler in Frankfurt Ettle zurückgegeben",
+   "keywords": [
+    "gemalde",
+    "handler",
+    "frankfurt",
+    "ettle",
+    "zuruckgegeben",
+    "painting",
+    "returned",
+    "dealers",
+    "peinture",
+    "retournee",
+    "marchands",
+    "francfort"
+   ]
+  },
+  "en": {
+   "query": "Painting returned to dealers in Frankfurt Ettle",
+   "keywords": [
+    "gemalde",
+    "handler",
+    "frankfurt",
+    "ettle",
+    "zuruckgegeben",
+    "painting",
+    "returned",
+    "dealers",
+    "peinture",
+    "retournee",
+    "marchands",
+    "francfort"
+   ]
+  },
+  "fr": {
+   "query": "La peinture est retournée aux marchands à Francfort-Ettle",
+   "keywords": [
+    "gemalde",
+    "handler",
+    "frankfurt",
+    "ettle",
+    "zuruckgegeben",
+    "painting",
+    "returned",
+    "dealers",
+    "peinture",
+    "retournee",
+    "marchands",
+    "francfort"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||restituierte Gemälde nach Frankreich 1946 Liste": {
+  "de": {
+   "query": "Liste restituierter Gemälde nach Frankreich 1946",
+   "keywords": [
+    "Gemälde",
+    "restituiert",
+    "Frankreich",
+    "1946",
+    "Liste",
+    "Kunst",
+    "Entschädigung",
+    "Verlust",
+    "Zwischenkriegszeit"
+   ]
+  },
+  "en": {
+   "query": "List of paintings restituted to France 1946",
+   "keywords": [
+    "painting",
+    "restituted",
+    "France",
+    "1946",
+    "list",
+    "art",
+    "restitution",
+    "loss",
+    "mid-century"
+   ]
+  },
+  "fr": {
+   "query": "Liste des peintures restituées à la France 1946",
+   "keywords": [
+    "tableau",
+    "restitué",
+    "France",
+    "1946",
+    "liste",
+    "art",
+    "restitution",
+    "perte",
+    "entre-deux-guerres"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Tagebuch Haberstock Central Collecting Point München": {
+  "de": {
+   "query": "Tagebuch Haberstock Central Collecting Point München",
+   "keywords": [
+    "Tagebuch",
+    "Haberstock",
+    "Central Collecting Point",
+    "München",
+    "Archiv",
+    "WWII",
+    "Kunst",
+    "Restitution",
+    "Dokument"
+   ]
+  },
+  "en": {
+   "query": "Diary Haberstock Central Collecting Point Munich",
+   "keywords": [
+    "Diary",
+    "Haberstock",
+    "Central Collecting Point",
+    "Munich",
+    "Archive",
+    "WWII",
+    "Art",
+    "Restitution",
+    "Document"
+   ]
+  },
+  "fr": {
+   "query": "Journal Haberstock Point de Collecte Central Munich",
+   "keywords": [
+    "Journal",
+    "Haberstock",
+    "Point de Collecte Central",
+    "Munich",
+    "Archive",
+    "Seconde Guerre mondiale",
+    "Art",
+    "Restitution",
+    "Document"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Central Collecting Point Wiesbaden looted art records": {
+  "de": {
+   "query": "Akten des Zentralen Sammelpunktes Wiesbaden über enteignetes Kunstwerk",
+   "keywords": [
+    "Zentraler Sammelpunkt",
+    "Wiesbaden",
+    "plünderte Kunst",
+    "Dokumente",
+    "Entzug",
+    "Kriegszeit",
+    "Kunst",
+    "Akten",
+    "Restitution"
+   ]
+  },
+  "en": {
+   "query": "Central Collecting Point Wiesbaden looted art records",
+   "keywords": [
+    "Central Collecting Point",
+    "Wiesbaden",
+    "looted art",
+    "records",
+    "documentation",
+    "seizure",
+    "WWII",
+    "art",
+    "restitution",
+    "archive"
+   ]
+  },
+  "fr": {
+   "query": "Archives du Point de Collecte Central Wiesbaden sur l'art pillé",
+   "keywords": [
+    "Point de Collecte Central",
+    "Wiesbaden",
+    "art pillé",
+    "archives",
+    "documentation",
+    "saisie",
+    "Seconde Guerre mondiale",
+    "art",
+    "restitution",
+    "dossier"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Haberstock paintings Brekelenkamp Teniers interiors": {
+  "de": {
+   "query": "Haberstock Gemälde Brekelenkamp Teniers Innenräume",
+   "keywords": [
+    "Haberstock",
+    "Gemälde",
+    "Brekelenkamp",
+    "Teniers",
+    "Innenräume",
+    "Kunst",
+    "Archiv",
+    "WWII"
+   ]
+  },
+  "en": {
+   "query": "Haberstock paintings Brekelenkamp Teniers interiors",
+   "keywords": [
+    "Haberstock",
+    "paintings",
+    "Brekelenkamp",
+    "Teniers",
+    "interiors",
+    "art",
+    "archive",
+    "WWII"
+   ]
+  },
+  "fr": {
+   "query": "Peintures Haberstock Brekelenkamp Teniers intérieurs",
+   "keywords": [
+    "Haberstock",
+    "peintures",
+    "Brekelenkamp",
+    "Teniers",
+    "intérieurs",
+    "art",
+    "archive",
+    "Seconde Guerre mondiale"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Eigentum von Rechtsanwalt Dr. Gerhard Mannheimer": {
+  "de": {
+   "query": "Eigentum von Rechtsanwalt Dr. Gerhard Mannheimer",
+   "keywords": [
+    "Eigentum",
+    "Rechtsanwalt",
+    "Mannheimer",
+    "Dokument",
+    "Archiv",
+    "WWII",
+    "Sammlung",
+    "Besitz",
+    "Dokumentation"
+   ]
+  },
+  "en": {
+   "query": "Ownership of attorney Dr. Gerhard Mannheimer",
+   "keywords": [
+    "Ownership",
+    "attorney",
+    "Dr.",
+    "Gerhard",
+    "Mannheimer",
+    "document",
+    "archive",
+    "WWII",
+    "collection",
+    "possession",
+    "documentation"
+   ]
+  },
+  "fr": {
+   "query": "Propriété de l'avocat Dr. Gerhard Mannheimer",
+   "keywords": [
+    "Propriété",
+    "avocat",
+    "Dr.",
+    "Gerhard",
+    "Mannheimer",
+    "document",
+    "archive",
+    "Seconde Guerre mondiale",
+    "collection",
+    "possession",
+    "documentation"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Stichting Nederlandsch Kunstbezit Amsterdam claim Neuerburg": {
+  "de": {
+   "query": "Stiching niederländischer Kunstbesitz Amsterdam Anspruch Neuerburg",
+   "keywords": [
+    "Stiching",
+    "Kunstbesitz",
+    "Anspruch",
+    "Amsterdam",
+    "Neuerburg",
+    "Archiv",
+    "WWII",
+    "Kunstwerk",
+    "Patrimonium"
+   ]
+  },
+  "en": {
+   "query": "Stiching Dutch art ownership Amsterdam claim Neuerburg",
+   "keywords": [
+    "Stiching",
+    "art ownership",
+    "claim",
+    "Amsterdam",
+    "Neuerburg",
+    "archive",
+    "WWII",
+    "artwork",
+    "heritage"
+   ]
+  },
+  "fr": {
+   "query": "Stiching propriété artistique néerlandaise Amsterdam revendication Neuerburg",
+   "keywords": [
+    "Stiching",
+    "propriété artistique",
+    "revendication",
+    "Amsterdam",
+    "Neuerburg",
+    "archive",
+    "Seconde Guerre mondiale",
+    "œuvre d'art",
+    "patrimoine"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Julius Boehler gallery Munich Marieschi Venetian scene painting": {
+  "de": {
+   "query": "Julius Boehler Galerie München Marieschi Venetianszenenmalerei",
+   "keywords": [
+    "Boehler",
+    "Galerie",
+    "München",
+    "Mariesch",
+    "Venezia",
+    "Gemälde",
+    "Kunstwerk",
+    "Archiv",
+    "WWII"
+   ]
+  },
+  "en": {
+   "query": "Julius Boehler gallery Munich Marieschi Venetian scene painting",
+   "keywords": [
+    "Boehler",
+    "Gallery",
+    "Munich",
+    "Mariesch",
+    "Venice",
+    "painting",
+    "artwork",
+    "archive",
+    "WWII"
+   ]
+  },
+  "fr": {
+   "query": "Galerie Julius Boehler Munich scène vénitienne Mariesch",
+   "keywords": [
+    "Boehler",
+    "Galerie",
+    "Munich",
+    "Mariesch",
+    "Venise",
+    "peinture",
+    "œuvre",
+    "archive",
+    "WWII"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||paintings handed over to Office of Military Government Bremen APO 751": {
+  "de": {
+   "query": "Gemälde, die an das Büro der Militärregierung Bremen APO 751 übergeben wurden",
+   "keywords": [
+    "Gemälde",
+    "Übergeben",
+    "Militärregierung",
+    "Bremen",
+    "APO 751",
+    "Kunst",
+    "Kriegszeit",
+    "Restitution"
+   ]
+  },
+  "en": {
+   "query": "Paintings handed over to the Office of Military Government Bremen APO 751",
+   "keywords": [
+    "paintings",
+    "handed over",
+    "Military Government",
+    "Bremen",
+    "APO 751",
+    "art",
+    "WWII",
+    "restitution",
+    "transfer"
+   ]
+  },
+  "fr": {
+   "query": "Peintures remises au Bureau du gouvernement militaire de Bremen APO 751",
+   "keywords": [
+    "peintures",
+    "remises",
+    "gouvernement militaire",
+    "Bremen",
+    "APO 751",
+    "art",
+    "Seconde Guerre mondiale",
+    "restitution",
+    "transfert"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Galerie Ernst Arnold Dresden Ella Ludwig Gutbier": {
+  "de": {
+   "query": "Galerie Ernst Arnold Dresden Ella Ludwig Gutbier",
+   "keywords": [
+    "Galerie",
+    "Ernst Arnold",
+    "Dresden",
+    "Ella Ludwig Gutbier",
+    "Kunst",
+    "Sammlung",
+    "Archiv",
+    "WWII",
+    "Restitution"
+   ]
+  },
+  "en": {
+   "query": "Galerie Ernst Arnold Dresden Ella Ludwig Gutbier",
+   "keywords": [
+    "Gallery",
+    "Ernst Arnold",
+    "Dresden",
+    "Ella Ludwig Gutbier",
+    "Art",
+    "Collection",
+    "Archive",
+    "WWII",
+    "Restitution"
+   ]
+  },
+  "fr": {
+   "query": "Galerie Ernst Arnold Dresde Ella Ludwig Gutbier",
+   "keywords": [
+    "Galerie",
+    "Ernst Arnold",
+    "Dresde",
+    "Ella Ludwig Gutbier",
+    "Art",
+    "Collection",
+    "Archive",
+    "Seconde Guerre mondiale",
+    "Restitution"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Norddeutsche Kreditbank Bremen Kunstübertragungen 1951": {
+  "de": {
+   "query": "Norddeutsche Kreditbank Bremen Kunstübertragungen 1951",
+   "keywords": [
+    "Kreditbank",
+    "Bremen",
+    "Kunstübertragung",
+    "1951",
+    "Sammlung",
+    "Verkauf",
+    "Katalog",
+    "Archiv"
+   ]
+  },
+  "en": {
+   "query": "North German Credit Bank Bremen art transfers 1951",
+   "keywords": [
+    "Credit Bank",
+    "Bremen",
+    "art transfer",
+    "1951",
+    "collection",
+    "sale",
+    "catalog",
+    "archive"
+   ]
+  },
+  "fr": {
+   "query": "Banque de crédit nord-allemande Brême transferts d'art 1951",
+   "keywords": [
+    "Banque de crédit",
+    "Brême",
+    "transfert d'art",
+    "1951",
+    "collection",
+    "vente",
+    "catalogue",
+    "archive"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Rückgabe von Kunst an die Stadt Köln 1950": {
+  "en": {
+   "query": "Rückgabe von Kunst an die Stadt Köln 1950",
+   "keywords": []
+  }
+ },
+ "gemma4-e2b-instruct||Fa. Kahn sale March 1941 Goudstikker list painting": {
+  "de": {
+   "query": "Fa. Kahn Verkauf März 1941 Goudstikker Liste Gemälde",
+   "keywords": [
+    "Kahn",
+    "Verkauf",
+    "März 1941",
+    "Goustikker",
+    "Liste",
+    "Gemälde",
+    "Kunstmarkt",
+    "Sammlung"
+   ]
+  },
+  "en": {
+   "query": "Fa. Kahn sale March 1941 Goudstikker list painting",
+   "keywords": [
+    "Kahn",
+    "sale",
+    "March 1941",
+    "Goustikker",
+    "list",
+    "painting",
+    "art market",
+    "collection"
+   ]
+  },
+  "fr": {
+   "query": "Fa. Kahn vente Mars 1941 liste Goudstikker peinture",
+   "keywords": [
+    "Kahn",
+    "vente",
+    "mars 1941",
+    "Goustikker",
+    "liste",
+    "peinture",
+    "marché de l'art",
+    "collection"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Heinrich Zimmermann Devisenberater München transfer 1951": {
+  "de": {
+   "query": "Heinrich Zimmermann Devißenberater München Transfer 1951",
+   "keywords": [
+    "Zimmermann",
+    "Devisenberater",
+    "München",
+    "Transfer",
+    "1951",
+    "Archiv",
+    "Dokument",
+    "Sammlung",
+    "Kunst",
+    "Nachkriegszeit"
+   ]
+  },
+  "en": {
+   "query": "Heinrich Zimmermann Currency Advisor Munich transfer 1951",
+   "keywords": [
+    "Zimmermann",
+    "Currency Advisor",
+    "Munich",
+    "Transfer",
+    "1951",
+    "Archive",
+    "Document",
+    "Collection",
+    "Art",
+    "Postwar"
+   ]
+  },
+  "fr": {
+   "query": "Heinrich Zimmermann Conseiller en devises Munich transfert 1951",
+   "keywords": [
+    "Zimmermann",
+    "Conseiller en devises",
+    "Munich",
+    "Transfert",
+    "1951",
+    "Archive",
+    "Document",
+    "Collection",
+    "Art",
+    "Période de guerre"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Dr. Rimmelin Rechtsanwalt Bad Godesberg Kunstgegenstände 1954": {
+  "de": {
+   "query": "Dr. Rimmelin Rechtsanwalt Bad Godesberg Kunstgegenstände 1954",
+   "keywords": [
+    "Rimmelin",
+    "Rechtsanwalt",
+    "Bad Godesberg",
+    "Kunstgegenstände",
+    "1954",
+    "Sammlung",
+    "Archiv",
+    "Eigentum",
+    "Restitution"
+   ]
+  },
+  "en": {
+   "query": "Dr. Rimmelin lawyer Bad Godesberg art objects 1954",
+   "keywords": [
+    "Rimmelin",
+    "lawyer",
+    "Bad Godesberg",
+    "art objects",
+    "1954",
+    "collection",
+    "archive",
+    "ownership",
+    "restitution"
+   ]
+  },
+  "fr": {
+   "query": "Dr. Rimmelin avocat Bad Godesberg objets d'art 1954",
+   "keywords": [
+    "Rimmelin",
+    "avocat",
+    "Bad Godesberg",
+    "objets d'art",
+    "1954",
+    "collection",
+    "archive",
+    "propriété",
+    "restitution"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Mannheimer Sammlung holländische Meister Ölgemälde Briefmarken": {
+  "de": {
+   "query": "Mannheimer Sammlung holländischer Meister Ölgemälde Briefmarken",
+   "keywords": [
+    "Mannheimer Sammlung",
+    "holländische Meister",
+    "Ölgemälde",
+    "Briefmarken",
+    "Sammlung",
+    "Kunst",
+    "Archiv",
+    "Restitution",
+    "Kunstgeschichte"
+   ]
+  },
+  "en": {
+   "query": "Mannheim collection Dutch masters oil paintings stamps",
+   "keywords": [
+    "Mannheim collection",
+    "Dutch masters",
+    "oil paintings",
+    "stamps",
+    "collection",
+    "art",
+    "archive",
+    "restitution",
+    "art history"
+   ]
+  },
+  "fr": {
+   "query": "Collection de Mannheim maîtres hollandais peintures à l'huile timbres",
+   "keywords": [
+    "Collection de Mannheim",
+    "maîtres hollandais",
+    "peintures à l'huile",
+    "timbres",
+    "collection",
+    "art",
+    "archive",
+    "restitution",
+    "histoire de l'art"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Kahn Nr. 72 Kat. sale 1941 ordnungsgemäß verkauft": {
+  "de": {
+   "query": "Kahn Nr. 72 Kat. sale 1941 ordnungsgemäß verkauft",
+   "keywords": [
+    "Kahn",
+    "Nummer",
+    "Katalog",
+    "Verkauf",
+    "1941",
+    "Ordnung",
+    "Archiv",
+    "Dokument",
+    "Sammlung"
+   ]
+  },
+  "en": {
+   "query": "Kahn No. 72 Collection sale 1941 in order",
+   "keywords": [
+    "Kahn",
+    "Number",
+    "Catalogue",
+    "Sale",
+    "1941",
+    "Order",
+    "Archive",
+    "Document",
+    "Collection"
+   ]
+  },
+  "fr": {
+   "query": "Kahn N° 72 Cat. vendu 1941 selon l'ordre",
+   "keywords": [
+    "Kahn",
+    "Numéro",
+    "Catalogue",
+    "Vente",
+    "1941",
+    "Ordre",
+    "Archive",
+    "Document",
+    "Collection"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Schenkung an Treuhandverwaltung Kulturgut München 1953": {
+  "de": {
+   "query": "Schenkung an Treuhanv der Verwaltung Kulturgut München 1953",
+   "keywords": [
+    "Schenkung",
+    "Treuhandschaft",
+    "Verwaltung",
+    "Kulturgut",
+    "München",
+    "1953",
+    "Spende",
+    "Vermächtnis"
+   ]
+  },
+  "en": {
+   "query": "Donation to trusteeship administration cultural property Munich 1953",
+   "keywords": [
+    "Donation",
+    "trusteeship",
+    "administration",
+    "cultural property",
+    "Munich",
+    "1953",
+    "bequest",
+    "heritage"
+   ]
+  },
+  "fr": {
+   "query": "Donation à la gestion fiduciaire du patrimoine culturel Munich 1953",
+   "keywords": [
+    "Donation",
+    "fiducie",
+    "gestion",
+    "patrimoine culturel",
+    "Munich",
+    "1953",
+    "legs",
+    "héritage"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Betreuungsstelle für Rasse und Erbgut painting Boehler": {
+  "de": {
+   "query": "Betreuungsstelle für Rasse und Erbgut painting Boehler",
+   "keywords": [
+    "Betreuungsstelle",
+    "Rasse",
+    "Erbgut",
+    "Gemälde",
+    "Boehler",
+    "Archiv",
+    "WWII"
+   ]
+  },
+  "en": {
+   "query": "Custody office for race and inheritance painting Boehler",
+   "keywords": [
+    "Custody office",
+    "race",
+    "inheritance",
+    "painting",
+    "Boehler",
+    "archive",
+    "WWII",
+    "provenance"
+   ]
+  },
+  "fr": {
+   "query": "Service de tutelle pour la race et le patrimoine artistique peinture Boehler",
+   "keywords": [
+    "Service de tutelle",
+    "race",
+    "héritage",
+    "peinture",
+    "Boehler",
+    "archive",
+    "Seconde guerre mondiale",
+    "propriété"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Mü. 32323 Burkmair Herrenportrait": {
+  "de": {
+   "query": "Mü. 32323 Burkmair Herrenportrait",
+   "keywords": [
+    "Burkmai r",
+    "Herrenportrait",
+    "Archiv",
+    "Sammlung",
+    "Bild",
+    "Identifikation",
+    "WWII",
+    "Kunst",
+    "Restitution"
+   ]
+  },
+  "en": {
+   "query": "Mü. 32323 Burkmai r gentleman portrait",
+   "keywords": [
+    "Burkmai r",
+    "portrait",
+    "archive",
+    "identification",
+    "WWII",
+    "art",
+    "restitution",
+    "painting",
+    "collection"
+   ]
+  },
+  "fr": {
+   "query": "Mü. 32323 portrait Herren Burkmai r",
+   "keywords": [
+    "Burkmai r",
+    "portrait",
+    "archive",
+    "identification",
+    "WWII",
+    "art",
+    "restitution",
+    "tableau",
+    "collection"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Gemälde an Händler in Frankfurt Ettle zurückgegeben": {
+  "de": {
+   "query": "Gemälde an Händler in Frankfurt Ettle zurückgegeben",
+   "keywords": [
+    "Gemälde",
+    "Händler",
+    "Frankfurt",
+    "Ettle",
+    "Rückgabe",
+    "Kunst",
+    "WWII",
+    "Archiv"
+   ]
+  },
+  "en": {
+   "query": "Painting returned to Händler in Frankfurt Ettle",
+   "keywords": [
+    "Painting",
+    "Händler",
+    "Frankfurt",
+    "Ettle",
+    "Return",
+    "Art",
+    "WWII",
+    "Archive"
+   ]
+  },
+  "fr": {
+   "query": "Peinture rendue à Händler à Francfort Ettle",
+   "keywords": [
+    "Peinture",
+    "Marchand",
+    "Francfort",
+    "Ettle",
+    "Retour",
+    "Art",
+    "Seconde Guerre mondiale",
+    "Archive"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||Welche Gemälde wurden 1946 und 1947 nach Frankreich restituiert?": {
+  "de": {
+   "query": "Welche Gemälde wurden 1946 und 1947 nach Frankreich restituiert?",
+   "keywords": [
+    "Gemälde",
+    "restituiert",
+    "1946",
+    "1947",
+    "Frankreich",
+    "Kunst",
+    "Sammlung",
+    "Übertragung"
+   ]
+  },
+  "en": {
+   "query": "Which paintings were restituted to France in 1946 and 1947?",
+   "keywords": [
+    "painting",
+    "restituted",
+    "1946",
+    "1947",
+    "France",
+    "art",
+    "collection",
+    "transfer"
+   ]
+  },
+  "fr": {
+   "query": "Quels tableaux ont été restitués à la France en 1946 et 1947?",
+   "keywords": [
+    "tableau",
+    "restitué",
+    "1946",
+    "1947",
+    "France",
+    "art",
+    "collection",
+    "transfer"
+   ]
+  }
+ },
+ "gemma4-e2b-instruct||paintings returned to the former owner Max Brings Wiesbaden": {
+  "de": {
+   "query": "Gemälde zurückgegeben an den früheren Besitzer Max Brings Wiesbaden",
+   "keywords": [
+    "Gemälde",
+    "zurückgegeben",
+    "Besitzer",
+    "Max Brings",
+    "Wiesbaden",
+    "Archiv",
+    "WWII",
+    "Kunst",
+    "Rückgabe"
+   ]
+  },
+  "en": {
+   "query": "Paintings returned to the former owner Max Brings Wiesbaden",
+   "keywords": [
+    "paintings",
+    "returned",
+    "owner",
+    "Max Brings",
+    "Wiesbaden",
+    "archive",
+    "WWII",
+    "art",
+    "restitution"
+   ]
+  },
+  "fr": {
+   "query": "Peintures retournées à l'ancien propriétaire Max Brings Wiesbaden",
+   "keywords": [
+    "peintures",
+    "retournées",
+    "propriétaire",
+    "Max Brings",
+    "Wiesbaden",
+    "archive",
+    "Seconde Guerre mondiale",
+    "art",
+    "restitution"
+   ]
+  }
+ }
+}
