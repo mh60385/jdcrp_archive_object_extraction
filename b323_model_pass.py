@@ -25,12 +25,13 @@ import b323_textutil as tu
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 RUN_DATE = "2026-12-01"
-MODEL = "gemma4-e2b-instruct"
+MODEL = os.environ.get("JDCRP_MODEL", "gemma4-e2b-instruct")
 ENDPOINT = os.environ.get("LLAMA_SERVER_URL", "http://localhost:8080") \
     + "/v1/chat/completions"
 PREP = os.path.join(ROOT, "derived", f"recon_input_{RUN_DATE}.jsonl")
 AGENT = os.path.join(ROOT, "derived", f"recon_agent_{RUN_DATE}.jsonl")
-OUT = os.path.join(ROOT, "derived", f"model_pass_{RUN_DATE}.jsonl")
+OUT = os.path.join(ROOT, "derived",
+                   f"model_pass_{MODEL}_{RUN_DATE}.jsonl")
 TEXT_CAP = 4000
 QUOTE_MAX = 300
 THRESHOLD = 0.85
