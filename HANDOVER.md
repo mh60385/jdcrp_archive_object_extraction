@@ -130,6 +130,31 @@ First step of the agent-in-the-harness design, list-free, sidecar only:
   chain builder (object -> ordered events) and its scoring; pass C
   (thinking resolver on parked segments) only if the A/B says so.
 
+## Overnight A/B result (2026-12-03, guarded run, sample 10 pages / 17 segments)
+
+Guard (server-state check) never tripped; no embedding interference; loop
+cancelled after the single fire. Sidecars:
+derived/phase2_b323_2026-12-02_ab10_{off,on}.jsonl.
+
+| metric | thinking OFF | thinking ON |
+|---|---|---|
+| pass A JSON ok | 15/17 | 17/17 |
+| mentions (verified 100%) | 118 | 172 |
+| changes accepted by gate | 3 | 6 |
+| changes parked | 34 | 24 |
+| median s/pass | 18.3 | 58.8 |
+
+Reference overlap was only 2 pages (stride sample, not reference-stratified):
+on-mode named a target on B_323_509_0005 (Amsterdam vs ref "Holland" — city
+vs country), off-mode none. Anecdotal, n=2.
+
+Main finding: the name-in-quote gate parks CORRECT restitutions when the
+page uses a different surface form than the mention list ("nach Holland
+restituiert" quoted, model referenced its "Amsterdam" mention). Parked items
+are the review queue, not losses. Next schema tweak: pass B copies the
+destination text verbatim from the page (to_text), gate checks it exists on
+the page; mention numbers stay for parties.
+
 ## Note for next session (2026-12-02, end of day)
 
 Conclusion of the day: at this level of abstraction a pure rule set hits a
