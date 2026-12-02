@@ -1,0 +1,15 @@
+# kind	name	regex
+# kind=exclusion : a movement word near this is not a movement of objects
+exclusion	person	\bSoldat\w*|als Zivilist\w*|\bcivilian\b|as a civilian
+exclusion	documents	copies|receipts|for your information|Abschrift|forwarded herewith|files which|Schreiben vom|letter of|Unterlagen|Aktenst\w+|Schriftst\w+|Listen|Belege|Rechnungen|übergebenen
+exclusion	historical	napoleon|w(?:ä|ae)hrend der (?:napoleonischen|Kriege)|\b1[0-8]\d\d\b
+exclusion	time_spent	verbrachte\s+(?:die\s+)?(?:letzten\s+)?(?:Tage|Zeit|Wochen|Monate|Jahre)
+exclusion	sale_location	bei\s+der\s+Firma|versteigert|versteigerung|Hausratsversteigerung|auktion\w*|sale\s+in
+exclusion	archive_location	aus\s+den\s+Akten|aus\s+der\s+Akte|siehe\s+\d|Kartei|Durchschlag
+exclusion	dateline	^[A-ZÄÖÜ][\w.\- ]{0,30},?\s+den\s+\d{1,2}\.
+# kind=batch : shipment batch references count as a destination signal
+batch	batch_ref	(?:\d{1,3}\s*(?:st|nd|rd|th)\s+(?:French|Belgian|Dutch|British|American)\s+shipment|shipment\s+\d{1,3}\b|Transport\s*(?:Nr\.?)?\s*\d+|Mün\.\s*Nr\.?\s*\d{4,6}|Kiste\s*Nr\.?\s*\d+)
+# kind=receiver : a receiving body can be the destination instead of a place
+receiver	receiver_noun	(?:Handler|Händler|Kunsthändler|Antiquitätenhändler|Auktionator|Auktionshaus|Kunsthandlung|Bank|Bankhaus|Museum|Landesmuseum|Staatsmuseum|Kunstsammlung|Behörde|Dienststelle|Amt|Collecting Point|Verwaltung|Kommission|Ausschuss|Erbe|Erben|Käufer|Verkäufer|Besitzer|Eigentümer|Treuhänder|Konsulat|Botschaft|Militärregierung)
+# kind=owner_trigger : ownership wording that puts a name in an owner role
+owner_trigger	owner_wording	Eigent(?:ü|ue)mer|Besitzer|Vorbesitzer|Voreigent(?:ü|ue)mer|Verk(?:ä|ae)ufer|K(?:ä|ae)ufer|im Besitz|abgetreten|übereignet|erworben von|purchased by|bought by|Anspruch|Forderung|Eigentum|in den Besitz|nicht mehr im (?:dem )?Besitz|Erben?|Treuhänder

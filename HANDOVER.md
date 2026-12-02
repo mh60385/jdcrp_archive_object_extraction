@@ -1,68 +1,79 @@
-# Handover — B 323 extraction pipeline
+# B 323 extraction harness — one page of truth
 
-One deterministic pipeline, one evaluation reference, one research folder.
-Last updated: 2026-12-02. Rules version in outputs: `2026-12-01.e`.
+Last updated: 2026-12-02. Config version: `config/b323` (rules 2026-12-02.a).
 
-## The pipeline (what ships)
+## What this does, in one paragraph
 
-```
-archive B323/ (read-only, 834 OCR pages)
-   │
-   ▼  b323_objectid.py      deterministic regex → derived/object_refs_*.jsonl
-   ▼  b323_shipments.py     deterministic regex → derived/shipments_*.jsonl
-   │                          (movement events, destinations, places, owners,
-   │                           all with spans + snippets)
-   ▼  b323_audit.py         independent process, no imports from the extractors:
-   │                        every snippet re-verified against source text,
-   │                        fuzzy threshold 0.85; failures flagged, none silently
-   ▼  b323_check.py         25 integrity checks (archive untouched, layers agree,
-                            byte-identical reruns, sheet intact)
-```
+Each of the 834 archive pages is read once by a deterministic program that
+finds the object IDs, the object words, the movement words, the destinations
+and the owners, and writes one line per page. Every claim carries the exact
+sentence it came from, so any person can check it in seconds. A separate,
+independent audit program re-reads the archive and confirms every claim.
+A small local LLM is called only on pages that have an object ID and a
+movement but no destination found by the rules — and its answer is accepted
+only if the sentence it quotes passes the same preposition rule the program
+uses. To know whether any of this is right, a person fills in a 50-page sheet
+and the harness prints two numbers.
 
-Evaluation reference (how we know it's right):
+## The flow
 
 ```
-b323_recon.py --prep      → derived/recon_input_*.jsonl  (50-page stratified sample)
-   agent reads the pages  → derived/recon_agent_*.jsonl (per-page judgments + quotes)
-b323_recon.py --compare   → derived/recon_compare_*.jsonl (field-level agreement)
-   50 pages vs rules .e: movement 90%, place 96%, destination 54% (exact-list),
-   owner 52% (beta field, name-level judgment needs page-level baseline)
-b323_validate.py          → 50-page TSV with blank human columns (human check
-                            still not done — out of scope for the POC)
+B323/ (read-only archive, never written)
+   │  python3 -m harness extract --archive b323 --run <date>
+   ▼
+derived/claims_b323_<date>.jsonl     one line per page: ids, objects, events
+                                     (movement + destinations + sentence), owners
+derived/objects_b323_<date>.jsonl    one line per object ID across its Akte
+   │  python3 -m harness audit   --archive b323 --run <date>
+   ▼  (independent code, re-reads the archive, fuzzy-verifies every span)
+derived/audit_b323_<date>.jsonl      834/834 pages pass
+   │  python3 -m harness sample / score
+   ▼
+derived/sheet_b323_<date>.tsv       50 pages, blank human columns → fill by hand
+   │  python3 -m harness llm --archive b323 --run <date> [--dry-run]
+   ▼  (one call per trigger page, sidecar output only)
+derived/claims_b323_<date>_llm.jsonl llm answers, gated, never over the rules
+   │  python3 -m harness check
+   ▼  archive untouched, rerun byte-identical, audit clean
 ```
+
+## The rules in plain words
+
+- A destination is a place or receiving body after `nach/an/zum/zur/to/into`
+  in the same clause as a movement word — or before the verb
+  (`nach Holland zurückgegeben`). `von/aus/from` is the origin, never a
+  destination.
+- OCR damage is repaired first (hyphenated line breaks joined, line breaks
+  inside a sentence become spaces) with an index map, so spans still point at
+  the original page.
+- Places match case-insensitively (`BERLIN` = `Berlin`) and the place table
+  carries spelling variants (`Jugoslavien` = `Jugoslawien`).
+- Sale locations, archive locations, letter datelines, persons, documents and
+  pre-1933 history cancel an event.
+- Owners are names in the same clause as ownership wording — not every
+  capitalised word on the page.
+
+## What is archive-specific
+
+Only `config/<archive>/`: `places.tsv`, `entities.tsv`, `verbs.tsv`,
+`ids.tsv`, `object_types.tsv`, `patterns.tsv`, `grammar.json`, `layout.json`,
+`owner_stopwords.txt`. The engine in `harness/` contains no archive words.
+Porting to another archive = new config folder (a miner can draft it) + a
+20-line layout entry; the five commands stay the same.
 
 ## Rules of the road
 
-- Archive is read-only; derived data lives only in `derived/`.
-- Every claim carries a verbatim span + snippet; the audit re-verifies all of them.
-- Changes are rules-versioned commits (`2026-12-01.a` → `.e`); reruns byte-identical.
-- Say plainly that the patterns were AI-drafted and hand-corrected; the tool is
-  offline and deterministic.
+- The archive is read-only; all output goes to `derived/`.
+- Every claim carries a span + verbatim sentence; the audit re-verifies all.
+- The LLM answer lives in a sidecar file, next to the rules, never over them.
+- "Not stated" is a valid LLM answer; anything without a passing quote is
+  rejected and stays blank for the human.
+- The patterns were AI-drafted and hand-corrected; the tool is offline and
+  deterministic; reruns are byte-identical.
+- The 50-page human sheet is the only externally defensible score. It is not
+  filled in yet — that is the first thing to do.
 
-## Commands
+## Experiments
 
-```
-python3 b323_objectid.py && python3 b323_shipments.py   # rebuild layers
-python3 b323_validate.py                               # rebuild the 50-page sheet
-python3 b323_check.py                                  # expect 25/25 PASS
-python3 b323_audit.py                                  # expect 834/834 PASS
-python3 b323_recon.py --prep / --compare               # agent reference pass
-```
-
-## research/
-
-Parked experiments, kept for the record (all in git history and `research/BENCHMARKS.md`):
-
-- Model passes over the sample via local llama.cpp (gemma4-e2b, granite-4.1-3b,
-  llama-3.2-1b, qwen3.5-0.8b). Best measured model configuration: gemma two-stage
-  (passage → page fallback), string-level destination F1 0.61 vs rules-alone 0.51.
-  Tiny models (1B/0.8B) cannot decline and hallucinate destinations (P 0.29-0.30) —
-  disqualified for provenance work.
-- Three-stage rules→judge→reader harness (F1 0.47): the mechanical acceptance gate
-  (quote must contain destination-prep + candidate, no origin-prep) is the useful
-  part; full loop not yet better than two-stage.
-
-Open directions if the model is revisited: file-level (Akte) aggregation for
-cross-page recall; error-driven rule mining from the recon layer; per-field
-routing (destinations = rules+gate, owners = page-level model); retrieval over
-labeled sentences as candidate generator; grammar-constrained output.
+`experiments/` (rag search prototype, old model harnesses, old outputs) is kept
+for the record and used by nothing. See `experiments/README.md`.

@@ -1,0 +1,10 @@
+# family	pattern (regex)
+ccp_platzkarte	\b[A-Z]\s{1,3}(?:[IVX]{1,4}|\d{1,3})\s{1,3}\d{1,4}\b
+aktenzeichen	\b\d{2,3}[-/]\d{2}[-/]\d{1,2}(?:-\d{1,3})?\b
+tvk_fallnr	\bTVK\s*\d{1,4}\s*/\s*\d{2}\b
+vi_fallnr	\b(?:[IVX]{1,4})\s*/\s*\d{2,6}\s*/\s*\d{2}\b
+ag_nummer	\bAG-\d{3}-[A-Z]{3,6}(?:/[A-Z])?\b
+ccp_muenchen	\bM[üu]n\.?\s*Nr\.?\s*\d{4,6}\b
+hessen_quittung	\bHesse\s+\d{4}\s*/\s*\d{2,3}\b
+deklaration	\bDeclaration\s+\d{4,6}\b
+objekt_nr	\b(?:Nr\.?|No\.)\s*\d{3,6}\b

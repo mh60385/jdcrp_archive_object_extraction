@@ -1,0 +1,29 @@
+{
+  "dest_preps": [
+    "nach",
+    "an",
+    "to",
+    "into",
+    "über",
+    "via",
+    "zum",
+    "zur"
+  ],
+  "origin_preps": [
+    "von",
+    "vom",
+    "aus",
+    "from"
+  ],
+  "conjunctions": [
+    "und",
+    "and",
+    "sowie",
+    "or"
+  ],
+  "name_bridge_tokens": 3,
+  "after_verb_chars": 140,
+  "phrase_chars": 70,
+  "wide_chars": 600,
+  "fuzzy_threshold": 0.85
+}

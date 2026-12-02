@@ -1,0 +1,21 @@
+{
+  "archive": "b323",
+  "description": "Bundesarchiv B 323 (509/510/511): OCR transcripts of restitution claim files, 834 pages, DE/EN/NL",
+  "glob": "B323/B_323_*/B_323_*.json",
+  "text_field": "transcriptie",
+  "akte_parts": 3,
+  "sample_size": 50,
+  "sample_groups": {
+    "A": 20,
+    "B": 15,
+    "C": 15
+  },
+  "cover_words": [
+    "Bundesarchiv",
+    "Blattzahl",
+    "Aktenzeichen",
+    "Findbuch"
+  ],
+  "cover_max": 350,
+  "stub_max": 120
+}
