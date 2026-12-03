@@ -155,6 +155,45 @@ are the review queue, not losses. Next schema tweak: pass B copies the
 destination text verbatim from the page (to_text), gate checks it exists on
 the page; mention numbers stay for parties.
 
+## Model comparison on the same sample (2026-12-03, 10 pages / 17 segments, temp 0.0)
+
+Sidecars: derived/phase2_b323_2026-12-02_{ab10_off,ab10_on,gr_off,l3_off,sm_off,sm_on,mi_off,combo_1bA_g4Bon}.jsonl.
+Guard: runs only started when no embedding model was loaded on the shared
+router (embeddings cron in another session); all runs finished, no interference.
+
+| run | A json-fail | mentions (quoteOK 100% all) | accepted | med s/pass |
+|---|---|---|---|---|
+| gemma4-e2b ON | 0/17 | 172 | 6 | 58.8 |
+| gemma4-e2b off | 2/17 | 118 | 3 | 18.3 |
+| granite-4.1-3b off | 3/17 | 131 | 0 | 20.4 |
+| ministral-3b off | 4/17 | 102 | 7 | 28.5 |
+| smollm3-3b off / on | 2/17, 1/17 | 56 / 52 | 1 / 0 | 14.2 / 13.1 |
+| llama-3.2-3b off | 3/17 | 38 | 1 | 7.2 |
+| combo llama-1b(A)+gemma4-think(B) | 13/17 | 12 | 1 | 42.5 |
+
+Findings:
+- The only error type anywhere: output truncated mid-JSON at the 900-token
+  cap (MAX_TOKENS in reader.py). Not comprehension. Raising it fixes most fails.
+- Pass A (mentions) is easy for every model; pass B (numbered refs, 4 kinds,
+  direction) is the hard part. Only gemma4 with reasoning on does it reliably.
+- smollm3's thinking mode does NOT fix schema adherence (sm_on 52 mentions,
+  0 accepted, 14 "unknown kind" parked). llama-3.2 and granite fail pass B.
+- The 1B+gemma split fails: llama-3.2-1b cannot emit the 3-list JSON
+  (13/17 truncated), so pass B has nothing to bind. Retry would need a
+  places-only schema + higher cap for pass A.
+- mistral-off is the surprise change-finder: 7 accepted, all quote-verified,
+  incl. the rules-missed Landvolkbank Berlin -> Miedel ownership (B_323_511_0109)
+  and the Grützner confiscation chain on the multi-letter page 509_0043.
+  One weak accept: a TO: address line read as a location change (gate cannot
+  catch a real quote read wrong). Roles mostly left "other" (21/38).
+- Reference overlap was only 2 pages (509_0005, 511_0082): only gemma4-on
+  named a target there (Amsterdam vs ref "Holland", same country). n=2.
+- Verdict: gemma4 reasoning-on is the best single configuration; mistral-off
+  the best non-thinking change-finder. This ranks models on 17 segments; it
+  does NOT yet beat rules F1 0.51 on the 50-page benchmark.
+- Router note: no unload endpoint exists; after runs the last model stays
+  loaded until idle-evicted, so the next embeddings run pays one model load.
+
 ## Note for next session (2026-12-02, end of day)
 
 Conclusion of the day: at this level of abstraction a pure rule set hits a

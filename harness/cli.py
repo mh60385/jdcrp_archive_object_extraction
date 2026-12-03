@@ -110,6 +110,8 @@ def cmd_read(args):
         argv += ["--docs", args.docs]
     if args.model:
         argv += ["--model", args.model]
+    if getattr(args, "model_b", None):
+        argv += ["--model-b", args.model_b]
     if args.think:
         argv += ["--think"]
     if getattr(args, "save_raw", False):
@@ -180,6 +182,7 @@ def main():
                                 ("--docs", {"default": ""}),
                                 ("--temp", {"type": float, "default": 0.2}),
                                 ("--model", {"default": "gemma4-e2b-instruct"}),
+                                ("--model-b", {"default": None}),
                                 ("--tag", {"default": "t0.2"}),
                                 ("--think", {"action": "store_true"}),
                                 ("--save-raw", {"action": "store_true",
