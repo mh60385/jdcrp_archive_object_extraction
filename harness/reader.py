@@ -265,7 +265,8 @@ def mention_line(mentions):
 
 
 def read_segment(seg, page_text, cfg_g, model, temp, endpoint, think,
-                 save_raw=False):
+                 save_raw=False, model_b=None):
+    """One segment through pass A (model) and pass B (model_b or model)."""
     page_norm = norm(page_text)
     seg_norm = norm(seg["text"])
     out = {"seg": seg["seg"], "start": seg["start"], "end": seg["end"],
@@ -287,12 +288,14 @@ def read_segment(seg, page_text, cfg_g, model, temp, endpoint, think,
         return out
     if not (mentions["objects"] or mentions["parties"]):
         return out                                            # nothing to ask about
+    model_b = model_b or model
+    out["pass_b"]["model"] = model_b
     try:
         objs, parts, plc = mention_line(mentions)
         user = PASS_B.replace("{OBJS}", objs).replace("{PARTIES}", parts) \
                      .replace("{PLACES}", plc).replace("{SEG}", seg["text"][:MAX_SEG_CHARS])
         t0 = time.time()
-        raw, ct, pt = chat(endpoint, model, temp, SYSTEM, user, think)
+        raw, ct, pt = chat(endpoint, model_b, temp, SYSTEM, user, think)
         if save_raw:
             out["pass_b"]["raw"] = raw[:3000]
         out["pass_b"]["secs"] = round(time.time() - t0, 1)
@@ -359,6 +362,8 @@ def main(argv=None):
                     default=float(os.environ.get("JDCRP_TEMP", 0.2)))
     ap.add_argument("--model", default=os.environ.get("JDCRP_MODEL",
                                                       "gemma4-e2b-instruct"))
+    ap.add_argument("--model-b", default=None,
+                    help="model for pass B only (default: same as --model)")
     ap.add_argument("--sample", type=int, default=0,
                     help="N-page deterministic sample (plus diagnostics)")
     ap.add_argument("--limit", type=int, default=0)
@@ -404,7 +409,8 @@ def main(argv=None):
             segs = page_segments(text)
             for seg in segs:
                 r = read_segment(seg, text, cfg.grammar, args.model, args.temp,
-                                 endpoint, args.think, save_raw=args.save_raw)
+                                 endpoint, args.think, save_raw=args.save_raw,
+                                 model_b=args.model_b)
                 rec = {"doc_id": doc_id, "akte": "_".join(doc_id.split("_")[:3]),
                        "model": args.model, "temp": args.temp, "think": args.think,
                        **r}
