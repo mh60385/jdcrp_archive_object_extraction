@@ -1,5 +1,5 @@
 # family	pattern (regex alternation, matched case-insensitively)
-restitution	restitutiert|restituiert|restitution\s+(?:an|nach|to)|zurückgef(?:ü|ue)hrt|zurück(?:ge)?erstattet|zurückgegeben|zurückgeben|returned\s+to|R(?:ü|ue)ckgabe\s+(?:des|der|an|nach|kultureller)|R(?:ü|ue)ckf(?:ü|ue)hrung\s+(?:von|des|nach)
-transfer	übergeben|überstellt|übersandt|abgegeben|abgeliefert|ausgeliefert|weiterg(?:e|ä)ben|weitergeleitet|transferiert|transferred|forwarded|delivered\s+to|sent\s+to|shipped\s+to|received\s+from|erhalten\s+von|taken\s+over|taken\s+into\s+custody|übernommen|in\s+Verwahrung\s+genommen|evakuiert|sichergestellt|gebracht
+restitution	restitutiert|restituiert|restitution\s+(?:an|nach|to)|zurückgef(?:ü|ue)hrt|zurück(?:ge)?erstattet|zurückgegeben|zurückgeben|returned\s+to|restituted(\s+to)?\b|ausgeh\w*ndigt\w*|R(?:ü|ue)ckgabe\s+(?:des|der|an|nach|kultureller)|R(?:ü|ue)ckf(?:ü|ue)hrung\s+(?:von|des|nach)
+transfer	übergeben|überstellt|übersandt|abgegeben|abgeliefert|ausgeliefert|weiterg(?:e|ä)ben|weitergeleitet|transferiert|transferred|forwarded|delivered\s+to|sent\s+to|shipped\s+to|received\s+from|erhalten\s+von|taken\s+over|taken\s+into\s+custody|handed\s+over(\s+to)?|übernommen|in\s+Verwahrung\s+genommen|evakuiert|sichergestellt|gebracht
 transport	transportiert|abtransportiert|verbracht|verlagert|verladen|abgeholt|überf(?:ü|ue)hrt|versandt|gesandt|verschickt|abgegangen
 disposal	verkauft|ver(?:ä|ae)u(?:ß|ss)ert|versteigert|auktioniert|sold|sale\s+to

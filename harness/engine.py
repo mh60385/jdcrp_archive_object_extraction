@@ -93,46 +93,69 @@ def find_objects(ntext, cfg):
     return sorted(out, key=lambda h: h["span"][0])
 
 
+ARTICLES = r"(?:the|der|den|die|das|dem|des|a|an|of)?"
+ORIGIN_WORD = re.compile(r"\b(?:von|vom|aus|from)\b", re.I)
+
+
+def _gap_ok(gap, cfg):
+    """Is the text between two candidates just glue? Allowed: empty,
+    conjunction (und/and), articles (the/der/die), or a comma apposition
+    ("Collecting Point, Munich"). Never allowed: an origin word (von/aus/from)."""
+    if ORIGIN_WORD.search(gap):
+        return False
+    g = gap.strip()
+    if not g:
+        return True
+    if cfg.conj_rx.match(gap):
+        return True
+    if re.fullmatch(ARTICLES + r"[\s,]*", gap, re.I):
+        return True
+    if g.endswith(","):
+        return True
+    return False
+
+
 def _phrase_candidates(seg, cfg):
-    """Places/receivers inside one prepositional phrase. A candidate counts
-    only if the words between it and the previous candidate are just a
-    conjunction or comma ("nach Frankreich und Holland")."""
-    res, prev_end = [], 0
+    """Places / receivers / institutions inside one prepositional phrase."""
+    found = []
     for m in cfg.place_rx.finditer(seg):
-        if not cfg.conj_rx.match(seg[prev_end:m.start()]):
-            break
         p = cfg.place(m.group(1))
-        res.append({"value": p["canonical"], "raw": m.group(1), "kind": p["kind"],
-                    "country": p["country"], "span": list(m.span())})
-        prev_end = m.end()
+        found.append((m.start(), m.end(), {"value": p["canonical"], "raw": m.group(1),
+                                            "kind": p["kind"], "country": p["country"]}))
     for m in cfg.receiver_rx.finditer(seg):
-        if not cfg.conj_rx.match(seg[prev_end:m.start()]):
+        found.append((m.start(), m.end(), {"value": norm(m.group(1)), "raw": m.group(1),
+                                            "kind": "receiver", "country": None}))
+    for m in cfg.entity_rx.finditer(seg):
+        found.append((m.start(), m.end(), {"value": cfg.entities[m.group(1).lower()],
+                                            "raw": m.group(1), "kind": "entity",
+                                            "country": None}))
+    found.sort(key=lambda x: x[0])
+    res, prev_end = [], 0
+    for st, en, cand in found:
+        if not _gap_ok(seg[prev_end:st], cfg):
             continue
-        res.append({"value": norm(m.group(1)), "raw": m.group(1), "kind": "receiver",
-                    "country": None, "span": list(m.span())})
-        prev_end = m.end()
-        # apposition: "Collecting Point, Munich" -> also the city
-        tail = seg[m.end():]
-        cm = re.match(r"\s*,\s*", tail)
-        if cm:
-            pm = cfg.place_rx.match(tail[cm.end():])
-            if pm:
-                p = cfg.place(pm.group(1))
-                res.append({"value": p["canonical"], "raw": pm.group(1),
-                            "kind": p["kind"], "country": p["country"],
-                            "span": [m.end() + cm.end() + pm.start(),
-                                     m.end() + cm.end() + pm.end()]})
+        res.append(cand)
+        prev_end = en
     return res
 
 
-def _dest_after(after, cfg):
-    """Destination phrase right after the movement word."""
+def _dest_after(after, cfg, verb_ends_prep=False):
+    """Destination phrase right after the movement word. If the verb itself
+    ends in a destination preposition ("sent to ..."), the phrase starts
+    immediately after the verb."""
     g = cfg.grammar
+    if verb_ends_prep:
+        cands = _phrase_candidates(after[:g["phrase_chars"]], cfg)
+        if cands:
+            return cands, "after_verb"
     for pm in cfg.dest_prep_rx.finditer(after):
         lead = after[max(0, pm.start() - 10):pm.start()]
         if cfg.origin_prep_rx.search(lead):
             continue  # "von X nach Y": the prep right after von is not ours
         seg = after[pm.end():pm.end() + g["phrase_chars"]]
+        if pm.group(1).lower() == "in" and not (
+                cfg.receiver_rx.search(seg) or cfg.entity_rx.search(seg)):
+            continue  # "bought in Paris" is a purchase location, not a shipment
         bridge = re.match(
             r"(?:[A-ZÄÖÜ][\wäöüß.\-]*(?:\s+|,\s*)){0,%d}?" % g["name_bridge_tokens"], seg)
         if bridge:
@@ -194,7 +217,8 @@ def find_events(ntext, cfg, cl_list):
                     excluded = name
                     break
 
-            dests, pos = _dest_after(after, cfg)
+            verb_ends_prep = bool(cfg.dest_prep_rx.search(ntext[max(s, e - 12):e]))
+            dests, pos = _dest_after(after, cfg, verb_ends_prep)
             if not dests:
                 dests, pos = _dest_before(before, cfg)
             batch = cfg.batch_rx.search(clause)

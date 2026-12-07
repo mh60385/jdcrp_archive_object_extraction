@@ -104,7 +104,7 @@ class Config:
         self.receiver_rx = re.compile(
             r"\b(" + next(p for n, p in self.pattern_src.get("receiver", [])) + r")\b", re.I)
         self.owner_trigger_rx = re.compile(
-            next(p for n, p in self.pattern_src.get("owner_trigger", []))[0], re.I)
+            next(p for n, p in self.pattern_src.get("owner_trigger", [])), re.I)
         self.exclusions = self.patterns.get("exclusion", [])
         self.date_rx = re.compile(
             r"\b\d{1,2}\.\s?\d{1,2}\.\s?(?:19)?\d{2}\b|\b\d{1,2}/\d{1,2}/(?:19)?\d{2}\b")

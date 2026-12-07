@@ -42,8 +42,8 @@ from .textutil import norm, partial_ratio
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAX_SEG_CHARS = 6000
-MAX_TOKENS = 900
-THINK_TOKENS = 2200
+MAX_TOKENS = 2048
+THINK_TOKENS = 2600
 TIMEOUT = 300
 
 ROLES = {"owner", "dealer", "buyer", "seller", "institution", "attorney",
@@ -92,15 +92,25 @@ reference numbers above.
 
 Reply as JSON only:
 {"changes": [{"kind": "ownership|custody|location|claim", "object": "O1",
-   "from": "P3", "to": "L2", "when": "date as printed or null", "quote": "..."}]}
+   "from": "P3", "to": "L2", "from_text": "...", "to_text": "...",
+   "when": "date as printed or null", "quote": "..."}]}
 
 Rules:
 - kind: ownership = who owns it (sold, bought, confiscated, inherited,
   restituted); custody = who physically holds or held it; location = where it
   is or was; claim = someone asserts a right to it.
 - from/to: reference numbers from the lists above, or null.
+- from_text/to_text: the exact words in the document that name that from/to
+  target - copy them verbatim (the place words or the person words as printed).
+  Use null when the target is not named in words.
 - quote: a few consecutive words copied EXACTLY from the text that state this.
   Never paraphrase.
+- watch for transfer wording even without a fancy verb: bought, sold, auctioned,
+  confiscated, seized, taken into custody, sent, shipped, transferred,
+  evacuated, delivered, handed over, restituted, stored at, found in.
+  Destination prepositions: nach / an / zum / zur / to / into = "to X".
+  Origin prepositions: von / vom / aus / from = "from X". A date line like
+  "5.8.1948 an Holland" is also a transfer to Holland.
 - Report only what the text states. If nothing is stated, use [].
 
 Document:
@@ -236,20 +246,42 @@ def gate_pass_b(ans, mentions, page_norm, seg_norm):
         elif frm is None and to is None:
             reason = "no from and no to"
         else:
-            # the quoted words must carry the parties they claim: a ref whose
-            # name is not in the quote is not evidenced by it
-            for ref in (frm, to):
-                if ref is None:
-                    continue
-                pool = mentions["parties"] if ref[0] == "P" else mentions["places"]
-                nm = next((m["name"] for m in pool if str(m.get("ref")) == ref), "")
-                if nm and partial_ratio(nm, norm(str(c.get("quote") or ""))) < 0.85:
-                    reason = f"{ref} ({nm}) not in quote"
-                    break
+            # verbatim surface form (from_text/to_text copied from the page)
+            # is the primary evidence and is checked on the page; the old
+            # name-must-be-in-quote check is only the fallback when the model
+            # gave no verbatim text
+            texts = {k: norm(str(c.get(k) or "")) for k in ("from_text", "to_text")}
+            if any(len(t) >= 3 for t in texts.values()):
+                for ref, t in ((frm, texts["from_text"]), (to, texts["to_text"])):
+                    if ref is None or len(t) < 3:
+                        continue
+                    _s, ok_t = verify_quote(t, page_norm, seg_norm)
+                    if not ok_t:
+                        reason = "from/to text not on page"
+                        break
+                    # the verbatim text must actually NAME the referenced
+                    # target (kills verb-fragment / address-line false accepts)
+                    pool = mentions["parties"] if ref[0] == "P" else mentions["places"]
+                    nm = next((m["name"] for m in pool if str(m.get("ref")) == ref), "")
+                    if nm and partial_ratio(norm(nm), t) < 0.6 and \
+                       not any(tok in t for tok in norm(nm).split() if len(tok) >= 4):
+                        reason = f"{ref} text does not name the target"
+                        break
+            else:
+                for ref in (frm, to):
+                    if ref is None:
+                        continue
+                    pool = mentions["parties"] if ref[0] == "P" else mentions["places"]
+                    nm = next((m["name"] for m in pool if str(m.get("ref")) == ref), "")
+                    if nm and partial_ratio(nm, norm(str(c.get("quote") or ""))) < 0.85:
+                        reason = f"{ref} ({nm}) not in quote"
+                        break
         if reason:
             parked.append({"change": c, "reason": reason})
             continue
         changes.append({"kind": kind, "object": obj, "from": frm, "to": to,
+                        "from_text": norm(str(c.get("from_text") or "")) or None,
+                        "to_text": norm(str(c.get("to_text") or "")) or None,
                         "when": c.get("when"), "quote": norm(c["quote"]),
                         "quote_score": round(score, 3)})
     return changes, parked
@@ -368,6 +400,9 @@ def main(argv=None):
                     help="N-page deterministic sample (plus diagnostics)")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--docs", default="", help="comma-separated doc_ids")
+    ap.add_argument("--trigger-only", action="store_true",
+                    help="read only pages with an object ID + movement but no "
+                         "rules destination (the model's unique value)")
     ap.add_argument("--tag", default=f"t{os.environ.get('JDCRP_TEMP', 0.2)}")
     ap.add_argument("--think", action="store_true")
     ap.add_argument("--save-raw", action="store_true", dest="save_raw")
@@ -389,6 +424,10 @@ def main(argv=None):
 
     if args.docs:
         docs = [d for d in args.docs.split(",") if d in by_doc]
+    elif args.trigger_only:
+        docs = sorted(c["doc_id"] for c in claims
+                      if c["ids"] and c["movement_mentioned"]
+                      and not c["shipments_found"])
     elif args.sample:
         diag = [d for d in ("B_323_509_0043", "B_323_510_0194", "B_323_511_0082")
                 if d in by_doc]

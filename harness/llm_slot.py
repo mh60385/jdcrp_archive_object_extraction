@@ -89,14 +89,19 @@ def ask(model, temp, endpoint, system, user):
         "messages": [{"role": "system", "content": system},
                      {"role": "user", "content": user}],
         "temperature": temp,
-        "max_tokens": 250,
+        "max_tokens": 400,
         "stream": False,
+        "chat_template_kwargs": {"enable_thinking": False},
     }).encode("utf-8")
     req = urllib.request.Request(endpoint.rstrip("/") + "/v1/chat/completions",
                                  data=body, headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=600) as resp:
         data = json.loads(resp.read().decode("utf-8"))
-    raw = data["choices"][0]["message"]["content"]
+    msg = data["choices"][0]["message"]
+    raw = msg.get("content") or ""
+    if not raw.strip() and msg.get("reasoning_content"):
+        # some models emit reasoning instead of content when thinking is on
+        raw = msg["reasoning_content"]
     if "```" in raw:
         raw = raw.split("```")[1]
         if raw.startswith("json"):
