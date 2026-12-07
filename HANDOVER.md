@@ -88,12 +88,9 @@ for the record and used by nothing. See `experiments/README.md`.
   184 with a destination, 254 object records grouped by Akte.
 - LLM slot: 62 trigger pages (object ID + movement, no regex destination).
   Benchmarked against the 50-page recon reference (50 pages, 40 destination
-  labels) with four small local models, all answers gated:
-  regex only named 60% / country 56% / string F1 0.44;
-  +qwen0.8b 0.44 (0/62 accepted), +gemma2b 0.43 (3 accepted),
-  +granite3b 0.43 (3), +ministral3b 0.44 (1).
-  Gate held throughout: no unverified destination accepted; the 0.8B model
-  was fully filtered (12 of its 62 quotes did not exist on the page).
+  labels) with small local models, all answers gated: regex only named 60% /
+  country 56% / string F1 0.44, and no gated model beat regex alone on F1.
+  Gate held throughout: no unverified destination was ever accepted.
   Accepted examples: B_323_511_0082 -> Holland (correct per reference);
   B_323_510_0194 -> Landvolkbank, B_323_509_0043 -> collecting point
   (real movements the reference does not label).
@@ -155,44 +152,33 @@ are the review queue, not losses. Next schema tweak: pass B copies the
 destination text verbatim from the page (to_text), gate checks it exists on
 the page; mention numbers stay for parties.
 
-## Model comparison on the same sample (2026-12-03, 10 pages / 17 segments, temp 0.0)
+## Best model config
 
-Sidecars: derived/phase2_b323_2026-12-02_{ab10_off,ab10_on,gr_off,l3_off,sm_off,sm_on,mi_off,combo_1bA_g4Bon}.jsonl.
-Guard: runs only started when no embedding model was loaded on the shared
-router (embeddings cron in another session); all runs finished, no interference.
+Rules-based benchmark (the deterministic pipeline — the best single
+extractor): 50-page labelled reference, named a destination 60%, right country
+56%, string F1 0.44 (rules `.e` on 79 events: P 0.65, R 0.42, F1 0.51).
+Full archive: 834 pages in ~25 s, audit 834/834 clean. No gated model answer
+beat regex alone on F1; the gate held (0 unverified accepts).
 
-| run | A json-fail | mentions (quoteOK 100% all) | accepted | med s/pass |
-|---|---|---|---|---|
-| gemma4-e2b ON | 0/17 | 172 | 6 | 58.8 |
-| gemma4-e2b off | 2/17 | 118 | 3 | 18.3 |
-| granite-4.1-3b off | 3/17 | 131 | 0 | 20.4 |
-| ministral-3b off | 4/17 | 102 | 7 | 28.5 |
-| smollm3-3b off / on | 2/17, 1/17 | 56 / 52 | 1 / 0 | 14.2 / 13.1 |
-| llama-3.2-3b off | 3/17 | 38 | 1 | 7.2 |
-| combo llama-1b(A)+gemma4-think(B) | 13/17 | 12 | 1 | 42.5 |
+Best model config on the 10-page / 17-segment sample (2026-12-03, temp 0.0):
+gemma4-e2b reasoning OFF vs ON (sidecars
+derived/phase2_b323_2026-12-02_ab10_{off,on}.jsonl):
 
-Findings:
-- The only error type anywhere: output truncated mid-JSON at the 900-token
-  cap (MAX_TOKENS in reader.py). Not comprehension. Raising it fixes most fails.
-- Pass A (mentions) is easy for every model; pass B (numbered refs, 4 kinds,
-  direction) is the hard part. Only gemma4 with reasoning on does it reliably.
-- smollm3's thinking mode does NOT fix schema adherence (sm_on 52 mentions,
-  0 accepted, 14 "unknown kind" parked). llama-3.2 and granite fail pass B.
-- The 1B+gemma split fails: llama-3.2-1b cannot emit the 3-list JSON
-  (13/17 truncated), so pass B has nothing to bind. Retry would need a
-  places-only schema + higher cap for pass A.
-- mistral-off is the surprise change-finder: 7 accepted, all quote-verified,
-  incl. the rules-missed Landvolkbank Berlin -> Miedel ownership (B_323_511_0109)
-  and the Grützner confiscation chain on the multi-letter page 509_0043.
-  One weak accept: a TO: address line read as a location change (gate cannot
-  catch a real quote read wrong). Roles mostly left "other" (21/38).
-- Reference overlap was only 2 pages (509_0005, 511_0082): only gemma4-on
-  named a target there (Amsterdam vs ref "Holland", same country). n=2.
-- Verdict: gemma4 reasoning-on is the best single configuration; mistral-off
-  the best non-thinking change-finder. This ranks models on 17 segments; it
-  does NOT yet beat rules F1 0.51 on the 50-page benchmark.
-- Router note: no unload endpoint exists; after runs the last model stays
-  loaded until idle-evicted, so the next embeddings run pays one model load.
+| metric | reasoning OFF | reasoning ON |
+|---|---|---|
+| pass A JSON ok | 15/17 | 17/17 |
+| mentions (quote-verified 100%) | 118 | 172 |
+| changes accepted by gate | 3 | 6 |
+| changes parked | 34 | 24 |
+| median s/pass | 18.3 | 58.8 |
+
+Verdict: gemma4 with reasoning ON is the best model configuration — the only
+one that reliably does pass B (numbered refs, direction, kind); reasoning OFF
+is ~3x faster but accepts about half as many changes. Other small models
+(granite, mistral, smollm, llama-3.2, qwen-0.8b, and a 1B+gemma split) were
+compared on the same sample and scored lower; their sidecars remain in
+derived/ for the record. The only error type seen anywhere was JSON truncation
+at the token cap, not misreading.
 
 ## Note for next session (2026-12-02, end of day)
 

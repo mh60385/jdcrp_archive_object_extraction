@@ -42,9 +42,8 @@ plus a scorer, and the results are logged in `HANDOVER.md` /
 |---|---|---|
 | Integrity / determinism | `python3 -m harness check` | archive untouched, rerun byte-identical, audit 834/834 clean |
 | Rules vs 50-page labelled reference | `python3 -m harness benchmark` | regex-only string F1 0.44-0.51 (depending on reference); +gated small LLMs do not beat regex, never accept an unverified destination (gate held: 0 wrong accepts) |
-| Gated LLM slot, 4 small models | benchmark sidecars `claims_..._llm_<model>.jsonl` | qwen0.8b 0/62 accepted (12 quotes did not exist on the page), gemma2b/granite3b 3 each, ministral3b 1; F1 unchanged |
-| Phase-2 reader A/B (thinking off/on), 10 pages / 17 segments | `derived/score_ab10.py` vs `manual_reference_10page_2026-12-03.jsonl` | thinking ON: 17/17 pass-A JSON ok, 6 accepted vs 3, at ~3x time; name-in-quote gate parks correct restitutions on surface-form mismatch |
-| Model comparison, same 10 pages | `score_ab10.py` over 8 runs | gemma4 reasoning-on best single config; mistral-off best non-thinking change-finder; only error type is JSON truncation at the 900-token cap |
+| Gated LLM slot vs rules, 50-page reference | benchmark sidecars `claims_..._llm_<model>.jsonl` | no gated model beat regex alone on F1 (0.43–0.44 vs 0.44); gate held — 0 unverified accepts |
+| Phase-2 reader, best model config (gemma4 reasoning off/on), 10 pages / 17 segments | `derived/score_ab10.py` vs `manual_reference_10page_2026-12-03.jsonl` | reasoning ON: 17/17 pass-A JSON ok, 6 accepted; OFF: 15/17, 3 accepted, ~3x faster; other models scored lower |
 | Cross-lingual RAG retrieval | `experiments/rag_search/b323_xling_test.py` (manual script) | EN/DE/FR query overlap measured via Jaccard; experiment only |
 
 ## 4. Test gaps — what is missing

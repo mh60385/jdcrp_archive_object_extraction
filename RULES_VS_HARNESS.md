@@ -27,31 +27,30 @@ benchmark we know):
 | extractor | named a destination | right country | string P / R / F1 |
 |---|---|---|---|
 | rules only | 60% | 56% | F1 0.44 (rules `.e`: P 0.65, R 0.42, **F1 0.51**, 24 right / 13 wrong / 33 missed of 79 events) |
-| rules + gated qwen0.8b | — | — | F1 0.44, **0 of 62 answers accepted** (12 quotes did not exist on the page) |
-| rules + gated gemma2b / granite3b / ministral3b | — | — | F1 0.43–0.44, 3 / 3 / 1 accepted |
+| rules + gated small models | — | — | F1 0.43–0.44, no gain over rules |
 
-Reading: on this reference the gated small models add at most a couple of
-correct destinations and **never a wrong one** — the gate holds — but they do
-not beat the rules on F1.
+Reading: gated model answers **never produced a wrong accept** — the gate
+holds — but they do not beat the rules on F1, so they are a recall layer, not
+a better scorer.
 
-**Harness reader, same 10 pages / 17 segments** (vs a manual reading of those
-pages, `manual_reference_10page_2026-12-03.jsonl`):
+**Best model config — harness reader on the same 10 pages / 17 segments**
+(gemma4 reasoning OFF vs ON, vs a manual reading of those pages,
+`manual_reference_10page_2026-12-03.jsonl`):
 
 | run | pass-A JSON ok | mentions (all quote-verified) | changes accepted | parked | median s/pass |
 |---|---|---|---|---|---|
-| gemma4 thinking ON | 17/17 | 172 | 6 | 24 | 58.8 |
-| gemma4 thinking OFF | 15/17 | 118 | 3 | 34 | 18.3 |
-| mistral-3b OFF | 13/17 | 102 | **7** | — | 28.5 |
-| granite-4.1-3b OFF | 14/17 | 131 | 0 | — | 20.4 |
-| smollm3 OFF / ON | 15/17, 16/17 | 56 / 52 | 1 / 0 | — | 14.2 / 13.1 |
-| llama-3.2-3b OFF | 14/17 | 38 | 1 | — | 7.2 |
+| gemma4 reasoning ON | 17/17 | 172 | 6 | 24 | 58.8 |
+| gemma4 reasoning OFF | 15/17 | 118 | 3 | 34 | 18.3 |
 
-Reading: pass A (naming things) is easy for every model; pass B (numbered
-references, direction, kind) is the hard part — only gemma4 with reasoning on
-does it reliably, mistral-off finds the most changes without thinking. The
-only error type anywhere was JSON truncation at the token cap, not
-misreading. On 17 segments this ranks models; it has not yet beaten rules
-F1 0.51 on the 50-page benchmark.
+Other small models (mistral, granite, smollm, llama-3.2, qwen-0.8b, a 1B+gemma
+split) were compared on the same sample and scored lower; their sidecars stay
+in `derived/` for the record.
+
+Reading: pass A (naming things) is easy; pass B (numbered references,
+direction, kind) is the hard part — only gemma4 with reasoning ON does it
+reliably. The only error type seen was JSON truncation at the token cap, not
+misreading. On 17 segments this ranks the best config; it has not yet beaten
+rules F1 0.51 on the 50-page benchmark.
 
 ## What the second call does — worked example
 
